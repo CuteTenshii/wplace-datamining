@@ -25,27 +25,27 @@ import {
 import "./B8UK1oE5.js";
 import {
   r as y
-} from "./fQDYgWL1.js";
+} from "./CAAAcUWE.js";
 import {
   t as b
-} from "./Oa2KIPWU.js";
+} from "./Ckej7jkK.js";
 import {
-  t as re,
-  wt as x
-} from "./A7V6N8We.js";
+  Tt as x,
+  t as re
+} from "./DoqSU0w5.js";
 import {
   t as S
-} from "./BlI9X9K-.js";
+} from "./Bf-K8EBb.js";
 import {
   i as ie,
   n as ae
-} from "./DrL-Qp8u.js";
+} from "./0-YO_kKN.js";
 import {
   t as oe
-} from "./5d1rb9C5.js";
+} from "./BOHDYMn8.js";
 import {
   t as se
-} from "./U8LDelox.js";
+} from "./B-lNhd4N.js";
 var ce = [`Mod`, `Alt`, `Shift`],
   le = new Set([`Space`, `Enter`, `Tab`, `Escape`, `Backspace`, `Delete`, `Insert`, `Home`, `End`, `PageUp`, `PageDown`, `ArrowUp`, `ArrowDown`, `ArrowLeft`, `ArrowRight`, `ContextMenu`, ...Array.from({
     length: 24
@@ -711,11 +711,26 @@ var St = [{
     label: () => b.description(),
     hint: () => b.settings_controls_description_hint()
   }, {
+    id: `select-area`,
+    label: () => b.wayback_select_area()
+  }, {
     id: `staff`,
     label: () => b.staff()
   }],
   P = [`world`, `studio`, `hq`],
-  Ct = {
+  Ct = () => x.hasAnyPermission([...S.tools.selectArea, S.dashboard.alliances.details]);
+
+function F(e, t, n) {
+  return {
+    id: `select-area.${e}`,
+    section: `select-area`,
+    label: t,
+    defaults: [n],
+    surfaces: [`world`, `hq`, `wayback`],
+    visible: Ct
+  }
+}
+var wt = {
     "brush-square": `B`,
     "brush-circle": `C`,
     fill: `F`,
@@ -728,7 +743,7 @@ var St = [{
     pick: `I`,
     move: `M`
   },
-  wt = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(e => ({
+  Tt = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(e => ({
     id: `studio.visibility-${e}`,
     section: `studio`,
     label: () => b.overlay_editor_toggle_numbered_layer({
@@ -738,7 +753,7 @@ var St = [{
     surfaces: [`studio`],
     layerIndex: e - 1
   })),
-  Tt = [...A.map(e => [e.value, e.label, Ct[e.value]]), [`text`, () => b.overlay_editor_text(), `T`],
+  Et = [...A.map(e => [e.value, e.label, wt[e.value]]), [`text`, () => b.overlay_editor_text(), `T`],
     [`gradient`, () => b.gradient(), `G`],
     [`select-box`, () => b.overlay_editor_select_box(), `S`],
     [`select-contiguous`, () => b.overlay_editor_select_contiguous(), `W`],
@@ -753,7 +768,7 @@ var St = [{
     tool: e
   }));
 
-function F(e, t, ...n) {
+function I(e, t, ...n) {
   return {
     id: `studio.${e}`,
     section: `studio`,
@@ -763,7 +778,7 @@ function F(e, t, ...n) {
   }
 }
 
-function I(e, t, n) {
+function L(e, t, n) {
   return {
     id: `description.${e}`,
     section: `description`,
@@ -773,7 +788,7 @@ function I(e, t, n) {
     needsModifier: !0
   }
 }
-var L = [{
+var R = [{
     id: `undo`,
     section: `general`,
     label: () => b.undo(),
@@ -886,28 +901,35 @@ var L = [{
     label: () => b.settings_controls_search_overlays(),
     defaults: [`/`],
     surfaces: [`world`]
-  }, ...Tt, F(`transform-layer`, () => b.overlay_editor_layer_transform(), `Shift+T`), F(`size-up`, () => b.overlay_editor_size_up(), `]`), F(`size-down`, () => b.overlay_editor_size_down(), `[`), F(`visibility`, () => b.overlay_editor_toggle_layer(), `V`), ...wt, {
-    ...F(`pick-hold`, () => b.settings_controls_eyedropper_hold(), `Alt`),
+  }, ...Et, I(`transform-layer`, () => b.overlay_editor_layer_transform(), `Shift+T`), I(`size-up`, () => b.overlay_editor_size_up(), `]`), I(`size-down`, () => b.overlay_editor_size_down(), `[`), I(`visibility`, () => b.overlay_editor_toggle_layer(), `V`), ...Tt, {
+    ...I(`pick-hold`, () => b.settings_controls_eyedropper_hold(), `Alt`),
     hold: !0
-  }, F(`save`, () => b.save(), `Mod+S`), F(`cut`, () => b.overlay_editor_cut_selection(), `Mod+X`), F(`copy`, () => b.overlay_editor_copy_selection(), `Mod+C`), F(`paste`, () => b.overlay_editor_paste_selection(), `Mod+V`), F(`duplicate-selection`, () => b.overlay_editor_duplicate_selection(), `Mod+Shift+D`), F(`clear-selection`, () => b.settings_clear_selection(), `Mod+D`), F(`delete-selection`, () => b.overlay_editor_delete_selection(), `Delete`, `Backspace`), F(`duplicate-layer`, () => b.overlay_editor_layer_duplicate(), `Mod+J`), F(`merge-layers`, () => b.overlay_editor_merge_layers(), `Mod+E`), F(`group-layers`, () => b.overlay_editor_group_layers(), `Mod+G`), F(`apply-text`, () => b.settings_controls_apply_text(), `Mod+Enter`), {
+  }, I(`save`, () => b.save(), `Mod+S`), I(`cut`, () => b.overlay_editor_cut_selection(), `Mod+X`), I(`copy`, () => b.overlay_editor_copy_selection(), `Mod+C`), I(`paste`, () => b.overlay_editor_paste_selection(), `Mod+V`), I(`duplicate-selection`, () => b.overlay_editor_duplicate_selection(), `Mod+Shift+D`), I(`clear-selection`, () => b.settings_clear_selection(), `Mod+D`), I(`delete-selection`, () => b.overlay_editor_delete_selection(), `Delete`, `Backspace`), I(`duplicate-layer`, () => b.overlay_editor_layer_duplicate(), `Mod+J`), I(`merge-layers`, () => b.overlay_editor_merge_layers(), `Mod+E`), I(`group-layers`, () => b.overlay_editor_group_layers(), `Mod+G`), I(`apply-text`, () => b.settings_controls_apply_text(), `Mod+Enter`), {
     id: `hq.reset-brush`,
     section: `headquarters`,
     label: () => b.settings_controls_reset_brush(),
     defaults: [`Alt+R`],
     surfaces: [`hq`]
-  }, I(`bold`, () => b.alliance_markdown_bold(), `Mod+B`), I(`italic`, () => b.alliance_markdown_italic(), `Mod+I`), I(`heading-1`, () => b.alliance_markdown_heading({
+  }, L(`bold`, () => b.alliance_markdown_bold(), `Mod+B`), L(`italic`, () => b.alliance_markdown_italic(), `Mod+I`), L(`heading-1`, () => b.alliance_markdown_heading({
     level: 1
-  }), `Mod+Shift+1`), I(`heading-2`, () => b.alliance_markdown_heading({
+  }), `Mod+Shift+1`), L(`heading-2`, () => b.alliance_markdown_heading({
     level: 2
-  }), `Mod+Shift+2`), I(`heading-3`, () => b.alliance_markdown_heading({
+  }), `Mod+Shift+2`), L(`heading-3`, () => b.alliance_markdown_heading({
     level: 3
-  }), `Mod+Shift+3`), I(`bulleted-list`, () => b.alliance_markdown_bulleted_list(), `Mod+Shift+8`), I(`numbered-list`, () => b.alliance_markdown_numbered_list(), `Mod+Shift+7`), {
+  }), `Mod+Shift+3`), L(`bulleted-list`, () => b.alliance_markdown_bulleted_list(), `Mod+Shift+8`), L(`numbered-list`, () => b.alliance_markdown_numbered_list(), `Mod+Shift+7`), {
     id: `map.select-area`,
-    section: `staff`,
-    label: () => b.wayback_select_area(),
+    section: `select-area`,
+    label: () => b.settings_controls_open_select_area(),
     defaults: [`C`],
     surfaces: [`world`],
     visible: () => x.hasAnyPermission(S.tools.selectArea)
+  }, F(`user-picker`, () => b.alliance_hq_select_area_user_picker(), `V`), F(`brush-circle`, () => b.settings_controls_circle_brush(), `B`), F(`brush-square`, () => b.settings_controls_square_brush(), `Shift+B`), F(`size-up`, () => b.overlay_editor_size_up(), `]`), F(`size-down`, () => b.overlay_editor_size_down(), `[`), F(`filters`, () => b.settings_controls_select_area_filters(), `F`), F(`select-filtered`, () => b.settings_controls_select_area_toggle_filtered(), `A`), F(`copy`, () => b.alliance_hq_select_area_copy_ids(), `Mod+C`), {
+    id: `staff.reset-brush`,
+    section: `select-area`,
+    label: () => b.settings_controls_reset_brush(),
+    defaults: [`Alt+R`],
+    surfaces: [`world`, `wayback`],
+    visible: Ct
   }, {
     id: `staff.dashboard-jump`,
     section: `staff`,
@@ -925,13 +947,6 @@ var L = [{
     needsModifier: !0,
     visible: () => x.hasAnyPermission(ie.flatMap(e => e.permissions))
   }, {
-    id: `staff.reset-brush`,
-    section: `staff`,
-    label: () => b.settings_controls_reset_brush(),
-    defaults: [`Alt+R`],
-    surfaces: [`world`, `wayback`],
-    visible: () => x.hasAnyPermission([...S.tools.selectArea, S.dashboard.alliances.details])
-  }, {
     id: `staff.screenshot-pan`,
     section: `staff`,
     label: () => b.settings_controls_screenshot_pan(),
@@ -941,8 +956,8 @@ var L = [{
     mouseOnly: !0,
     visible: () => x.hasAnyPermission(S.dashboard.viewLogs)
   }],
-  R = new Map(L.map(e => [e.id, e])),
-  Et = [{
+  z = new Map(R.map(e => [e.id, e])),
+  Dt = [{
     section: `general`,
     label: () => b.overlay_editor_move(),
     keys: () => b.settings_mouse_left_drag()
@@ -975,39 +990,39 @@ var L = [{
     label: () => b.cancel(),
     keys: () => `Esc`
   }],
-  Dt = new Set([`Mod+W`, `Mod+Shift+W`, `Mod+T`, `Mod+Shift+T`, `Mod+N`, `Mod+Shift+N`, `Mod+Q`, `Mod+Shift+Q`, `Mod+Tab`, `Mod+Shift+Tab`, `Mod+PageUp`, `Mod+PageDown`, `Mod+Space`, `Alt+Space`, `Alt+Tab`, `Alt+F4`, ...Array.from({
+  Ot = new Set([`Mod+W`, `Mod+Shift+W`, `Mod+T`, `Mod+Shift+T`, `Mod+N`, `Mod+Shift+N`, `Mod+Q`, `Mod+Shift+Q`, `Mod+Tab`, `Mod+Shift+Tab`, `Mod+PageUp`, `Mod+PageDown`, `Mod+Space`, `Alt+Space`, `Alt+Tab`, `Alt+F4`, ...Array.from({
     length: 9
   }, (e, t) => `Mod+${t+1}`)]),
-  Ot = new Set([`Mod+H`, `Mod+M`, `Mod+Alt+H`, `Mod+Alt+M`]),
-  kt = new Set(`Mod+A.Mod+B.Mod+D.Mod+E.Mod+F.Mod+G.Mod+H.Mod+I.Mod+J.Mod+K.Mod+L.Mod+O.Mod+P.Mod+R.Mod+S.Mod+U.Mod+Y.Mod+Shift+A.Mod+Shift+B.Mod+Shift+C.Mod+Shift+D.Mod+Shift+E.Mod+Shift+G.Mod+Shift+I.Mod+Shift+J.Mod+Shift+K.Mod+Shift+M.Mod+Shift+O.Mod+Shift+R.Mod+Shift+Delete.Mod+=.Mod++.Mod+-.Mod+_.Mod+0.Mod+,.Mod+[.Mod+].Mod+ArrowLeft.Mod+ArrowRight.Mod+F5.Alt+D.Alt+E.Alt+F.Alt+Home.Alt+ArrowLeft.Alt+ArrowRight.F1.F3.F5.F6.F7.F10.F11.F12`.split(`.`));
+  kt = new Set([`Mod+H`, `Mod+M`, `Mod+Alt+H`, `Mod+Alt+M`]),
+  At = new Set(`Mod+A.Mod+B.Mod+D.Mod+E.Mod+F.Mod+G.Mod+H.Mod+I.Mod+J.Mod+K.Mod+L.Mod+O.Mod+P.Mod+R.Mod+S.Mod+U.Mod+Y.Mod+Shift+A.Mod+Shift+B.Mod+Shift+C.Mod+Shift+D.Mod+Shift+E.Mod+Shift+G.Mod+Shift+I.Mod+Shift+J.Mod+Shift+K.Mod+Shift+M.Mod+Shift+O.Mod+Shift+R.Mod+Shift+Delete.Mod+=.Mod++.Mod+-.Mod+_.Mod+0.Mod+,.Mod+[.Mod+].Mod+ArrowLeft.Mod+ArrowRight.Mod+F5.Alt+D.Alt+E.Alt+F.Alt+Home.Alt+ArrowLeft.Alt+ArrowRight.F1.F3.F5.F6.F7.F10.F11.F12`.split(`.`));
 
-function At(e, t) {
-  return Dt.has(e) || t && Ot.has(e)
+function jt(e, t) {
+  return Ot.has(e) || t && kt.has(e)
 }
-var jt = new Set([`MouseBack`, `MouseForward`]);
+var Mt = new Set([`MouseBack`, `MouseForward`]);
 
-function Mt(e) {
+function Nt(e) {
   var t;
   let n = (t = k(e)) == null ? void 0 : t.key;
-  return kt.has(e) || !!n && jt.has(n)
+  return At.has(e) || !!n && Mt.has(n)
 }
-var Nt = `wplace:controls:v1`,
-  Pt = `overlay-studio:hotkey:`,
-  Ft = `input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="reset"]), textarea, select, [contenteditable]:not([contenteditable="false"])`;
-
-function It(e) {
-  return e instanceof Element && e.closest(Ft) !== null
-}
+var Pt = `wplace:controls:v1`,
+  Ft = `overlay-studio:hotkey:`,
+  It = `input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="reset"]), textarea, select, [contenteditable]:not([contenteditable="false"])`;
 
 function Lt(e) {
+  return e instanceof Element && e.closest(It) !== null
+}
+
+function Rt(e) {
   return e instanceof KeyboardEvent && e.repeat
 }
 
-function Rt(e, t) {
+function zt(e, t) {
   return e.surfaces.filter(e => t.surfaces.includes(e))
 }
 
-function z(e, t, n) {
+function B(e, t, n) {
   let r = k(t);
   if (!r || r.key === `Escape` || r.key === `Tab` || w(r.key) && !e.hold) return {
     kind: `unsupported`
@@ -1019,7 +1034,7 @@ function z(e, t, n) {
   if (e.needsModifier && i) return {
     kind: `keyboard-only`
   };
-  if (At(t, n)) return {
+  if (jt(t, n)) return {
     kind: `reserved`
   };
   if (e.hold && r.modifiers.length) return {
@@ -1028,7 +1043,7 @@ function z(e, t, n) {
   if (e.needsModifier && !r.modifiers.some(e => e === `Mod` || e === `Alt`)) return {
     kind: `needs-modifier`
   };
-  let a = Et.find(n => {
+  let a = Dt.find(n => {
     var r, i;
     return ((r = n.chords) == null ? void 0 : r.includes(t)) && ((i = n.surfaces) == null ? void 0 : i.some(t => e.surfaces.includes(t)))
   });
@@ -1038,8 +1053,8 @@ function z(e, t, n) {
   } : null
 }
 
-function B(e, t, n, r) {
-  let i = Rt(e, n);
+function V(e, t, n, r) {
+  let i = zt(e, n);
   if (!i.length) return !1;
   if (t === r) return !0;
   let a = e => {
@@ -1049,219 +1064,219 @@ function B(e, t, n, r) {
   return a(e) && we(t) === r || a(n) && we(r) === t
 }
 
-function zt(e, t = C()) {
+function Bt(e, t = C()) {
   let n = {};
   if (!e || typeof e != `object` || Array.isArray(e)) return n;
   for (let [r, i] of Object.entries(e)) {
-    let e = R.get(r);
+    let e = z.get(r);
     if (!e || !Array.isArray(i)) continue;
-    let a = i.filter((n, r) => typeof n == `string` && i.indexOf(n) === r && z(e, n, t) === null);
+    let a = i.filter((n, r) => typeof n == `string` && i.indexOf(n) === r && B(e, n, t) === null);
     n[e.id] = a.slice(0, 2)
   }
   return n
 }
 
-function Bt(e) {
+function Vt(e) {
   let t = {};
-  for (let n of L) t[n.id] = e[n.id] ?? n.defaults.filter(t => !L.some(r => {
+  for (let n of R) t[n.id] = e[n.id] ?? n.defaults.filter(t => !R.some(r => {
     var i;
-    return r.id !== n.id && ((i = e[r.id]) == null ? void 0 : i.some(e => B(n, t, r, e)))
+    return r.id !== n.id && ((i = e[r.id]) == null ? void 0 : i.some(e => V(n, t, r, e)))
   }));
   return t
 }
 
-function Vt(e, t, n) {
-  let r = R.get(t);
-  return L.flatMap(i => {
+function Ht(e, t, n) {
+  let r = z.get(t);
+  return R.flatMap(i => {
     var a;
-    return i.id === t || ((a = i.visible) == null ? void 0 : a.call(i)) === !1 ? [] : e[i.id].filter(e => B(r, n, i, e)).map(e => ({
+    return i.id === t || ((a = i.visible) == null ? void 0 : a.call(i)) === !1 ? [] : e[i.id].filter(e => V(r, n, i, e)).map(e => ({
       action: i,
       chord: e
     }))
   })
 }
 
-function Ht(e, t) {
+function Ut(e, t) {
   return e.length === t.length && e.every((e, n) => e === t[n])
 }
 
-function Ut(e, t) {
+function Wt(e, t) {
   let n = {},
     r = new Set;
-  for (let i of L) {
+  for (let i of R) {
     if (i.section !== `studio`) continue;
     let a = i.id.slice(7),
-      o = e.getItem(Pt + a);
+      o = e.getItem(Ft + a);
     if (o === null) continue;
     let s = /^((?:Ctrl\+)?(?:Meta\+)?)(Shift\+)?([a-z1-9[\]])$/.exec(o);
     if (o !== `` && !s) continue;
     let c = (s == null ? void 0 : s[3].toUpperCase()) ?? ``,
       l = s ? [s[1] ? `Mod` : ``, s[2] && /^[A-Z0-9]$/.test(c) ? `Shift` : ``, c].filter(Boolean).join(`+`) : ``,
-      u = l && z(i, l, t) === null && !r.has(l);
+      u = l && B(i, l, t) === null && !r.has(l);
     u && r.add(l), n[i.id] = u ? [l] : []
   }
-  for (let [e, t] of Object.entries(n)) Ht(t, R.get(e).defaults) && delete n[e];
+  for (let [e, t] of Object.entries(n)) Ut(t, z.get(e).defaults) && delete n[e];
   return n
 }
-var Wt = 800,
-  V = new WeakMap,
+var Gt = 800,
   H = new WeakMap,
-  Gt = new WeakMap,
   U = new WeakMap,
-  W = new WeakMap,
   Kt = new WeakMap,
+  W = new WeakMap,
   G = new WeakMap,
+  qt = new WeakMap,
   K = new WeakMap,
   q = new WeakMap,
   J = new WeakMap,
-  Y = new WeakSet,
-  qt = class {
+  Y = new WeakMap,
+  X = new WeakSet,
+  Jt = class {
     constructor() {
-      r(this, Y), ee(this, `apple`, C()), c(this, V, a({})), c(this, H, e(() => Bt(h(s(V, this))))), c(this, Gt, e(() => Object.values(h(s(H, this))).flat().filter(_e).map(e => k(e).key))), c(this, U, e(() => {
+      r(this, X), ee(this, `apple`, C()), c(this, H, a({})), c(this, U, e(() => Vt(h(s(H, this))))), c(this, Kt, e(() => Object.values(h(s(U, this))).flat().filter(_e).map(e => k(e).key))), c(this, W, e(() => {
         let e = {};
-        for (let t of L) {
-          let n = h(s(H, this))[t.id].flatMap(e => Vt(h(s(H, this)), t.id, e));
+        for (let t of R) {
+          let n = h(s(U, this))[t.id].flatMap(e => Ht(h(s(U, this)), t.id, e));
           n.length && (e[t.id] = n)
         }
         return e
-      })), c(this, W, a(!1)), c(this, Kt, a(`idle`)), c(this, G, null), c(this, K, !1), c(this, q, 0), c(this, J, void 0)
+      })), c(this, G, a(!1)), c(this, qt, a(`idle`)), c(this, K, null), c(this, q, !1), c(this, J, 0), c(this, Y, void 0)
     }
     get conflicts() {
-      return h(s(U, this))
-    }
-    set conflicts(e) {
-      n(s(U, this), e)
-    }
-    get storageFailed() {
       return h(s(W, this))
     }
+    set conflicts(e) {
+      n(s(W, this), e)
+    }
+    get storageFailed() {
+      return h(s(G, this))
+    }
     set storageFailed(e) {
-      n(s(W, this), e, !0)
+      n(s(G, this), e, !0)
     }
     get sync() {
-      return h(s(Kt, this))
+      return h(s(qt, this))
     }
     set sync(e) {
-      n(s(Kt, this), e, !0)
+      n(s(qt, this), e, !0)
     }
     get overrides() {
-      return h(s(V, this))
+      return h(s(H, this))
     }
     bindings(e) {
-      return h(s(H, this))[e]
+      return h(s(U, this))[e]
     }
     label(e) {
-      let t = h(s(H, this))[e][0];
+      let t = h(s(U, this))[e][0];
       return t ? De(t, this.apple) : ``
     }
     format(e) {
       return De(e, this.apple)
     }
     isCustom(e) {
-      return e in h(s(V, this))
+      return e in h(s(H, this))
     }
     matches(e, t, n) {
       let r = e instanceof KeyboardEvent ? e.isComposing ? null : be(e) : xe(e);
       if (!r) return !1;
-      let i = h(s(H, this))[t];
+      let i = h(s(U, this))[t];
       return i.includes(r) || !!(n != null && n.shift) && i.includes(Te(r))
     }
     isHoldKey(e, t) {
       let n = e instanceof KeyboardEvent ? D(e) : E(e.button);
-      return !!n && h(s(H, this))[t].includes(n)
+      return !!n && h(s(U, this))[t].includes(n)
     }
     isMouseButtonBound(e) {
       let t = E(e);
-      return !!t && h(s(Gt, this)).includes(t)
+      return !!t && h(s(Kt, this)).includes(t)
     }
     modifierHeld(e, t) {
-      return h(s(H, this))[t].some(t => w(t) && Ce(e, t))
+      return h(s(U, this))[t].some(t => w(t) && Ce(e, t))
     }
     problem(e, t) {
-      return z(R.get(e), t, this.apple)
+      return B(z.get(e), t, this.apple)
     }
     conflictsFor(e, t) {
-      return Vt(h(s(H, this)), e, t)
+      return Ht(h(s(U, this)), e, t)
     }
     isBrowserShortcut(e, t) {
-      return Mt(t) && !R.get(e).defaults.includes(t)
+      return Nt(t) && !z.get(e).defaults.includes(t)
     }
     assign(e, t, n, r = !1) {
       let i = {
-          ...h(s(V, this))
+          ...h(s(H, this))
         },
-        a = [...h(s(H, this))[e]],
+        a = [...h(s(U, this))[e]],
         c = a[t],
         l = this.conflictsFor(e, n);
       for (let [e, {
           action: t,
           chord: n
         }] of l.entries()) {
-        let a = (i[t.id] ?? h(s(H, this))[t.id]).filter(e => e !== n);
-        r && e === 0 && c && !a.includes(c) && a.splice(h(s(H, this))[t.id].indexOf(n), 0, c), i[t.id] = a
+        let a = (i[t.id] ?? h(s(U, this))[t.id]).filter(e => e !== n);
+        r && e === 0 && c && !a.includes(c) && a.splice(h(s(U, this))[t.id].indexOf(n), 0, c), i[t.id] = a
       }
-      t < a.length ? a[t] = n : a.push(n), i[e] = a.filter((e, t) => a.indexOf(e) === t).slice(0, 2), o(Y, this, X).call(this, i)
+      t < a.length ? a[t] = n : a.push(n), i[e] = a.filter((e, t) => a.indexOf(e) === t).slice(0, 2), o(X, this, Z).call(this, i)
     }
     clear(e, t) {
-      o(Y, this, X).call(this, {
-        ...h(s(V, this)),
-        [e]: h(s(H, this))[e].filter((e, n) => n !== t)
+      o(X, this, Z).call(this, {
+        ...h(s(H, this)),
+        [e]: h(s(U, this))[e].filter((e, n) => n !== t)
       })
     }
     reset(e) {
-      let t = R.get(e),
+      let t = z.get(e),
         n = {
-          ...h(s(V, this))
+          ...h(s(H, this))
         };
       delete n[e];
-      for (let r of L) {
+      for (let r of R) {
         let i = n[r.id];
-        r.id === e || !i || (n[r.id] = i.filter(e => !t.defaults.some(n => B(t, n, r, e))))
+        r.id === e || !i || (n[r.id] = i.filter(e => !t.defaults.some(n => V(t, n, r, e))))
       }
-      o(Y, this, X).call(this, n)
+      o(X, this, Z).call(this, n)
     }
     resetAll() {
-      o(Y, this, X).call(this, {})
+      o(X, this, Z).call(this, {})
     }
     load() {
-      let e = o(Y, this, Q).call(this);
+      let e = o(X, this, Yt).call(this);
       if (e) {
-        n(s(V, this), e.bindings), i(K, this, e.dirty);
+        n(s(H, this), e.bindings), i(q, this, e.dirty);
         return
       }
       try {
-        let e = Ut(localStorage, this.apple);
-        if (n(s(V, this), e), i(K, this, Object.keys(e).length > 0), o(Y, this, Z).call(this), this.storageFailed) return;
+        let e = Wt(localStorage, this.apple);
+        if (n(s(H, this), e), i(q, this, Object.keys(e).length > 0), o(X, this, Q).call(this), this.storageFailed) return;
         for (let e of Object.keys(localStorage)) e.startsWith(`overlay-studio:hotkey:`) && localStorage.removeItem(e)
       } catch {
-        n(s(V, this), {})
+        n(s(H, this), {})
       }
     }
     async useAccount(e) {
-      if (clearTimeout(s(J, this)), i(G, this, e), this.sync = `idle`, e === null) return;
-      let t = o(Y, this, Q).call(this),
-        r = s(q, this),
+      if (clearTimeout(s(Y, this)), i(K, this, e), this.sync = `idle`, e === null) return;
+      let t = o(X, this, Yt).call(this),
+        r = s(J, this),
         a;
       try {
         a = (await re.getControlBindings()).bindings
       } catch {
-        s(G, this) === e && (this.sync = `error`);
+        s(K, this) === e && (this.sync = `error`);
         return
       }
-      if (s(G, this) !== e) return;
+      if (s(K, this) !== e) return;
       let c = t === null || t.userId === e || t.userId === null;
-      s(q, this) !== r || t != null && t.dirty && t.userId === e ? i(K, this, !0) : a ? (n(s(V, this), zt(a, this.apple)), i(K, this, !1), this.sync = `saved`) : (c || n(s(V, this), {}), i(K, this, Object.keys(h(s(V, this))).length > 0)), o(Y, this, Z).call(this), await o(Y, this, $).call(this)
+      s(J, this) !== r || t != null && t.dirty && t.userId === e ? i(q, this, !0) : a ? (n(s(H, this), Bt(a, this.apple)), i(q, this, !1), this.sync = `saved`) : (c || n(s(H, this), {}), i(q, this, Object.keys(h(s(H, this))).length > 0)), o(X, this, Q).call(this), await o(X, this, $).call(this)
     }
     retrySync() {
-      o(Y, this, $).call(this)
+      o(X, this, $).call(this)
     }
     start() {
       this.load(), window.addEventListener(`storage`, e => {
         if (e.key === `wplace:controls:v1`) {
-          let e = o(Y, this, Q).call(this);
-          n(s(V, this), (e == null ? void 0 : e.bindings) ?? {}), i(K, this, (e == null ? void 0 : e.dirty) ?? !1)
+          let e = o(X, this, Yt).call(this);
+          n(s(H, this), (e == null ? void 0 : e.bindings) ?? {}), i(q, this, (e == null ? void 0 : e.dirty) ?? !1)
         }
-      }), window.addEventListener(`wplace:online`, () => void o(Y, this, $).call(this)), window.addEventListener(`pagehide`, () => void o(Y, this, $).call(this, !0)), ne(() => {
+      }), window.addEventListener(`wplace:online`, () => void o(X, this, $).call(this)), window.addEventListener(`pagehide`, () => void o(X, this, $).call(this, !0)), ne(() => {
         let t = e(() => {
           var e;
           return ((e = x.data) == null ? void 0 : e.id) ?? (x.loading ? void 0 : null)
@@ -1274,55 +1289,55 @@ var Wt = 800,
     }
   };
 
-function X(e) {
+function Z(e) {
   var t;
   let r = {};
-  for (let [t, n] of Object.entries(e)) n && !Ht(n, R.get(t).defaults) && (r[t] = n);
-  n(s(V, this), r), i(q, this, (t = s(q, this), t++, t)), i(K, this, !0), o(Y, this, Z).call(this), s(G, this) !== null && (clearTimeout(s(J, this)), i(J, this, setTimeout(() => void o(Y, this, $).call(this), Wt)))
+  for (let [t, n] of Object.entries(e)) n && !Ut(n, z.get(t).defaults) && (r[t] = n);
+  n(s(H, this), r), i(J, this, (t = s(J, this), t++, t)), i(q, this, !0), o(X, this, Q).call(this), s(K, this) !== null && (clearTimeout(s(Y, this)), i(Y, this, setTimeout(() => void o(X, this, $).call(this), Gt)))
 }
 
-function Z() {
+function Q() {
   try {
     let e = {
-      userId: s(G, this),
-      dirty: s(K, this),
-      bindings: h(s(V, this))
+      userId: s(K, this),
+      dirty: s(q, this),
+      bindings: h(s(H, this))
     };
-    localStorage.setItem(Nt, JSON.stringify(e)), this.storageFailed = !1
+    localStorage.setItem(Pt, JSON.stringify(e)), this.storageFailed = !1
   } catch {
     this.storageFailed = !0
   }
 }
 
-function Q() {
+function Yt() {
   try {
-    let e = localStorage.getItem(Nt);
+    let e = localStorage.getItem(Pt);
     if (e === null) return null;
     let t = JSON.parse(e);
     return {
       userId: Number.isSafeInteger(t == null ? void 0 : t.userId) ? t.userId : null,
       dirty: (t == null ? void 0 : t.dirty) === !0,
-      bindings: zt(t == null ? void 0 : t.bindings, this.apple)
+      bindings: Bt(t == null ? void 0 : t.bindings, this.apple)
     }
   } catch {
     return null
   }
 }
 async function $(e = !1) {
-  clearTimeout(s(J, this));
-  let t = s(G, this);
-  if (t === null || !s(K, this)) return;
-  let n = s(q, this);
+  clearTimeout(s(Y, this));
+  let t = s(K, this);
+  if (t === null || !s(q, this)) return;
+  let n = s(J, this);
   this.sync = `saving`;
   try {
-    if (await re.saveControlBindings(h(s(V, this)), e), s(G, this) !== t || s(q, this) !== n) return;
-    i(K, this, !1), o(Y, this, Z).call(this), this.sync = `saved`
+    if (await re.saveControlBindings(h(s(H, this)), e), s(K, this) !== t || s(J, this) !== n) return;
+    i(q, this, !1), o(X, this, Q).call(this), this.sync = `saved`
   } catch {
-    s(G, this) === t && (this.sync = `error`)
+    s(K, this) === t && (this.sync = `error`)
   }
 }
-var Jt = new qt;
-Jt.start();
+var Xt = new Jt;
+Xt.start();
 export {
-  ve as A, qe as C, w as D, be as E, E as M, D as O, ot as S, Ee as T, M as _, R as a, lt as b, wt as c, ct as d, vt as f, gt as g, mt as h, L as i, xe as j, Ce as k, Tt as l, xt as m, Lt as n, St as o, _t as p, It as r, Et as s, Jt as t, A as u, ut as v, Ue as w, dt as x, st as y
+  ve as A, qe as C, w as D, be as E, E as M, D as O, ot as S, Ee as T, M as _, z as a, lt as b, Tt as c, ct as d, vt as f, gt as g, mt as h, R as i, xe as j, Ce as k, Et as l, xt as m, Rt as n, St as o, _t as p, Lt as r, Dt as s, Xt as t, A as u, ut as v, Ue as w, dt as x, st as y
 };

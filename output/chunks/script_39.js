@@ -1,9 +1,9 @@
 import {
   t as e
-} from "./Oa2KIPWU.js";
+} from "./Ckej7jkK.js";
 import {
   t
-} from "./BlI9X9K-.js";
+} from "./Bf-K8EBb.js";
 var n = [{
     key: `dashboard`,
     href: `/dashboard/home`,
@@ -29,6 +29,11 @@ var n = [{
     href: `/dashboard/tickets`,
     label: () => e.tickets(),
     permissions: t.dashboard.allTickets
+  }, {
+    key: `my-tickets`,
+    href: `/dashboard/my-tickets`,
+    label: () => e.my_tickets_title(),
+    permissions: t.tickets.only(`setStatus`, `revert`)
   }, {
     key: `metrics`,
     href: `/dashboard/metrics`,
@@ -147,7 +152,7 @@ var o = [{
 }, {
   key: `moderation`,
   label: () => e.moderation(),
-  pages: a(`tickets`, `appeals`, `ticket-reversals`, `punishment-analysis`, `anticheat`, `protections`, `mods`)
+  pages: a(`tickets`, `my-tickets`, `appeals`, `ticket-reversals`, `punishment-analysis`, `anticheat`, `protections`, `mods`)
 }, {
   key: `community`,
   label: () => e.dashboard_group_community(),

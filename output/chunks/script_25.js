@@ -1,4 +1,4 @@
-const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./CMJsE1YN.js", "./DXDHrD2o.js", "./BFn3PD48.js", "./pKOrQQBa.js", "./BsoS_nIA.js", "./B0ThQc8F.js", "./Oa2KIPWU.js"]))) => i.map(i => d[i]);
+const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./CxJ9PWlC.js", "./DXDHrD2o.js", "./De4cR7id.js", "./pKOrQQBa.js", "./Cxuw_vC1.js", "./ki9WJlXO.js", "./Ckej7jkK.js"]))) => i.map(i => d[i]);
 import {
   Bt as e,
   Ft as t,
@@ -14,7 +14,7 @@ import {
 } from "./DXDHrD2o.js";
 import {
   o as d
-} from "./BFn3PD48.js";
+} from "./De4cR7id.js";
 import {
   n as f,
   t as p
@@ -26,13 +26,13 @@ import {
 } from "./pKOrQQBa.js";
 import {
   r as ne
-} from "./Bx4Oo2Ud.js";
+} from "./DinWQbZ_.js";
 import {
   n as h
 } from "./BOiCmQqh.js";
 import {
   t as g
-} from "./Oa2KIPWU.js";
+} from "./Ckej7jkK.js";
 import {
   i as re,
   r as ie
@@ -5642,7 +5642,7 @@ var yu = 6e3,
             headers: n
           }
         }, o = await this.guardedFetch(e, await a());
-      if (o.headers.get(`x-device-reattest`) && d(() => import(`./CMJsE1YN.js`).then(e => e.n).then(e => e.IOSAppServices.reattest()), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6]), import.meta.url), o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `tor`) throw Error(g.tor_blocked());
+      if (o.headers.get(`x-device-reattest`) && d(() => import(`./CxJ9PWlC.js`).then(e => e.n).then(e => e.IOSAppServices.reattest()), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6]), import.meta.url), o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `tor`) throw Error(g.tor_blocked());
       if (o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `integrity`) throw Error(g.request_integrity_blocked());
       let s = ((n = o.headers.get(`cf-mitigated`)) == null ? void 0 : n.toLowerCase()) === `challenge`;
       if (o.status === 403 && s) {
@@ -5946,13 +5946,18 @@ function wu(e) {
   }
 }
 var Tu = {
-  droplets: 1e6,
-  prism: 1e3,
-  maxCharges: 1e3,
-  note: 500
-};
+    droplets: 1e6,
+    prism: 1e3,
+    maxCharges: 1e3,
+    note: 500
+  },
+  Eu = class extends Y {
+    constructor(e) {
+      super(g.profile_reset_changed(), q.CONFLICT), c(this, `profile`, void 0), this.profile = e
+    }
+  };
 
-function Eu(e) {
+function Du(e) {
   return class extends e {
     async getAdminB2BBusinesses(e = ``, t = 0) {
       let n = new URLSearchParams({
@@ -6447,18 +6452,27 @@ function Eu(e) {
       if (n.status !== q.OK) throw new Y(g.failed_to_remove_profile_picture(), n.status);
       return n.json()
     }
-    async resetReportedUserName(e, t) {
-      let n = await this.request(`/staff/tickets/reset-name`, {
-        method: `POST`,
-        credentials: `include`,
-        body: JSON.stringify({
-          ticketId: e,
-          reportId: t
-        })
-      });
-      if (n.status === 409) throw new Y(g.profile_report_content_changed(), n.status);
-      if (n.status !== q.OK) throw new Y(g.failed_to_change_username(), n.status);
-      return n.json()
+    async resetUserProfile(e, t, n) {
+      let r = `ticketId` in t ? `/staff/tickets` : `/staff/tools/select-pixel`,
+        i = e === `name` ? {
+          ...t,
+          name: n.name
+        } : {
+          ...t,
+          picture: n.picture ?? ``,
+          avatarSeed: n.avatarSeed ?? ``
+        },
+        a = await this.request(`${r}/reset-${e}`, {
+          method: `POST`,
+          credentials: `include`,
+          body: JSON.stringify(i)
+        });
+      if (a.status === q.CONFLICT) {
+        let e = await a.json().catch(() => void 0);
+        throw new Eu(e == null ? void 0 : e.profile)
+      }
+      if (a.status !== q.OK) throw new Y(e === `name` ? g.failed_to_change_username() : n.picture ? g.failed_to_remove_profile_picture() : g.failed_to_reroll_avatar(), a.status);
+      return a.json()
     }
     async postReportAllianceName(e) {
       let t = await this.request(`/report/alliance/name`, {
@@ -8143,7 +8157,7 @@ var X = {
       code: `IC`,
       flag: `🇮🇨`
     }],
-    permissions: JSON.parse(`{"support":{"view":{"feedback":{"interface":"staff.support.view.feedback.interface","painting":"staff.support.view.feedback.painting","overlays":"staff.support.view.feedback.overlays","alliances":"staff.support.view.feedback.alliances","profile":"staff.support.view.feedback.profile","store":"staff.support.view.feedback.store","notifications":"staff.support.view.feedback.notifications","rules":"staff.support.view.feedback.rules","events":"staff.support.view.feedback.events","other":"staff.support.view.feedback.other","unsure":"staff.support.view.feedback.unsure"},"bug":{"interface":"staff.support.view.bug.interface","painting":"staff.support.view.bug.painting","overlays":"staff.support.view.bug.overlays","alliances":"staff.support.view.bug.alliances","profile":"staff.support.view.bug.profile","store":"staff.support.view.bug.store","notifications":"staff.support.view.bug.notifications","rules":"staff.support.view.bug.rules","events":"staff.support.view.bug.events","other":"staff.support.view.bug.other","unsure":"staff.support.view.bug.unsure"},"staff":{"game":"staff.support.view.staff.game","discord":"staff.support.view.staff.discord","reddit":"staff.support.view.staff.reddit","email":"staff.support.view.staff.email","support":"staff.support.view.staff.support","social":"staff.support.view.staff.social","other":"staff.support.view.staff.other","unsure":"staff.support.view.staff.unsure"},"general":{"account":"staff.support.view.general.account","purchases":"staff.support.view.general.purchases","rules":"staff.support.view.general.rules","doxxing":"staff.support.view.general.doxxing","harassment":"staff.support.view.general.harassment","privacy":"staff.support.view.general.privacy","legal":"staff.support.view.general.legal","copyright":"staff.support.view.general.copyright","security":"staff.support.view.general.security","general":"staff.support.view.general.general","other":"staff.support.view.general.other","appeal":"staff.support.view.general.appeal","dismissed_report":"staff.support.view.general.dismissed_report"}},"act":{"feedback":{"interface":"staff.support.act.feedback.interface","painting":"staff.support.act.feedback.painting","overlays":"staff.support.act.feedback.overlays","alliances":"staff.support.act.feedback.alliances","profile":"staff.support.act.feedback.profile","store":"staff.support.act.feedback.store","notifications":"staff.support.act.feedback.notifications","rules":"staff.support.act.feedback.rules","events":"staff.support.act.feedback.events","other":"staff.support.act.feedback.other","unsure":"staff.support.act.feedback.unsure"},"bug":{"interface":"staff.support.act.bug.interface","painting":"staff.support.act.bug.painting","overlays":"staff.support.act.bug.overlays","alliances":"staff.support.act.bug.alliances","profile":"staff.support.act.bug.profile","store":"staff.support.act.bug.store","notifications":"staff.support.act.bug.notifications","rules":"staff.support.act.bug.rules","events":"staff.support.act.bug.events","other":"staff.support.act.bug.other","unsure":"staff.support.act.bug.unsure"},"staff":{"game":"staff.support.act.staff.game","discord":"staff.support.act.staff.discord","reddit":"staff.support.act.staff.reddit","email":"staff.support.act.staff.email","support":"staff.support.act.staff.support","social":"staff.support.act.staff.social","other":"staff.support.act.staff.other","unsure":"staff.support.act.staff.unsure"},"general":{"account":"staff.support.act.general.account","purchases":"staff.support.act.general.purchases","rules":"staff.support.act.general.rules","doxxing":"staff.support.act.general.doxxing","harassment":"staff.support.act.general.harassment","privacy":"staff.support.act.general.privacy","legal":"staff.support.act.general.legal","copyright":"staff.support.act.general.copyright","security":"staff.support.act.general.security","general":"staff.support.act.general.general","other":"staff.support.act.general.other","appeal":"staff.support.act.general.appeal","dismissed_report":"staff.support.act.general.dismissed_report"}},"audit":"staff.support.audit","reward":"staff.support.reward","compensation":"staff.support.compensation","escalate":"staff.support.escalate","deescalate":"staff.support.deescalate","reopen":"staff.support.reopen","config":"staff.support.config","recover":"staff.support.recover","manage_levels":"staff.support.manage_levels","review_staff_reports":"staff.support.review_staff_reports","escalation":"staff.support.escalation"},"dashboard":{"summary":{"counters":{"tickets":"staff.dashboard.summary.counters.tickets","reports":"staff.dashboard.summary.counters.reports"},"events":{"status":"staff.dashboard.summary.events.status","start":"staff.dashboard.summary.events.start","stop":"staff.dashboard.summary.events.stop","anchors":"staff.dashboard.summary.events.anchors"},"users":{"ban":"staff.dashboard.summary.users.ban","timeout":"staff.dashboard.summary.users.timeout","unban":"staff.dashboard.summary.users.unban","incrementDroplets":"staff.dashboard.summary.users.increment_droplets","phoneVerification":"staff.dashboard.summary.users.phone_verification"},"reloadPunishmentCache":"staff.dashboard.summary.reload_punishment_cache"},"team":{"tickets":"staff.dashboard.team.tickets","reports":"staff.dashboard.team.reports"},"users":{"info":"staff.dashboard.users.info","rename":"staff.dashboard.users.rename","notesGet":"staff.dashboard.users.notes_get","notesSet":"staff.dashboard.users.notes_set","purchases":"staff.dashboard.users.purchases","ticketsHistory":"staff.dashboard.users.tickets_history","ticketsStats":"staff.dashboard.users.tickets_stats","appealsHistory":"staff.dashboard.users.appeals_history","timeout":"staff.dashboard.users.timeout","removeTimeout":"staff.dashboard.users.remove_timeout","ban":"staff.dashboard.users.ban","removeBan":"staff.dashboard.users.remove_ban","autoReviewBan":"staff.dashboard.users.auto_review_ban","personalInformation":"staff.dashboard.users.personal_information","editEmail":"staff.dashboard.users.edit_email","disconnect":"staff.dashboard.users.disconnect","deleteAccount":"staff.dashboard.users.delete_account","setDroplets":"staff.dashboard.users.set_droplets","setPrism":"staff.dashboard.users.set_prism","cosmeticsSee":"staff.dashboard.users.cosmetics_see","cosmeticsGrant":"staff.dashboard.users.cosmetics_grant","cosmeticsRemove":"staff.dashboard.users.cosmetics_remove","cosmeticsRefund":"staff.dashboard.users.cosmetics_refund","sendGift":"staff.dashboard.users.send_gift","phoneVerification":"staff.dashboard.users.phone_verification","removePicture":"staff.dashboard.users.remove_picture"},"businesses":{"see":"staff.dashboard.businesses.see","manage":"staff.dashboard.businesses.manage"},"permissions":{"get":"staff.dashboard.permissions.get","set":"staff.dashboard.permissions.set"},"alliances":{"search":"staff.dashboard.alliances.search","details":"staff.dashboard.alliances.details","members":"staff.dashboard.alliances.members","rename":"staff.dashboard.alliances.rename","description":"staff.dashboard.alliances.description","leader":"staff.dashboard.alliances.leader","banAll":"staff.dashboard.alliances.ban_all","role":"staff.dashboard.alliances.role","removeMember":"staff.dashboard.alliances.remove_member","restore":"staff.dashboard.alliances.restore","moderate":"staff.dashboard.alliances.moderate","punish":"staff.dashboard.alliances.punish"},"protections":{"view":"staff.dashboard.protections.view","manage":"staff.dashboard.protections.manage"},"auditLogs":{"see":"staff.dashboard.audit_logs.see","events":{"timeout":"staff.dashboard.audit_logs.events.timeout","ban":"staff.dashboard.audit_logs.events.ban","changeDroplets":"staff.dashboard.audit_logs.events.change_droplets","changePrism":"staff.dashboard.audit_logs.events.change_prism","removeTimeout":"staff.dashboard.audit_logs.events.remove_timeout","removeBan":"staff.dashboard.audit_logs.events.remove_ban","manualTimeout":"staff.dashboard.audit_logs.events.manual_timeout","manualBan":"staff.dashboard.audit_logs.events.manual_ban","manualChangeDroplets":"staff.dashboard.audit_logs.events.manual_change_droplets","manualRemoveBan":"staff.dashboard.audit_logs.events.manual_remove_ban","manualPhoneVerification":"staff.dashboard.audit_logs.events.manual_phone_verification","anticheatBan":"staff.dashboard.audit_logs.events.anticheat_ban","anticheatRemoveBan":"staff.dashboard.audit_logs.events.anticheat_remove_ban","deleteAllSessions":"staff.dashboard.audit_logs.events.delete_all_sessions","permissionsUpdate":"staff.dashboard.audit_logs.events.permissions_update","changeUsername":"staff.dashboard.audit_logs.events.change_username","banWave":"staff.dashboard.audit_logs.events.ban_wave","changeEmail":"staff.dashboard.audit_logs.events.change_email","acceptAppeal":"staff.dashboard.audit_logs.events.accept_appeal","denyAppeal":"staff.dashboard.audit_logs.events.deny_appeal","revertTicketRequest":"staff.dashboard.audit_logs.events.revert_ticket_request","revertTicketApprove":"staff.dashboard.audit_logs.events.revert_ticket_approve","revertTicketDeny":"staff.dashboard.audit_logs.events.revert_ticket_deny","removePicture":"staff.dashboard.audit_logs.events.remove_picture","rerollAvatar":"staff.dashboard.audit_logs.events.reroll_avatar","resolveTicket":"staff.dashboard.audit_logs.events.re_solve_ticket","reviewTicket":"staff.dashboard.audit_logs.events.review_ticket","autoReviewBanRemoveBan":"staff.dashboard.audit_logs.events.auto_review_ban_remove_ban","resolveAccountConflict":"staff.dashboard.audit_logs.events.resolve_account_conflict","allianceModeration":"staff.dashboard.audit_logs.events.alliance_moderation","userNoteCreated":"staff.dashboard.audit_logs.events.user_note_created","ticketAssigned":"staff.dashboard.audit_logs.events.ticket_assigned","ticketResolved":"staff.dashboard.audit_logs.events.ticket_resolved","appealAssigned":"staff.dashboard.audit_logs.events.appeal_assigned","playerDashboardShared":"staff.dashboard.audit_logs.events.player_dashboard_shared","playerDashboardUnshared":"staff.dashboard.audit_logs.events.player_dashboard_unshared","playerDashboardUpdated":"staff.dashboard.audit_logs.events.player_dashboard_updated","playerDashboardDeleted":"staff.dashboard.audit_logs.events.player_dashboard_deleted","punishmentAnalysisRun":"staff.dashboard.audit_logs.events.punishment_analysis_run","viewLogTraceRun":"staff.dashboard.audit_logs.events.view_log_trace_run","securityLockout":"staff.dashboard.audit_logs.events.security_lockout","punishmentCacheReloadRequested":"staff.dashboard.audit_logs.events.punishment_cache_reload_requested","canvasPixelBatchQueued":"staff.dashboard.audit_logs.events.canvas_pixel_batch_queued","canvasAreaReversed":"staff.dashboard.audit_logs.events.canvas_area_reversed","pixelProtectionChanged":"staff.dashboard.audit_logs.events.pixel_protection_changed","canvasAutoPaintQueued":"staff.dashboard.audit_logs.events.canvas_auto_paint_queued","cosmeticCreated":"staff.dashboard.audit_logs.events.cosmetic_created","cosmeticUpdated":"staff.dashboard.audit_logs.events.cosmetic_updated","cosmeticDeleted":"staff.dashboard.audit_logs.events.cosmetic_deleted","badgeCreated":"staff.dashboard.audit_logs.events.badge_created","badgeUpdated":"staff.dashboard.audit_logs.events.badge_updated","badgeDeleted":"staff.dashboard.audit_logs.events.badge_deleted","storeImageUploaded":"staff.dashboard.audit_logs.events.store_image_uploaded","storeImageDeleted":"staff.dashboard.audit_logs.events.store_image_deleted","businessInfiniteChargesUpdated":"staff.dashboard.audit_logs.events.business_infinite_charges_updated","businessMembershipUpdated":"staff.dashboard.audit_logs.events.business_membership_updated","businessPaintRestrictionsUpdated":"staff.dashboard.audit_logs.events.business_paint_restrictions_updated","userCosmeticGranted":"staff.dashboard.audit_logs.events.user_cosmetic_granted","userCosmeticRemoved":"staff.dashboard.audit_logs.events.user_cosmetic_removed","userCosmeticRefunded":"staff.dashboard.audit_logs.events.user_cosmetic_refunded","userBadgeGranted":"staff.dashboard.audit_logs.events.user_badge_granted","userBadgeRemoved":"staff.dashboard.audit_logs.events.user_badge_removed","userGiftSent":"staff.dashboard.audit_logs.events.user_gift_sent","userAccountDeleted":"staff.dashboard.audit_logs.events.user_account_deleted","commerceSettingsUpdated":"staff.dashboard.audit_logs.events.commerce_settings_updated","commerceProductUpdated":"staff.dashboard.audit_logs.events.commerce_product_updated","commerceChangeCreated":"staff.dashboard.audit_logs.events.commerce_change_created","commerceChangeUpdated":"staff.dashboard.audit_logs.events.commerce_change_updated","commerceChangeSubmitted":"staff.dashboard.audit_logs.events.commerce_change_submitted","commerceChangeWithdrawn":"staff.dashboard.audit_logs.events.commerce_change_withdrawn","commerceChangeApproved":"staff.dashboard.audit_logs.events.commerce_change_approved","commerceChangeRejected":"staff.dashboard.audit_logs.events.commerce_change_rejected","commerceChangePublished":"staff.dashboard.audit_logs.events.commerce_change_published","commerceChangeCancelled":"staff.dashboard.audit_logs.events.commerce_change_cancelled","commerceOperationRetried":"staff.dashboard.audit_logs.events.commerce_operation_retried","commerceOperationResolved":"staff.dashboard.audit_logs.events.commerce_operation_resolved","commerceOperationCancelled":"staff.dashboard.audit_logs.events.commerce_operation_cancelled","commerceReconcileRequested":"staff.dashboard.audit_logs.events.commerce_reconcile_requested","commercePromotionCreated":"staff.dashboard.audit_logs.events.commerce_promotion_created","commercePromotionUpdated":"staff.dashboard.audit_logs.events.commerce_promotion_updated","commercePromotionCancelled":"staff.dashboard.audit_logs.events.commerce_promotion_cancelled","commerceCouponCodesCreated":"staff.dashboard.audit_logs.events.commerce_coupon_codes_created","commerceCouponCodeUpdated":"staff.dashboard.audit_logs.events.commerce_coupon_code_updated","commerceCouponCodesMoved":"staff.dashboard.audit_logs.events.commerce_coupon_codes_moved","commerceExportCreated":"staff.dashboard.audit_logs.events.commerce_export_created","commerceCustomerPiiViewed":"staff.dashboard.audit_logs.events.commerce_customer_pii_viewed","commerceRevenueExportCreated":"staff.dashboard.audit_logs.events.commerce_revenue_export_created","commerceRevenueTopSpendersViewed":"staff.dashboard.audit_logs.events.commerce_revenue_top_spenders_viewed","commerceRevenueTargetUpdated":"staff.dashboard.audit_logs.events.commerce_revenue_target_updated","commerceRevenueTargetDeleted":"staff.dashboard.audit_logs.events.commerce_revenue_target_deleted","commerceProductDraftCreated":"staff.dashboard.audit_logs.events.commerce_product_draft_created","commerceProductDraftUpdated":"staff.dashboard.audit_logs.events.commerce_product_draft_updated","commerceProductAppReviewMarked":"staff.dashboard.audit_logs.events.commerce_product_app_review_marked"}},"banAppeals":{"see":"staff.dashboard.ban_appeals.see"},"metrics":{"tickets":"staff.dashboard.metrics.tickets","onboarding":"staff.dashboard.metrics.onboarding","notices":"staff.dashboard.metrics.notices","players":"staff.dashboard.metrics.players","playersList":"staff.dashboard.metrics.players_list","playersDashboardsShare":"staff.dashboard.metrics.players_dashboards_share","revenue":"staff.dashboard.metrics.revenue"},"allTickets":{"see":"staff.dashboard.all_tickets.see","review":"staff.dashboard.all_tickets.review"},"storeManager":{"frames":"staff.dashboard.store_manager.frames","fonts":"staff.dashboard.store_manager.fonts","styles":"staff.dashboard.store_manager.styles","badges":"staff.dashboard.store_manager.badges"},"punishmentAnalysis":{"see":"staff.dashboard.punishment_analysis.see"},"viewLogs":{"see":"staff.dashboard.view_logs.see"},"anticheat":{"see":"staff.dashboard.anticheat.see","unban":"staff.dashboard.anticheat.unban","ban":"staff.dashboard.anticheat.ban"}},"tickets":{"assign":"staff.tickets.assign","closedToday":"staff.tickets.closed_today","openCount":"staff.tickets.open_count","translate":"staff.tickets.translate","setStatus":"staff.tickets.set_status","revert":"staff.tickets.revert","revertReview":"staff.tickets.revert_review","reSolve":"staff.tickets.re_solve"},"appeals":{"assign":"staff.appeals.assign","openCount":"staff.appeals.open_count","ticketsHistory":"staff.appeals.tickets_history","notes_get":"staff.appeals.notes_get","notes_set":"staff.appeals.notes_set","translate":"staff.appeals.translate","solve":"staff.appeals.solve"},"tools":{"selectArea":{"timeout":"staff.tools.select_area.timeout","ban":"staff.tools.select_area.ban","clear":"staff.tools.select_area.clear","info":"staff.tools.select_area.info","phoneVerification":"staff.tools.select_area.phone_verification","reverse":"staff.tools.select_area.reverse","timelapse":"staff.tools.select_area.timelapse"},"selectPixel":{"timeout":"staff.tools.select_pixel.timeout","ban":"staff.tools.select_pixel.ban","seeRole":"staff.tools.select_pixel.see_role","seePunishment":"staff.tools.select_pixel.see_punishment"},"autoPainter":{"paint":"staff.tools.auto_painter.paint","missing":"staff.tools.auto_painter.missing","incorrect":"staff.tools.auto_painter.incorrect","showOnLeaderboard":"staff.tools.auto_painter.show_on_leaderboard","transparent":"staff.tools.auto_painter.transparent","noCharges":"staff.tools.auto_painter.no_charges","asUser":"staff.tools.auto_painter.as_user","noSizeLimit":"staff.tools.auto_painter.no_size_limit"},"wayback":"staff.tools.wayback"},"ui":{"themeDarkMode":"staff.ui.theme.dark_mode","tooglePixelArt":"staff.ui.toggle_pixel_art"},"cosmetics":{"viewCosmetics":"staff.cosmetics.view_cosmetics","manageCosmetics":"staff.cosmetics.manage_cosmetics","assignCosmetics":"staff.cosmetics.assign_cosmetics"},"commerce":{"viewCatalog":"staff.commerce.view_catalog","viewFinancials":"staff.commerce.view_financials","viewPurchases":"staff.commerce.view_purchases","viewCustomerPii":"staff.commerce.view_customer_pii","viewSync":"staff.commerce.view_sync","viewAudit":"staff.commerce.view_audit","draftChanges":"staff.commerce.draft_changes","approveChanges":"staff.commerce.approve_changes","publishChanges":"staff.commerce.publish_changes","managePromotions":"staff.commerce.manage_promotions","manageCoupons":"staff.commerce.manage_coupons","retrySync":"staff.commerce.retry_sync","reconcile":"staff.commerce.reconcile","emergency":"staff.commerce.emergency","manageSettings":"staff.commerce.manage_settings","export":"staff.commerce.export","manageProducts":"staff.commerce.manage_products"}}`),
+    permissions: JSON.parse(`{"support":{"view":{"feedback":{"interface":"staff.support.view.feedback.interface","painting":"staff.support.view.feedback.painting","overlays":"staff.support.view.feedback.overlays","alliances":"staff.support.view.feedback.alliances","profile":"staff.support.view.feedback.profile","store":"staff.support.view.feedback.store","notifications":"staff.support.view.feedback.notifications","rules":"staff.support.view.feedback.rules","events":"staff.support.view.feedback.events","other":"staff.support.view.feedback.other","unsure":"staff.support.view.feedback.unsure"},"bug":{"interface":"staff.support.view.bug.interface","painting":"staff.support.view.bug.painting","overlays":"staff.support.view.bug.overlays","alliances":"staff.support.view.bug.alliances","profile":"staff.support.view.bug.profile","store":"staff.support.view.bug.store","notifications":"staff.support.view.bug.notifications","rules":"staff.support.view.bug.rules","events":"staff.support.view.bug.events","other":"staff.support.view.bug.other","unsure":"staff.support.view.bug.unsure"},"staff":{"game":"staff.support.view.staff.game","discord":"staff.support.view.staff.discord","reddit":"staff.support.view.staff.reddit","email":"staff.support.view.staff.email","support":"staff.support.view.staff.support","social":"staff.support.view.staff.social","other":"staff.support.view.staff.other","unsure":"staff.support.view.staff.unsure"},"general":{"account":"staff.support.view.general.account","purchases":"staff.support.view.general.purchases","rules":"staff.support.view.general.rules","doxxing":"staff.support.view.general.doxxing","harassment":"staff.support.view.general.harassment","privacy":"staff.support.view.general.privacy","legal":"staff.support.view.general.legal","copyright":"staff.support.view.general.copyright","security":"staff.support.view.general.security","general":"staff.support.view.general.general","other":"staff.support.view.general.other","appeal":"staff.support.view.general.appeal","dismissed_report":"staff.support.view.general.dismissed_report"}},"act":{"feedback":{"interface":"staff.support.act.feedback.interface","painting":"staff.support.act.feedback.painting","overlays":"staff.support.act.feedback.overlays","alliances":"staff.support.act.feedback.alliances","profile":"staff.support.act.feedback.profile","store":"staff.support.act.feedback.store","notifications":"staff.support.act.feedback.notifications","rules":"staff.support.act.feedback.rules","events":"staff.support.act.feedback.events","other":"staff.support.act.feedback.other","unsure":"staff.support.act.feedback.unsure"},"bug":{"interface":"staff.support.act.bug.interface","painting":"staff.support.act.bug.painting","overlays":"staff.support.act.bug.overlays","alliances":"staff.support.act.bug.alliances","profile":"staff.support.act.bug.profile","store":"staff.support.act.bug.store","notifications":"staff.support.act.bug.notifications","rules":"staff.support.act.bug.rules","events":"staff.support.act.bug.events","other":"staff.support.act.bug.other","unsure":"staff.support.act.bug.unsure"},"staff":{"game":"staff.support.act.staff.game","discord":"staff.support.act.staff.discord","reddit":"staff.support.act.staff.reddit","email":"staff.support.act.staff.email","support":"staff.support.act.staff.support","social":"staff.support.act.staff.social","other":"staff.support.act.staff.other","unsure":"staff.support.act.staff.unsure"},"general":{"account":"staff.support.act.general.account","purchases":"staff.support.act.general.purchases","rules":"staff.support.act.general.rules","doxxing":"staff.support.act.general.doxxing","harassment":"staff.support.act.general.harassment","privacy":"staff.support.act.general.privacy","legal":"staff.support.act.general.legal","copyright":"staff.support.act.general.copyright","security":"staff.support.act.general.security","general":"staff.support.act.general.general","other":"staff.support.act.general.other","appeal":"staff.support.act.general.appeal","dismissed_report":"staff.support.act.general.dismissed_report"}},"audit":"staff.support.audit","reward":"staff.support.reward","compensation":"staff.support.compensation","escalate":"staff.support.escalate","deescalate":"staff.support.deescalate","reopen":"staff.support.reopen","config":"staff.support.config","recover":"staff.support.recover","manage_levels":"staff.support.manage_levels","review_staff_reports":"staff.support.review_staff_reports","escalation":"staff.support.escalation"},"dashboard":{"summary":{"counters":{"tickets":"staff.dashboard.summary.counters.tickets","reports":"staff.dashboard.summary.counters.reports"},"events":{"status":"staff.dashboard.summary.events.status","start":"staff.dashboard.summary.events.start","stop":"staff.dashboard.summary.events.stop","anchors":"staff.dashboard.summary.events.anchors"},"users":{"ban":"staff.dashboard.summary.users.ban","timeout":"staff.dashboard.summary.users.timeout","unban":"staff.dashboard.summary.users.unban","incrementDroplets":"staff.dashboard.summary.users.increment_droplets","phoneVerification":"staff.dashboard.summary.users.phone_verification"},"reloadPunishmentCache":"staff.dashboard.summary.reload_punishment_cache"},"team":{"tickets":"staff.dashboard.team.tickets","reports":"staff.dashboard.team.reports"},"users":{"info":"staff.dashboard.users.info","rename":"staff.dashboard.users.rename","notesGet":"staff.dashboard.users.notes_get","notesSet":"staff.dashboard.users.notes_set","purchases":"staff.dashboard.users.purchases","ticketsHistory":"staff.dashboard.users.tickets_history","ticketsStats":"staff.dashboard.users.tickets_stats","appealsHistory":"staff.dashboard.users.appeals_history","timeout":"staff.dashboard.users.timeout","removeTimeout":"staff.dashboard.users.remove_timeout","ban":"staff.dashboard.users.ban","removeBan":"staff.dashboard.users.remove_ban","autoReviewBan":"staff.dashboard.users.auto_review_ban","personalInformation":"staff.dashboard.users.personal_information","editEmail":"staff.dashboard.users.edit_email","disconnect":"staff.dashboard.users.disconnect","deleteAccount":"staff.dashboard.users.delete_account","setDroplets":"staff.dashboard.users.set_droplets","setPrism":"staff.dashboard.users.set_prism","cosmeticsSee":"staff.dashboard.users.cosmetics_see","cosmeticsGrant":"staff.dashboard.users.cosmetics_grant","cosmeticsRemove":"staff.dashboard.users.cosmetics_remove","cosmeticsRefund":"staff.dashboard.users.cosmetics_refund","sendGift":"staff.dashboard.users.send_gift","phoneVerification":"staff.dashboard.users.phone_verification","removePicture":"staff.dashboard.users.remove_picture"},"businesses":{"see":"staff.dashboard.businesses.see","manage":"staff.dashboard.businesses.manage"},"permissions":{"get":"staff.dashboard.permissions.get","set":"staff.dashboard.permissions.set"},"alliances":{"search":"staff.dashboard.alliances.search","details":"staff.dashboard.alliances.details","members":"staff.dashboard.alliances.members","rename":"staff.dashboard.alliances.rename","description":"staff.dashboard.alliances.description","leader":"staff.dashboard.alliances.leader","banAll":"staff.dashboard.alliances.ban_all","role":"staff.dashboard.alliances.role","removeMember":"staff.dashboard.alliances.remove_member","restore":"staff.dashboard.alliances.restore","moderate":"staff.dashboard.alliances.moderate","punish":"staff.dashboard.alliances.punish"},"protections":{"view":"staff.dashboard.protections.view","manage":"staff.dashboard.protections.manage"},"auditLogs":{"see":"staff.dashboard.audit_logs.see","events":{"timeout":"staff.dashboard.audit_logs.events.timeout","ban":"staff.dashboard.audit_logs.events.ban","changeDroplets":"staff.dashboard.audit_logs.events.change_droplets","changePrism":"staff.dashboard.audit_logs.events.change_prism","removeTimeout":"staff.dashboard.audit_logs.events.remove_timeout","removeBan":"staff.dashboard.audit_logs.events.remove_ban","manualTimeout":"staff.dashboard.audit_logs.events.manual_timeout","manualBan":"staff.dashboard.audit_logs.events.manual_ban","manualChangeDroplets":"staff.dashboard.audit_logs.events.manual_change_droplets","manualRemoveBan":"staff.dashboard.audit_logs.events.manual_remove_ban","manualPhoneVerification":"staff.dashboard.audit_logs.events.manual_phone_verification","anticheatBan":"staff.dashboard.audit_logs.events.anticheat_ban","anticheatRemoveBan":"staff.dashboard.audit_logs.events.anticheat_remove_ban","deleteAllSessions":"staff.dashboard.audit_logs.events.delete_all_sessions","permissionsUpdate":"staff.dashboard.audit_logs.events.permissions_update","changeUsername":"staff.dashboard.audit_logs.events.change_username","banWave":"staff.dashboard.audit_logs.events.ban_wave","changeEmail":"staff.dashboard.audit_logs.events.change_email","acceptAppeal":"staff.dashboard.audit_logs.events.accept_appeal","denyAppeal":"staff.dashboard.audit_logs.events.deny_appeal","revertTicketRequest":"staff.dashboard.audit_logs.events.revert_ticket_request","revertTicketApprove":"staff.dashboard.audit_logs.events.revert_ticket_approve","revertTicketDeny":"staff.dashboard.audit_logs.events.revert_ticket_deny","removePicture":"staff.dashboard.audit_logs.events.remove_picture","rerollAvatar":"staff.dashboard.audit_logs.events.reroll_avatar","resolveTicket":"staff.dashboard.audit_logs.events.re_solve_ticket","reviewTicket":"staff.dashboard.audit_logs.events.review_ticket","autoReviewBanRemoveBan":"staff.dashboard.audit_logs.events.auto_review_ban_remove_ban","resolveAccountConflict":"staff.dashboard.audit_logs.events.resolve_account_conflict","allianceModeration":"staff.dashboard.audit_logs.events.alliance_moderation","userNoteCreated":"staff.dashboard.audit_logs.events.user_note_created","ticketAssigned":"staff.dashboard.audit_logs.events.ticket_assigned","ticketResolved":"staff.dashboard.audit_logs.events.ticket_resolved","appealAssigned":"staff.dashboard.audit_logs.events.appeal_assigned","playerDashboardShared":"staff.dashboard.audit_logs.events.player_dashboard_shared","playerDashboardUnshared":"staff.dashboard.audit_logs.events.player_dashboard_unshared","playerDashboardUpdated":"staff.dashboard.audit_logs.events.player_dashboard_updated","playerDashboardDeleted":"staff.dashboard.audit_logs.events.player_dashboard_deleted","punishmentAnalysisRun":"staff.dashboard.audit_logs.events.punishment_analysis_run","viewLogTraceRun":"staff.dashboard.audit_logs.events.view_log_trace_run","securityLockout":"staff.dashboard.audit_logs.events.security_lockout","punishmentCacheReloadRequested":"staff.dashboard.audit_logs.events.punishment_cache_reload_requested","canvasPixelBatchQueued":"staff.dashboard.audit_logs.events.canvas_pixel_batch_queued","canvasAreaReversed":"staff.dashboard.audit_logs.events.canvas_area_reversed","pixelProtectionChanged":"staff.dashboard.audit_logs.events.pixel_protection_changed","canvasAutoPaintQueued":"staff.dashboard.audit_logs.events.canvas_auto_paint_queued","cosmeticCreated":"staff.dashboard.audit_logs.events.cosmetic_created","cosmeticUpdated":"staff.dashboard.audit_logs.events.cosmetic_updated","cosmeticDeleted":"staff.dashboard.audit_logs.events.cosmetic_deleted","badgeCreated":"staff.dashboard.audit_logs.events.badge_created","badgeUpdated":"staff.dashboard.audit_logs.events.badge_updated","badgeDeleted":"staff.dashboard.audit_logs.events.badge_deleted","storeImageUploaded":"staff.dashboard.audit_logs.events.store_image_uploaded","storeImageDeleted":"staff.dashboard.audit_logs.events.store_image_deleted","businessInfiniteChargesUpdated":"staff.dashboard.audit_logs.events.business_infinite_charges_updated","businessMembershipUpdated":"staff.dashboard.audit_logs.events.business_membership_updated","businessPaintRestrictionsUpdated":"staff.dashboard.audit_logs.events.business_paint_restrictions_updated","userCosmeticGranted":"staff.dashboard.audit_logs.events.user_cosmetic_granted","userCosmeticRemoved":"staff.dashboard.audit_logs.events.user_cosmetic_removed","userCosmeticRefunded":"staff.dashboard.audit_logs.events.user_cosmetic_refunded","userBadgeGranted":"staff.dashboard.audit_logs.events.user_badge_granted","userBadgeRemoved":"staff.dashboard.audit_logs.events.user_badge_removed","userGiftSent":"staff.dashboard.audit_logs.events.user_gift_sent","userAccountDeleted":"staff.dashboard.audit_logs.events.user_account_deleted","commerceSettingsUpdated":"staff.dashboard.audit_logs.events.commerce_settings_updated","commerceProductUpdated":"staff.dashboard.audit_logs.events.commerce_product_updated","commerceChangeCreated":"staff.dashboard.audit_logs.events.commerce_change_created","commerceChangeUpdated":"staff.dashboard.audit_logs.events.commerce_change_updated","commerceChangeSubmitted":"staff.dashboard.audit_logs.events.commerce_change_submitted","commerceChangeWithdrawn":"staff.dashboard.audit_logs.events.commerce_change_withdrawn","commerceChangeApproved":"staff.dashboard.audit_logs.events.commerce_change_approved","commerceChangeRejected":"staff.dashboard.audit_logs.events.commerce_change_rejected","commerceChangePublished":"staff.dashboard.audit_logs.events.commerce_change_published","commerceChangeCancelled":"staff.dashboard.audit_logs.events.commerce_change_cancelled","commerceOperationRetried":"staff.dashboard.audit_logs.events.commerce_operation_retried","commerceOperationResolved":"staff.dashboard.audit_logs.events.commerce_operation_resolved","commerceOperationCancelled":"staff.dashboard.audit_logs.events.commerce_operation_cancelled","commerceReconcileRequested":"staff.dashboard.audit_logs.events.commerce_reconcile_requested","commercePromotionCreated":"staff.dashboard.audit_logs.events.commerce_promotion_created","commercePromotionUpdated":"staff.dashboard.audit_logs.events.commerce_promotion_updated","commercePromotionCancelled":"staff.dashboard.audit_logs.events.commerce_promotion_cancelled","commerceCouponCodesCreated":"staff.dashboard.audit_logs.events.commerce_coupon_codes_created","commerceCouponCodeUpdated":"staff.dashboard.audit_logs.events.commerce_coupon_code_updated","commerceCouponCodesMoved":"staff.dashboard.audit_logs.events.commerce_coupon_codes_moved","commerceExportCreated":"staff.dashboard.audit_logs.events.commerce_export_created","commerceCustomerPiiViewed":"staff.dashboard.audit_logs.events.commerce_customer_pii_viewed","commerceRevenueExportCreated":"staff.dashboard.audit_logs.events.commerce_revenue_export_created","commerceRevenueTopSpendersViewed":"staff.dashboard.audit_logs.events.commerce_revenue_top_spenders_viewed","commerceRevenueTargetUpdated":"staff.dashboard.audit_logs.events.commerce_revenue_target_updated","commerceRevenueTargetDeleted":"staff.dashboard.audit_logs.events.commerce_revenue_target_deleted","commerceProductDraftCreated":"staff.dashboard.audit_logs.events.commerce_product_draft_created","commerceProductDraftUpdated":"staff.dashboard.audit_logs.events.commerce_product_draft_updated","commerceProductAppReviewMarked":"staff.dashboard.audit_logs.events.commerce_product_app_review_marked"}},"banAppeals":{"see":"staff.dashboard.ban_appeals.see"},"metrics":{"tickets":"staff.dashboard.metrics.tickets","onboarding":"staff.dashboard.metrics.onboarding","notices":"staff.dashboard.metrics.notices","players":"staff.dashboard.metrics.players","playersList":"staff.dashboard.metrics.players_list","playersDashboardsShare":"staff.dashboard.metrics.players_dashboards_share","revenue":"staff.dashboard.metrics.revenue"},"allTickets":{"see":"staff.dashboard.all_tickets.see","review":"staff.dashboard.all_tickets.review"},"storeManager":{"frames":"staff.dashboard.store_manager.frames","fonts":"staff.dashboard.store_manager.fonts","styles":"staff.dashboard.store_manager.styles","badges":"staff.dashboard.store_manager.badges"},"punishmentAnalysis":{"see":"staff.dashboard.punishment_analysis.see"},"viewLogs":{"see":"staff.dashboard.view_logs.see"},"anticheat":{"see":"staff.dashboard.anticheat.see","unban":"staff.dashboard.anticheat.unban","ban":"staff.dashboard.anticheat.ban"}},"tickets":{"assign":"staff.tickets.assign","closedToday":"staff.tickets.closed_today","openCount":"staff.tickets.open_count","translate":"staff.tickets.translate","setStatus":"staff.tickets.set_status","revert":"staff.tickets.revert","revertReview":"staff.tickets.revert_review","reSolve":"staff.tickets.re_solve"},"appeals":{"assign":"staff.appeals.assign","openCount":"staff.appeals.open_count","ticketsHistory":"staff.appeals.tickets_history","notes_get":"staff.appeals.notes_get","notes_set":"staff.appeals.notes_set","translate":"staff.appeals.translate","solve":"staff.appeals.solve"},"tools":{"selectArea":{"timeout":"staff.tools.select_area.timeout","ban":"staff.tools.select_area.ban","clear":"staff.tools.select_area.clear","info":"staff.tools.select_area.info","phoneVerification":"staff.tools.select_area.phone_verification","reverse":"staff.tools.select_area.reverse","timelapse":"staff.tools.select_area.timelapse"},"selectPixel":{"timeout":"staff.tools.select_pixel.timeout","ban":"staff.tools.select_pixel.ban","seeRole":"staff.tools.select_pixel.see_role","seePunishment":"staff.tools.select_pixel.see_punishment","resetName":"staff.tools.select_pixel.reset_name","resetPicture":"staff.tools.select_pixel.reset_picture"},"autoPainter":{"paint":"staff.tools.auto_painter.paint","missing":"staff.tools.auto_painter.missing","incorrect":"staff.tools.auto_painter.incorrect","showOnLeaderboard":"staff.tools.auto_painter.show_on_leaderboard","transparent":"staff.tools.auto_painter.transparent","noCharges":"staff.tools.auto_painter.no_charges","asUser":"staff.tools.auto_painter.as_user","noSizeLimit":"staff.tools.auto_painter.no_size_limit"},"wayback":"staff.tools.wayback"},"ui":{"themeDarkMode":"staff.ui.theme.dark_mode","tooglePixelArt":"staff.ui.toggle_pixel_art"},"cosmetics":{"viewCosmetics":"staff.cosmetics.view_cosmetics","manageCosmetics":"staff.cosmetics.manage_cosmetics","assignCosmetics":"staff.cosmetics.assign_cosmetics"},"commerce":{"viewCatalog":"staff.commerce.view_catalog","viewFinancials":"staff.commerce.view_financials","viewPurchases":"staff.commerce.view_purchases","viewCustomerPii":"staff.commerce.view_customer_pii","viewSync":"staff.commerce.view_sync","viewAudit":"staff.commerce.view_audit","draftChanges":"staff.commerce.draft_changes","approveChanges":"staff.commerce.approve_changes","publishChanges":"staff.commerce.publish_changes","managePromotions":"staff.commerce.manage_promotions","manageCoupons":"staff.commerce.manage_coupons","retrySync":"staff.commerce.retry_sync","reconcile":"staff.commerce.reconcile","emergency":"staff.commerce.emergency","manageSettings":"staff.commerce.manage_settings","export":"staff.commerce.export","manageProducts":"staff.commerce.manage_products"}}`),
     settings: {
       tools: {
         wayback: {
@@ -8236,31 +8250,31 @@ var X = {
       }]
     }
   },
-  Du = X,
-  Ou = X.seasons,
-  ku = X.seasons.length - 1,
-  Au = X.seasons[ku].zoom,
-  ju = Au - .4,
-  Mu = X.seasons[ku].tileSize,
-  Nu = X.permissions,
-  Pu = X.settings,
-  Fu = X.platforms.android,
-  Iu = Fu.googlePlayBilling.price;
-
-function Lu(e) {
-  return Du.countries[e - 1]
-}
+  Ou = X,
+  ku = X.seasons,
+  Au = X.seasons.length - 1,
+  ju = X.seasons[Au].zoom,
+  Mu = ju - .4,
+  Nu = X.seasons[Au].tileSize,
+  Pu = X.permissions,
+  Fu = X.settings,
+  Iu = X.platforms.android,
+  Lu = Iu.googlePlayBilling.price;
 
 function Ru(e) {
-  return Ru.map.get(e)
+  return Ou.countries[e - 1]
+}
+
+function zu(e) {
+  return zu.map.get(e)
 }(function(e) {
-  e.map = zu(e.sharedProducts = Object.entries(Du.products).map(([e, t]) => ({
+  e.map = Bu(e.sharedProducts = Object.entries(Ou.products).map(([e, t]) => ({
     ...t,
     productId: e
   })).filter(e => `lookupKey` in e), e => e.lookupKey)
-})(Ru || (Ru = {}));
+})(zu || (zu = {}));
 
-function zu(e, t) {
+function Bu(e, t) {
   let n = new Map;
   for (let r in e) {
     let i = Reflect.get(e, r),
@@ -8269,12 +8283,12 @@ function zu(e, t) {
   }
   return n
 }
-var Bu = 5e3,
-  Vu = 4,
-  Hu = 64,
-  Uu = 8;
+var Vu = 5e3,
+  Hu = 4,
+  Uu = 64,
+  Wu = 8;
 
-function Wu(e) {
+function Gu(e) {
   let t = Array.isArray(e.locations) ? e.locations.map(t => ({
     ...t,
     opacity: t.opacity ?? e.opacity,
@@ -8294,12 +8308,12 @@ function Wu(e) {
   }
 }
 
-function Gu(e) {
+function Ku(e) {
   let t = e.maxX - e.minX + 1,
     n = e.maxY - e.minY + 1;
   if (t <= 0 || n <= 0) return [];
-  let r = Math.min(t, Bu),
-    i = Math.max(1, Math.floor(Bu / r)),
+  let r = Math.min(t, Vu),
+    i = Math.max(1, Math.floor(Vu / r)),
     a = [];
   for (let t = e.minY; t <= e.maxY; t += i)
     for (let n = e.minX; n <= e.maxX; n += r) a.push({
@@ -8311,28 +8325,28 @@ function Gu(e) {
   return a
 }
 
-function Ku(e) {
+function qu(e) {
   let t = [],
-    n = Math.floor(e.minX / Hu),
-    r = Math.floor(e.maxX / Hu),
-    i = Math.floor(e.minY / Hu),
-    a = Math.floor(e.maxY / Hu);
+    n = Math.floor(e.minX / Uu),
+    r = Math.floor(e.maxX / Uu),
+    i = Math.floor(e.minY / Uu),
+    a = Math.floor(e.maxY / Uu);
   for (let o = i; o <= a; o += 1)
     for (let i = n; i <= r; i += 1) t.push({
-      minX: Math.max(e.minX, i * Hu),
-      minY: Math.max(e.minY, o * Hu),
-      maxX: Math.min(e.maxX, (i + 1) * Hu - 1),
-      maxY: Math.min(e.maxY, (o + 1) * Hu - 1)
+      minX: Math.max(e.minX, i * Uu),
+      minY: Math.max(e.minY, o * Uu),
+      maxX: Math.min(e.maxX, (i + 1) * Uu - 1),
+      maxY: Math.min(e.maxY, (o + 1) * Uu - 1)
     });
   return t
 }
 
-function qu(e) {
+function Ju(e) {
   let t = (e == null ? void 0 : e.role) ?? (e == null ? void 0 : e.alliance_role);
   return t === `mod` || t === `admin` || t === `leader` ? t : `member`
 }
 
-function Ju(e) {
+function Yu(e) {
   return class extends e {
     async getAlliance() {
       let e = await this.request(`/alliance`, {
@@ -8429,7 +8443,7 @@ function Ju(e) {
         let e = await n.json();
         return {
           ...e,
-          templates: (e.templates ?? []).map(Wu),
+          templates: (e.templates ?? []).map(Gu),
           usedBytes: e.usedBytes ?? 0,
           byteLimit: e.byteLimit ?? 67108864,
           draftOptions: e.draftOptions ?? []
@@ -8445,7 +8459,7 @@ function Ju(e) {
         credentials: `include`,
         body: n
       });
-      if (r.status === q.CREATED || r.status === q.OK) return Wu(await r.json());
+      if (r.status === q.CREATED || r.status === q.OK) return Gu(await r.json());
       let i = await r.json().catch(() => ({}));
       throw i.error === `template_limit_reached` ? Error(g.alliance_template_limit_reached()) : i.error === `template_storage_limit_reached` ? Error(g.alliance_template_storage_limit_reached()) : i.error === `invalid_template_image` ? Error(g.alliance_template_invalid_image()) : i.error === `template_upload_rate_limited` ? Error(g.alliance_template_upload_rate_limited()) : r.status === q.FORBIDDEN ? Error(g.you_are_not_allowed_to_do_this()) : Error(g.unexpected_server_error())
     }
@@ -8458,7 +8472,7 @@ function Ju(e) {
         },
         body: JSON.stringify(t)
       });
-      if (n.status === q.OK) return Wu(await n.json());
+      if (n.status === q.OK) return Gu(await n.json());
       throw (await n.json().catch(() => ({}))).error === `template_upload_rate_limited` ? Error(g.alliance_template_upload_rate_limited()) : n.status === q.FORBIDDEN ? Error(g.you_are_not_allowed_to_do_this()) : Error(g.unexpected_server_error())
     }
     async patchAllianceTemplatePlacement(e, t) {
@@ -8482,7 +8496,7 @@ function Ju(e) {
         credentials: `include`,
         body: n
       });
-      if (r.status === q.OK) return Wu(await r.json());
+      if (r.status === q.OK) return Gu(await r.json());
       let i = await r.json().catch(() => ({}));
       throw i.error === `template_image_changed` ? Error(g.alliance_template_image_changed()) : i.error === `template_storage_limit_reached` ? Error(g.alliance_template_storage_limit_reached()) : i.error === `invalid_template_image` ? Error(g.alliance_template_invalid_image()) : i.error === `template_upload_rate_limited` ? Error(g.alliance_template_upload_rate_limited()) : r.status === q.FORBIDDEN ? Error(g.you_are_not_allowed_to_do_this()) : Error(g.unexpected_server_error())
     }
@@ -9196,7 +9210,7 @@ function Ju(e) {
     }
     async getAllianceHqWaybackEvents(e, t) {
       let n = new URLSearchParams;
-      n.set(`limit`, String((t == null ? void 0 : t.limit) ?? Pu.tools.wayback.hqLimit)), t != null && t.before && n.set(`before`, String(t.before)), t != null && t.area && (n.set(`minX`, String(t.area.minX)), n.set(`minY`, String(t.area.minY)), n.set(`maxX`, String(t.area.maxX)), n.set(`maxY`, String(t.area.maxY)));
+      n.set(`limit`, String((t == null ? void 0 : t.limit) ?? Fu.tools.wayback.hqLimit)), t != null && t.before && n.set(`before`, String(t.before)), t != null && t.area && (n.set(`minX`, String(t.area.minX)), n.set(`minY`, String(t.area.minY)), n.set(`maxX`, String(t.area.maxX)), n.set(`maxY`, String(t.area.maxY)));
       let r = await this.request(`/staff/dashboard/alliances/${e}/headquarters/events?${n.toString()}`, {
         credentials: `include`
       });
@@ -9205,12 +9219,12 @@ function Ju(e) {
       return r.json()
     }
     async getAdminAllianceHqArea(e, t) {
-      let n = Gu(t);
+      let n = Ku(t);
       if (n.length === 0) throw Error(g.unexpected_server_error());
       let r = await this.getAdminAllianceHqAreaChunk(e, n[0]),
         i = [...r.pixels];
-      for (let t = 1; t < n.length; t += Vu) {
-        let a = await Promise.all(n.slice(t, t + Vu).map(t => this.getAdminAllianceHqAreaChunk(e, t, r.eventHwm)));
+      for (let t = 1; t < n.length; t += Hu) {
+        let a = await Promise.all(n.slice(t, t + Hu).map(t => this.getAdminAllianceHqAreaChunk(e, t, r.eventHwm)));
         for (let e of a) i.push(...e.pixels)
       }
       return {
@@ -9221,11 +9235,11 @@ function Ju(e) {
     }
     async getAdminAllianceHqSelectArea(e, t, n) {
       var r;
-      let i = Ku(t),
+      let i = qu(t),
         a = Array(i.length),
         o = 0,
         s = Array.from({
-          length: Math.min(Uu, i.length)
+          length: Math.min(Wu, i.length)
         }, async () => {
           for (; o < i.length;) {
             let t = o;
@@ -9285,8 +9299,8 @@ function Ju(e) {
     async reverseAdminAllianceHqPixels(e, t, n, r = !1) {
       let i = 0,
         a = 0;
-      for (let o = 0; o < t.length; o += Bu) {
-        let s = await this.reverseAdminAllianceHqPixelChunk(e, t.slice(o, o + Bu), n, r);
+      for (let o = 0; o < t.length; o += Vu) {
+        let s = await this.reverseAdminAllianceHqPixelChunk(e, t.slice(o, o + Vu), n, r);
         i += s.reversed, a = s.eventHwm
       }
       return {
@@ -9362,7 +9376,7 @@ function Ju(e) {
           pixelsPainted: Number((e == null ? void 0 : e.pixelsPainted) ?? (e == null ? void 0 : e.pixels_painted) ?? 0),
           lastPixelLatitude: (e == null ? void 0 : e.lastPixelLatitude) ?? null,
           lastPixelLongitude: (e == null ? void 0 : e.lastPixelLongitude) ?? null,
-          role: qu(e),
+          role: Ju(e),
           timedOut: !!(e != null && e.timedOut),
           banned: !!(e != null && e.banned)
         }))
@@ -9398,7 +9412,7 @@ function Ju(e) {
           pixelsPainted: Number((e == null ? void 0 : e.pixelsPainted) ?? (e == null ? void 0 : e.pixels_painted) ?? 0),
           lastPixelLatitude: (e == null ? void 0 : e.lastPixelLatitude) ?? null,
           lastPixelLongitude: (e == null ? void 0 : e.lastPixelLongitude) ?? null,
-          role: qu(e),
+          role: Ju(e),
           timedOut: !!(e != null && e.timedOut),
           banned: !!(e != null && e.banned)
         })),
@@ -9621,9 +9635,9 @@ function Ju(e) {
     }
   }
 }
-var Yu = [`None`, `PoW`, `Turnstile`, `hCaptcha`, `OTP`];
+var Xu = [`None`, `PoW`, `Turnstile`, `hCaptcha`, `OTP`];
 
-function Xu(e) {
+function Zu(e) {
   return class extends e {
     async getUserAnticheat(e) {
       let t = await this.request(`/staff/dashboard/users/anticheat?id=${encodeURIComponent(e)}`, {
@@ -9735,7 +9749,7 @@ function Xu(e) {
   }
 }
 
-function Zu(e) {
+function Qu(e) {
   return class extends e {
     async autoReviewBan(e) {
       let t = await this.request(`/staff/dashboard/users/auto-review-ban`, {
@@ -9835,7 +9849,7 @@ function Zu(e) {
   }
 }
 
-function Qu(e) {
+function $u(e) {
   return class extends e {
     async getDeviceAttestChallenge() {
       let e = await this.request(`/device/attest/challenge`, {
@@ -9942,11 +9956,11 @@ function Qu(e) {
   }
 }
 
-function $u(e) {
+function ed(e) {
   if (!(e === void 0 || !Number.isFinite(e))) return Math.min(100, Math.max(1, Math.trunc(e)))
 }
 
-function ed(e) {
+function td(e) {
   var t;
   if (!e) return null;
   let n = null,
@@ -9964,11 +9978,11 @@ function ed(e) {
   let a = (n == null || (t = n.split(/[\\/]/).pop()) == null ? void 0 : t.trim()) ?? ``;
   return a && a !== `.` && a !== `..` ? a : null
 }
-async function td(e) {
+async function nd(e) {
   let t = await e.json().catch(() => ({}));
-  return new nd(typeof t.message == `string` && t.message ? t.message : e.statusText, e.status, typeof t.error == `string` ? t.error : `unknown`, Array.isArray(t.fields) ? t.fields : [])
+  return new rd(typeof t.message == `string` && t.message ? t.message : e.statusText, e.status, typeof t.error == `string` ? t.error : `unknown`, Array.isArray(t.fields) ? t.fields : [])
 }
-var nd = class extends Y {
+var rd = class extends Y {
   constructor(e, t, n, r = []) {
     super(e, t), c(this, `code`, void 0), c(this, `fields`, void 0), this.code = n, this.fields = r
   }
@@ -9992,11 +10006,11 @@ function Q(e) {
   return n ? `?${n}` : ``
 }
 
-function rd() {
+function id() {
   return crypto.randomUUID()
 }
 
-function id(e) {
+function ad(e) {
   return class extends e {
     async commerceRequest(e, t) {
       let n = await this.request(e, {
@@ -10005,7 +10019,7 @@ function id(e) {
       });
       if (!n.ok) {
         let e = await n.json().catch(() => ({}));
-        throw new nd(typeof e.message == `string` && e.message ? e.message : n.statusText, n.status, typeof e.error == `string` ? e.error : `unknown`, Array.isArray(e.fields) ? e.fields : [])
+        throw new rd(typeof e.message == `string` && e.message ? e.message : n.statusText, n.status, typeof e.error == `string` ? e.error : `unknown`, Array.isArray(e.fields) ? e.fields : [])
       }
       return n.json()
     }
@@ -10192,18 +10206,18 @@ function id(e) {
       let t = await this.request(`/staff/commerce/analytics/export${Q({...e})}`, {
         throwOnStatus: !1
       });
-      if (!t.ok) throw await td(t);
+      if (!t.ok) throw await nd(t);
       let n = t.headers.get(`X-Commerce-Export-Rows`),
         r = t.headers.get(`X-Commerce-Export-Truncated`);
       return {
         blob: await t.blob(),
-        filename: ed(t.headers.get(`Content-Disposition`)),
+        filename: td(t.headers.get(`Content-Disposition`)),
         rows: n !== null && /^\d+$/.test(n) ? Number(n) : null,
         truncated: r === `true` || r !== `false` && null
       }
     }
     listCommerceTransactions(e = {}) {
-      return this.commerceRequest(`/staff/commerce/purchases${Q({...e,limit:$u(e.limit)})}`)
+      return this.commerceRequest(`/staff/commerce/purchases${Q({...e,limit:ed(e.limit)})}`)
     }
     getCommerceTransaction(e) {
       return this.commerceRequest(`/staff/commerce/purchases/${e}`)
@@ -10217,7 +10231,7 @@ function id(e) {
         limit: n,
         ...r
       } = e;
-      return this.commerceRequest(`/staff/commerce/history${Q({...r,limit:$u(n),type:t==null?void 0:t.join(`,`)})}`)
+      return this.commerceRequest(`/staff/commerce/history${Q({...r,limit:ed(n),type:t==null?void 0:t.join(`,`)})}`)
     }
     async getStoreOffers(e) {
       let t = await this.request(`/store/offers${Q({platform:e})}`, {
@@ -10245,11 +10259,11 @@ function id(e) {
     }
   }
 }
-async function ad(e) {
-  return new Y(od(await e.json().catch(() => null)), e.status)
+async function od(e) {
+  return new Y(sd(await e.json().catch(() => null)), e.status)
 }
 
-function od(e) {
+function sd(e) {
   switch (e == null ? void 0 : e.error) {
     case `cosmetic_tag_exists`:
       return g.store_mgr_tag_exists();
@@ -10268,7 +10282,7 @@ function od(e) {
   }
 }
 
-function sd(e) {
+function cd(e) {
   return class extends e {
     async getUserFrames() {
       let e = await this.request(`/me/frames`, {
@@ -10358,7 +10372,7 @@ function sd(e) {
         credentials: `include`,
         body: t
       });
-      if (n.status !== q.OK) throw await ad(n);
+      if (n.status !== q.OK) throw await od(n);
       return n.json()
     }
     async postCreateFont(e) {
@@ -10367,7 +10381,7 @@ function sd(e) {
         credentials: `include`,
         body: JSON.stringify(e)
       });
-      if (t.status !== q.OK) throw await ad(t);
+      if (t.status !== q.OK) throw await od(t);
       return t.json()
     }
     async postCreateStyle(e) {
@@ -10376,7 +10390,7 @@ function sd(e) {
         credentials: `include`,
         body: JSON.stringify(e)
       });
-      if (t.status !== q.OK) throw await ad(t);
+      if (t.status !== q.OK) throw await od(t);
       return t.json()
     }
     async getAdminCosmetics(e) {
@@ -10398,7 +10412,7 @@ function sd(e) {
         credentials: `include`,
         body: JSON.stringify(t)
       });
-      if (n.status !== q.OK) throw await ad(n);
+      if (n.status !== q.OK) throw await od(n);
       return n.json()
     }
     async deleteAdminCosmetic(e) {
@@ -10406,7 +10420,7 @@ function sd(e) {
         method: `DELETE`,
         credentials: `include`
       });
-      if (t.status !== q.OK) throw await ad(t)
+      if (t.status !== q.OK) throw await od(t)
     }
     async getAdminBadges(e) {
       let t = new URLSearchParams;
@@ -10476,13 +10490,13 @@ function sd(e) {
     }
   }
 }
-var cd = [`all_owned`, `purchase_limit_reached`, `product_unavailable`];
+var ld = [`all_owned`, `purchase_limit_reached`, `product_unavailable`];
 
-function ld(e) {
-  return cd.includes(e)
+function ud(e) {
+  return ld.includes(e)
 }
 
-function ud(e, t = `bundles`) {
+function dd(e, t = `bundles`) {
   let n = t !== `bundles`;
   switch (e) {
     case `all_owned`:
@@ -10493,24 +10507,24 @@ function ud(e, t = `bundles`) {
       return n ? g.store_pack_refusal_unavailable() : g.store_bundle_refusal_unavailable()
   }
 }
-var dd = class extends Error {
+var fd = class extends Error {
     constructor(e) {
-      super(ud(e)), c(this, `code`, void 0), this.code = e, this.name = `CatalogRefusalError`
+      super(dd(e)), c(this, `code`, void 0), this.code = e, this.name = `CatalogRefusalError`
     }
   },
-  fd = class extends Error {
+  pd = class extends Error {
     constructor(e) {
       super(g.store_bundle_price_changed()), c(this, `price`, void 0), this.price = e, this.name = `CatalogPriceChangedError`
     }
   };
-async function pd(e) {
+async function md(e) {
   if (e.status !== q.CONFLICT) return null;
   let t = await e.clone().json().catch(() => null),
     n = t && typeof t == `object` ? t.code : void 0;
-  return ld(n) ? new dd(n) : null
+  return ud(n) ? new fd(n) : null
 }
 
-function md(e) {
+function hd(e) {
   return class extends e {
     async getStoreCatalog(e) {
       let t = await this.request(`/store/catalog?platform=${e}`, {
@@ -10545,20 +10559,20 @@ function md(e) {
       }
       if (n.status === q.CONFLICT) {
         let e = await n.json().catch(() => null);
-        if ((e == null ? void 0 : e.code) === `price_changed` && Number.isSafeInteger(e.price) && e.price > 0) throw new fd(e.price);
-        if (ld(e == null ? void 0 : e.code)) throw new dd(e.code)
+        if ((e == null ? void 0 : e.code) === `price_changed` && Number.isSafeInteger(e.price) && e.price > 0) throw new pd(e.price);
+        if (ud(e == null ? void 0 : e.code)) throw new fd(e.code)
       }
-      throw n.status === q.FORBIDDEN ? Error(g.store_bundle_not_enough_currency()) : n.status === q.NOT_FOUND ? new dd(`product_unavailable`) : n.status === q.UNAUTHORIZED ? Error(g.you_are_not_logged_in()) : n.status === q.TOO_MANY_REQUESTS ? Error(g.you_or_someone_in_your_network_is_making_a_lot_of_requests_to_the_server()) : Error(g.unexpected_server_error())
+      throw n.status === q.FORBIDDEN ? Error(g.store_bundle_not_enough_currency()) : n.status === q.NOT_FOUND ? new fd(`product_unavailable`) : n.status === q.UNAUTHORIZED ? Error(g.you_are_not_logged_in()) : n.status === q.TOO_MANY_REQUESTS ? Error(g.you_or_someone_in_your_network_is_making_a_lot_of_requests_to_the_server()) : Error(g.unexpected_server_error())
     }
   }
 }
-var hd = [`gift_self`, `gift_recipient_not_found`, `gift_recipient_unavailable`];
-
-function gd(e) {
-  return hd.includes(e)
-}
+var gd = [`gift_self`, `gift_recipient_not_found`, `gift_recipient_unavailable`];
 
 function _d(e) {
+  return gd.includes(e)
+}
+
+function vd(e) {
   switch (e) {
     case `gift_self`:
       return g.store_gift_recipient_self();
@@ -10574,26 +10588,26 @@ function _d(e) {
       return g.store_bundle_refusal_unavailable()
   }
 }
-var vd = class extends Error {
+var yd = class extends Error {
   constructor(e) {
-    super(_d(e)), c(this, `code`, void 0), this.code = e, this.name = `GiftRefusalError`
+    super(vd(e)), c(this, `code`, void 0), this.code = e, this.name = `GiftRefusalError`
   }
 };
-async function yd(e) {
+async function bd(e) {
   if (e.status !== q.CONFLICT) return null;
   let t = await e.clone().json().catch(() => null),
     n = t && typeof t == `object` ? t.code : void 0;
-  return gd(n) || ld(n) ? new vd(n) : null
+  return _d(n) || ud(n) ? new yd(n) : null
 }
 
-function bd(e) {
+function xd(e) {
   let t = e.trim().replace(/^#/, ``);
   if (!/^\d{1,10}$/.test(t)) return null;
   let n = Number(t);
   return n > 0 && n <= 2147483647 ? n : null
 }
 
-function xd(e) {
+function Sd(e) {
   return class extends e {
     async getGiftRecipient(e, t) {
       let n = await this.request(`/store/gift-recipient/${e}`, {
@@ -10601,16 +10615,16 @@ function xd(e) {
           throwOnStatus: !1,
           signal: t
         }),
-        r = await yd(n);
+        r = await bd(n);
       if (r) throw r;
       if (n.status !== q.OK) throw Error(g.unexpected_server_error());
       return await n.json()
     }
   }
 }
-var Sd = 30 * z.minute;
+var Cd = 30 * z.minute;
 
-function Cd(e) {
+function wd(e) {
   return class extends e {
     constructor(...e) {
       super(...e), c(this, `lastHotspotRequestAt`, 0)
@@ -10674,7 +10688,7 @@ function Cd(e) {
       throw Error(g.leaderboard_disabled_temporarily())
     }
     refreshHotspotsIfStale() {
-      Date.now() - this.lastHotspotRequestAt < Sd || (this.lastHotspotRequestAt = Date.now(), this.request(`/map/hotspots`, {
+      Date.now() - this.lastHotspotRequestAt < Cd || (this.lastHotspotRequestAt = Date.now(), this.request(`/map/hotspots`, {
         credentials: `include`,
         keepalive: !0,
         throwOnStatus: !1
@@ -10696,14 +10710,14 @@ function Cd(e) {
   }
 }
 
-function wd(e) {
+function Td(e) {
   let t = new URLSearchParams({
     since: e.since.toISOString(),
     until: e.until.toISOString()
   });
   return e.userId && t.set(`userId`, String(e.userId)), e.beforeId && t.set(`beforeId`, String(e.beforeId)), t.toString()
 }
-async function Td(e) {
+async function Ed(e) {
   let t = await e.json().catch(() => null);
   switch (t == null ? void 0 : t.error) {
     case `invalid_filter`:
@@ -10717,27 +10731,27 @@ async function Td(e) {
   }
 }
 
-function Ed(e) {
+function Dd(e) {
   return class extends e {
     async getDashboardTraceViews(e) {
-      let t = await this.request(`/staff/dashboard/view-logs/views?${wd(e)}`);
-      if (t.status !== q.OK) throw await Td(t);
+      let t = await this.request(`/staff/dashboard/view-logs/views?${Td(e)}`);
+      if (t.status !== q.OK) throw await Ed(t);
       return t.json()
     }
     async getDashboardTraceView(e) {
       let t = await this.request(`/staff/dashboard/view-logs/views/${encodeURIComponent(e)}`);
-      if (t.status !== q.OK) throw await Td(t);
+      if (t.status !== q.OK) throw await Ed(t);
       return t.json()
     }
     async getDashboardTraceEvents(e) {
-      let t = await this.request(`/staff/dashboard/view-logs/events?${wd(e)}`);
-      if (t.status !== q.OK) throw await Td(t);
+      let t = await this.request(`/staff/dashboard/view-logs/events?${Td(e)}`);
+      if (t.status !== q.OK) throw await Ed(t);
       return t.json()
     }
   }
 }
 
-function Dd(e) {
+function Od(e) {
   return class extends e {
     async postCaptchaSession(e, t = `include`) {
       let n = await this.request(`/anticheat/captcha/session`, {
@@ -10805,7 +10819,7 @@ function Dd(e) {
     }
   }
 }
-var Od = {
+var kd = {
     griefing: g.griefing(),
     "multi-accounting": g.multi_accounting(),
     "hate-speech": g.hate_speech(),
@@ -10814,7 +10828,7 @@ var Od = {
     "inappropriate-content": g.inappropriate_content(),
     other: g.breaking_the_rules()
   },
-  kd = {
+  Ad = {
     doxxing: g.doxxing_description(),
     "hate-speech": g.hate_speech_description(),
     griefing: g.griefing_description(),
@@ -10823,7 +10837,7 @@ var Od = {
     "inappropriate-content": g.inappropriate_content_description(),
     other: g.breaking_the_rules_description()
   },
-  Ad = {
+  jd = {
     doxxing: `text-red-600`,
     "hate-speech": `text-red-400`,
     "inappropriate-content": `text-amber-500`,
@@ -10832,7 +10846,7 @@ var Od = {
     griefing: `text-amber-200`,
     other: `text-cyan-600`
   },
-  jd = {
+  Md = {
     doxxing: 0,
     "hate-speech": 1,
     "inappropriate-content": 2,
@@ -10841,7 +10855,7 @@ var Od = {
     other: 5,
     griefing: 6
   },
-  Md = {
+  Nd = {
     griefing: `topic-2`,
     "inappropriate-content": `topic-1`,
     bot: `topic-3`,
@@ -10850,21 +10864,21 @@ var Od = {
     doxxing: `topic-1`,
     other: ``
   },
-  Nd = 365 * z.day;
+  Pd = 365 * z.day;
 
-function Pd(e) {
+function Fd(e) {
   if (!e) return null;
   let t = (e instanceof Date ? e : new Date(e)).getTime();
   return Number.isFinite(t) ? t : null
 }
 
-function Fd(e, t = Date.now()) {
-  let n = Pd(e);
-  return n !== null && n - t >= Nd
+function Id(e, t = Date.now()) {
+  let n = Fd(e);
+  return n !== null && n - t >= Pd
 }
 
-function Id(e, t = Date.now()) {
-  let n = Pd(e);
+function Ld(e, t = Date.now()) {
+  let n = Fd(e);
   if (n === null || n <= t) return {
     days: 0,
     hours: 0,
@@ -10877,7 +10891,7 @@ function Id(e, t = Date.now()) {
     minutes: r % 60
   }
 }
-var Ld = [{
+var Rd = [{
   key: `email`,
   example: `email:carlos*`
 }, {
@@ -10906,7 +10920,7 @@ var Ld = [{
   example: `stripe:cus_ABC123`
 }];
 
-function Rd(e, t) {
+function zd(e, t) {
   let n = t ?? ``;
   switch (e) {
     case `search_empty`:
@@ -10920,7 +10934,7 @@ function Rd(e, t) {
     case `search_unknown_filter`:
       return g.user_search_error_unknown_filter({
         filter: n,
-        filters: Ld.map(e => e.key).join(`, `)
+        filters: Rd.map(e => e.key).join(`, `)
       });
     case `search_invalid_value`:
       return g.user_search_error_invalid_value({
@@ -10943,7 +10957,7 @@ function Rd(e, t) {
   }
 }
 
-function zd(e) {
+function Bd(e) {
   return class extends e {
     async getModeratorTickets() {
       let e = await this.request(`/staff/tickets/get`, {
@@ -10952,7 +10966,7 @@ function zd(e) {
       });
       if (e.status !== q.OK) throw new Y(g.unexpected_server_error(), e.status);
       let t = await e.json();
-      for (let e of t.tickets) e.reports.sort((e, t) => jd[e.reason] - jd[t.reason]);
+      for (let e of t.tickets) e.reports.sort((e, t) => Md[e.reason] - Md[t.reason]);
       return t
     }
     async countMyTicketsClosedToday() {
@@ -11028,7 +11042,15 @@ function zd(e) {
       });
       if (t.status === q.CONFLICT) {
         let e = await t.json().catch(() => ({}));
-        throw (e == null ? void 0 : e.error) === `reversal_already_pending` ? new Y(g.ticket_reversal_already_pending(), q.CONFLICT) : new Y(g.unexpected_server_error(), q.CONFLICT)
+        switch (e == null ? void 0 : e.error) {
+          case `reversal_already_pending`:
+            throw new Y(g.ticket_reversal_already_pending(), q.CONFLICT);
+          case `ticket_changed_by_other`:
+            throw new Y(g.ticket_reversal_changed_by_other(), q.CONFLICT);
+          case `nothing_to_contest`:
+            throw new Y(g.ticket_reversal_nothing_to_contest(), q.CONFLICT)
+        }
+        throw new Y(g.unexpected_server_error(), q.CONFLICT)
       }
       if (t.status !== q.OK) throw new Y(g.unexpected_server_error(), t.status);
       return t.json()
@@ -11053,9 +11075,53 @@ function zd(e) {
       if (t.status !== q.OK) throw new Y(g.unexpected_server_error(), t.status);
       return t.json()
     }
+    async getMyTickets(e) {
+      let t = new URLSearchParams({
+        page: String(e.page),
+        pageSize: String(e.pageSize)
+      });
+      e.sortBy && t.set(`sortBy`, e.sortBy), e.sortDir && t.set(`sortDir`, e.sortDir), e.status && t.set(`status`, e.status), e.reason && t.set(`reason`, e.reason), e.changedByOthers && t.set(`changedByOthers`, `true`), e.dateFrom && t.set(`dateFrom`, e.dateFrom), e.dateTo && t.set(`dateTo`, e.dateTo);
+      let n = await this.request(`/staff/tickets/mine?${t}`, {
+        method: `GET`,
+        credentials: `include`
+      });
+      if (n.status !== q.OK) throw new Y(g.unexpected_server_error(), n.status);
+      return n.json()
+    }
+    async getMyTicket(e) {
+      let t = await this.request(`/staff/tickets/mine/${encodeURIComponent(e)}`, {
+        method: `GET`,
+        credentials: `include`
+      });
+      if (t.status !== q.OK) throw new Y(g.unexpected_server_error(), t.status);
+      return (await t.json()).ticket
+    }
+    async getMyTicketStats(e) {
+      let t = new URLSearchParams;
+      e.dateFrom && t.set(`dateFrom`, e.dateFrom), e.dateTo && t.set(`dateTo`, e.dateTo);
+      let n = await this.request(`/staff/tickets/mine/stats?${t}`, {
+        method: `GET`,
+        credentials: `include`
+      });
+      if (n.status !== q.OK) throw new Y(g.unexpected_server_error(), n.status);
+      return n.json()
+    }
+    async getMyTicketRequests(e) {
+      let t = new URLSearchParams({
+        page: String(e.page),
+        pageSize: String(e.pageSize)
+      });
+      e.status && t.set(`status`, e.status), e.kind && t.set(`kind`, e.kind);
+      let n = await this.request(`/staff/tickets/mine/requests?${t}`, {
+        method: `GET`,
+        credentials: `include`
+      });
+      if (n.status !== q.OK) throw new Y(g.unexpected_server_error(), n.status);
+      return n.json()
+    }
     async listTicketReversals(e = {}) {
       let t = new URLSearchParams;
-      e.status && t.set(`status`, e.status), e.page != null && t.set(`page`, String(e.page)), e.pageSize != null && t.set(`pageSize`, String(e.pageSize));
+      e.status && t.set(`status`, e.status), e.kind && t.set(`kind`, e.kind), e.page != null && t.set(`page`, String(e.page)), e.pageSize != null && t.set(`pageSize`, String(e.pageSize));
       let n = `/staff/tickets/reversals${t.toString()?`?${t.toString()}`:``}`,
         r = await this.request(n, {
           method: `GET`,
@@ -11081,8 +11147,16 @@ function zd(e) {
           notes: n
         })
       });
-      if (r.status === q.FORBIDDEN) throw new Y(g.ticket_reversal_cannot_self_review(), q.FORBIDDEN);
-      if (r.status === q.CONFLICT) throw new Y(g.ticket_reversal_already_reviewed(), q.CONFLICT);
+      if (r.status === q.FORBIDDEN || r.status === q.CONFLICT) {
+        let e = await r.json().catch(() => ({}));
+        switch (e == null ? void 0 : e.error) {
+          case `cannot_review_own_action`:
+            throw new Y(g.ticket_reversal_cannot_review_own_action(), r.status);
+          case `ticket_changed`:
+            throw new Y(g.ticket_reversal_ticket_changed(), r.status)
+        }
+        throw new Y(r.status === q.FORBIDDEN ? g.ticket_reversal_cannot_self_review() : g.ticket_reversal_already_reviewed(), r.status)
+      }
       if (r.status !== q.OK) throw new Y(g.unexpected_server_error(), r.status)
     }
     async getOpenTicketsSummary() {
@@ -11173,7 +11247,7 @@ function zd(e) {
       });
       if (t.status === q.BAD_REQUEST || t.status === q.UNPROCESSABLE_ENTITY) {
         let e = await t.json().catch(() => null);
-        throw new Y(Rd(e == null ? void 0 : e.error, e == null ? void 0 : e.field), t.status)
+        throw new Y(zd(e == null ? void 0 : e.error, e == null ? void 0 : e.field), t.status)
       }
       if (t.status !== q.OK) throw new Y(g.unexpected_server_error(), t.status);
       return t.json()
@@ -11471,7 +11545,7 @@ function zd(e) {
   }
 }
 
-function Bd(e) {
+function Vd(e) {
   return class extends e {
     async notificationJSON(e, t = {}) {
       var n, r;
@@ -11658,13 +11732,13 @@ function Bd(e) {
     }
   }
 }
-var Vd = [`coupon_invalid`, `coupon_expired`, `coupon_exhausted`, `coupon_not_eligible`, `coupon_not_applicable`, `promotions_unavailable`];
-
-function Hd(e) {
-  return Vd.includes(e)
-}
+var Hd = [`coupon_invalid`, `coupon_expired`, `coupon_exhausted`, `coupon_not_eligible`, `coupon_not_applicable`, `promotions_unavailable`];
 
 function Ud(e) {
+  return Hd.includes(e)
+}
+
+function Wd(e) {
   switch (e) {
     case `coupon_invalid`:
       return g.store_coupon_error_invalid();
@@ -11682,22 +11756,22 @@ function Ud(e) {
       return g.store_coupon_error_rate_limited()
   }
 }
-var Wd = class extends Error {
+var Gd = class extends Error {
   constructor(e, t) {
-    super(Ud(e)), c(this, `code`, void 0), c(this, `couponCode`, void 0), this.code = e, this.couponCode = t, this.name = `CouponError`
+    super(Wd(e)), c(this, `code`, void 0), c(this, `couponCode`, void 0), this.code = e, this.couponCode = t, this.name = `CouponError`
   }
 };
 
-function Gd(e) {
+function Kd(e) {
   return typeof e == `object` && !!e && !Array.isArray(e)
 }
 
-function Kd(e) {
+function qd(e) {
   return e === `stripe` || e === `fastspring`
 }
 
-function qd(e) {
-  if (!Gd(e)) return null;
+function Jd(e) {
+  if (!Kd(e)) return null;
   let {
     id: t,
     name: n,
@@ -11711,7 +11785,7 @@ function qd(e) {
   } = e;
   if (typeof t != `number` || !Number.isSafeInteger(t) || r !== `sale` && r !== `coupon` || i !== `percent` && i !== `fixed`) return null;
   let u = {};
-  if (Gd(o))
+  if (Kd(o))
     for (let [e, t] of Object.entries(o)) /^[A-Z]{3}$/.test(e) && Number.isSafeInteger(t) && t > 0 && (u[e] = t);
   return {
     id: t,
@@ -11722,20 +11796,20 @@ function qd(e) {
     fixedAmounts: Object.keys(u).length ? u : null,
     startsAt: typeof s == `string` ? s : ``,
     endsAt: typeof c == `string` ? c : ``,
-    providers: Array.isArray(l) ? l.filter(Kd) : [],
+    providers: Array.isArray(l) ? l.filter(qd) : [],
     couponApplied: e.couponApplied === !0,
     couponSuperseded: e.couponSuperseded === !0
   }
 }
-async function Jd(e, t) {
+async function Yd(e, t) {
   let n = e.status === q.TOO_MANY_REQUESTS && !!t;
   if (e.status !== q.BAD_REQUEST && !n) return null;
   let r = await e.json().catch(() => null),
-    i = Gd(r) ? r.error : null;
-  return n ? i === `rate_limited` ? new Wd(`rate_limited`, t) : null : Hd(i) ? new Wd(i, t) : null
+    i = Kd(r) ? r.error : null;
+  return n ? i === `rate_limited` ? new Gd(`rate_limited`, t) : null : Ud(i) ? new Gd(i, t) : null
 }
 
-function Yd(e) {
+function Xd(e) {
   return e ? {
     checkout_id: e.checkoutId,
     ...e.visitorId ? {
@@ -11745,23 +11819,23 @@ function Yd(e) {
   } : {}
 }
 
-function Xd(e) {
-  return Gd(e) ? {
+function Zd(e) {
+  return Kd(e) ? {
     ...e,
-    promotion: qd(e.promotion)
+    promotion: Jd(e.promotion)
   } : e
 }
-var Zd = [`open`, `complete`, `expired`],
-  Qd = [`droplets`, `prism`];
+var Qd = [`open`, `complete`, `expired`],
+  $d = [`droplets`, `prism`];
 
-function $d(e) {
-  return Qd.map(t => ({
+function ef(e) {
+  return $d.map(t => ({
     currency: t,
     amount: e.reduce((e, n) => e + (n.currency === t ? n.amount : 0), 0)
   })).filter(e => e.amount > 0)
 }
 
-function ef(e) {
+function tf(e) {
   return class extends e {
     async driveStatus() {
       let e = await this.request(`/drive/status`, {
@@ -11809,20 +11883,20 @@ function ef(e) {
             ...r ? {
               gift_recipient_id: r
             } : {},
-            ...Yd(n)
+            ...Xd(n)
           })
         }),
-        a = await Jd(i, t);
+        a = await Yd(i, t);
       if (a) throw a;
-      let o = r ? await yd(i) : null;
+      let o = r ? await bd(i) : null;
       if (o) throw o;
-      let s = await pd(i);
+      let s = await md(i);
       if (s) throw s;
       if (i.status === q.TOO_MANY_REQUESTS) throw new J(g.you_or_someone_in_your_network_is_making_a_lot_of_requests_to_the_server());
       if (i.status === q.UNAUTHORIZED) throw Error(g.you_are_not_logged_in());
       if (i.status === q.UNAVAILABLE_FOR_LEGAL_REASONS) throw Error(g.account_suspended_message());
       if (i.status !== q.OK) throw i.status >= 500 || i.status === q.REQUEST_TIMEOUT ? new du(g.payment_checkout_failed()) : Error(g.payment_checkout_failed());
-      let c = Xd(await i.json()),
+      let c = Zd(await i.json()),
         {
           expiresInMs: l
         } = c;
@@ -11849,7 +11923,7 @@ function ef(e) {
       let {
         status: n
       } = await t.json();
-      return Zd.includes(n) ? n : null
+      return Qd.includes(n) ? n : null
     }
     async createFastspringSession(e, t = !1, n, r, i) {
       let a = await this.request(`/payment/fastspring/session`, {
@@ -11865,14 +11939,14 @@ function ef(e) {
             ...i ? {
               gift_recipient_id: i
             } : {},
-            ...Yd(r)
+            ...Xd(r)
           })
         }),
-        o = await Jd(a, n);
+        o = await Yd(a, n);
       if (o) throw o;
-      let s = i ? await yd(a) : null;
+      let s = i ? await bd(a) : null;
       if (s) throw s;
-      let c = await pd(a);
+      let c = await md(a);
       if (c) throw c;
       if (a.status === q.TOO_MANY_REQUESTS) throw new J(g.you_or_someone_in_your_network_is_making_a_lot_of_requests_to_the_server());
       if (a.status === q.UNAUTHORIZED) throw Error(g.you_are_not_logged_in());
@@ -11883,7 +11957,7 @@ function ef(e) {
         }
         throw a.status >= 500 || a.status === q.REQUEST_TIMEOUT ? new du(g.payment_checkout_failed()) : Error(g.payment_checkout_failed())
       }
-      return Xd(await a.json())
+      return Zd(await a.json())
     }
     async refreshFastspringOrder(e) {
       let t = await this.request(`/payment/fastspring/refresh-order/${e}`, {
@@ -11985,7 +12059,7 @@ function ef(e) {
   }
 }
 
-function tf(e, t) {
+function nf(e, t) {
   let n = {};
   for (let r of e) {
     let e = t(r),
@@ -11995,10 +12069,10 @@ function tf(e, t) {
   return n
 }
 
-function nf(e) {
+function rf(e) {
   return class extends e {
     async paint(e) {
-      let t = tf(e, e => `t=(${e.tile[0]},${e.tile[1]}),s=${e.season}`),
+      let t = nf(e, e => `t=(${e.tile[0]},${e.tile[1]}),s=${e.season}`),
         n = {
           season: e[0].season,
           tiles: Object.values(t).map(e => ({
@@ -12158,7 +12232,7 @@ function nf(e) {
       return a.json()
     }
     async sendPaintRequests(e, t, n, r) {
-      let i = tf(e, e => `t=(${e.tile[0]},${e.tile[1]}),s=${e.season}`),
+      let i = nf(e, e => `t=(${e.tile[0]},${e.tile[1]}),s=${e.season}`),
         a = (await Promise.all(Object.values(i).map(async e => {
           let [r, i] = e[0].tile, a = e[0].season, o = {
             colors: e.map(e => e.colorIdx),
@@ -12198,8 +12272,8 @@ function nf(e) {
       }
     }
     async adminAutoPainterPaint(e, t, n, r = {}) {
-      let i = rf(e),
-        a = await af(i),
+      let i = af(e),
+        a = await of(i),
         o = new FormData;
       o.append(`fingerprint`, t), o.append(`season`, i.season.toString()), o.append(`px0`, i.offsetX.toString()), o.append(`py0`, i.offsetY.toString()), o.append(`width`, i.width.toString()), o.append(`height`, i.height.toString()), o.append(`pixels`, e.length.toString()), o.append(`bitmap`, a, `auto-painter.png`), o.append(`userId`, n.toString()), o.append(`missing`, String(r.missing ?? !1)), o.append(`incorrect`, String(r.incorrect ?? !1)), o.append(`showOnLeaderboard`, String(r.showOnLeaderboard ?? !1));
       let s = await this.request(`/staff/tools/auto-painter/paint`, {
@@ -12275,13 +12349,13 @@ function nf(e) {
   }
 }
 
-function rf(e) {
+function af(e) {
   var t;
   if (!e.length) throw Error(`Auto painter request does not contain any pixels.`);
   let n = e[0].season;
   for (let t of e)
     if (t.season !== n) throw Error(`Auto painter requests cannot mix seasons.`);
-  let r = (t = Du.seasons) == null ? void 0 : t[n];
+  let r = (t = Ou.seasons) == null ? void 0 : t[n];
   if (!r) throw Error(`Invalid season selected for auto painter request.`);
   let i = r.tileSize,
     a = 1 / 0,
@@ -12308,7 +12382,7 @@ function rf(e) {
     }
     of l) {
     var p;
-    let r = (p = Du.colors) == null ? void 0 : p[n];
+    let r = (p = Ou.colors) == null ? void 0 : p[n];
     if (!r) throw Error(`Unknown palette color index: ${n}`);
     let i = e - a,
       s = ((t - o) * u + i) * 4,
@@ -12324,8 +12398,8 @@ function rf(e) {
     season: n
   }
 }
-async function af(e) {
-  let t = of(e.width, e.height),
+async function of(e) {
+  let t = sf(e.width, e.height),
     n = t.getContext(`2d`);
   if (!n) throw Error(`Canvas API is not available to encode auto painter bitmap.`);
   let r = n.createImageData(e.width, e.height);
@@ -12342,7 +12416,7 @@ async function af(e) {
   })
 }
 
-function of(e, t) {
+function sf(e, t) {
   if (typeof OffscreenCanvas < `u`) return new OffscreenCanvas(e, t);
   if (typeof document < `u`) {
     let n = document.createElement(`canvas`);
@@ -12350,8 +12424,8 @@ function of(e, t) {
   }
   throw Error(`Canvas API is not available in the current environment.`)
 }
-var sf = `/staff/dashboard/metrics/players`;
-async function cf(e) {
+var cf = `/staff/dashboard/metrics/players`;
+async function lf(e) {
   let t = await e.json().catch(() => null);
   switch (t == null ? void 0 : t.error) {
     case `range_too_long`:
@@ -12374,66 +12448,66 @@ async function cf(e) {
   return new Y(g.unexpected_server_error(), e.status)
 }
 
-function lf(e) {
+function uf(e) {
   return class extends e {
     async getPlayerMetricsOptions() {
-      let e = await this.request(`${sf}/options`, {
+      let e = await this.request(`${cf}/options`, {
         method: `GET`
       });
-      if (e.status !== q.OK) throw await cf(e);
+      if (e.status !== q.OK) throw await lf(e);
       return e.json()
     }
     async queryPlayerMetrics(e, t) {
-      let n = await this.request(`${sf}/query`, {
+      let n = await this.request(`${cf}/query`, {
         method: `POST`,
         body: JSON.stringify(e),
         signal: t
       });
-      if (n.status !== q.OK) throw await cf(n);
+      if (n.status !== q.OK) throw await lf(n);
       return n.json()
     }
     async getPlayerDashboards() {
-      let e = await this.request(`${sf}/dashboards`, {
+      let e = await this.request(`${cf}/dashboards`, {
         method: `GET`
       });
-      if (e.status !== q.OK) throw await cf(e);
+      if (e.status !== q.OK) throw await lf(e);
       return e.json()
     }
     async createPlayerDashboard(e) {
-      let t = await this.request(`${sf}/dashboards`, {
+      let t = await this.request(`${cf}/dashboards`, {
         method: `POST`,
         body: JSON.stringify(e)
       });
-      if (t.status !== q.CREATED) throw await cf(t);
+      if (t.status !== q.CREATED) throw await lf(t);
       return t.json()
     }
     async updatePlayerDashboard(e, t) {
-      let n = await this.request(`${sf}/dashboards/${e}`, {
+      let n = await this.request(`${cf}/dashboards/${e}`, {
         method: `PUT`,
         body: JSON.stringify(t)
       });
-      if (n.status !== q.OK) throw await cf(n);
+      if (n.status !== q.OK) throw await lf(n);
       return n.json()
     }
     async deletePlayerDashboard(e) {
-      let t = await this.request(`${sf}/dashboards/${e}`, {
+      let t = await this.request(`${cf}/dashboards/${e}`, {
         method: `DELETE`
       });
-      if (t.status !== q.NO_CONTENT) throw await cf(t)
+      if (t.status !== q.NO_CONTENT) throw await lf(t)
     }
     async setPlayerDashboardDefault(e) {
-      let t = await this.request(`${sf}/dashboards/default`, {
+      let t = await this.request(`${cf}/dashboards/default`, {
         method: `PUT`,
         body: JSON.stringify({
           key: e
         })
       });
-      if (t.status !== q.NO_CONTENT) throw await cf(t)
+      if (t.status !== q.NO_CONTENT) throw await lf(t)
     }
   }
 }
 
-function uf(e) {
+function df(e) {
   return class extends e {
     async protectionRequest(e, t) {
       let n = await this.request(`/staff/dashboard/protections${e}`, t);
@@ -12465,12 +12539,12 @@ function uf(e) {
     }
   }
 }
-var df = `/staff/dashboard/metrics/revenue`,
-  ff = [`onboardingArm`, `loginMethod`, `alliance`, `device`, `os`, `browser`],
-  pf = [`lt5`, `5_20`, `20_50`, `50_100`, `100_500`, `500_1000`, `gte1000`],
-  mf = [`today`, `1d`, `5d`, `30d`, `90d`, `180d`, `365d`];
+var ff = `/staff/dashboard/metrics/revenue`,
+  pf = [`onboardingArm`, `loginMethod`, `alliance`, `device`, `os`, `browser`],
+  mf = [`lt5`, `5_20`, `20_50`, `50_100`, `100_500`, `500_1000`, `gte1000`],
+  hf = [`today`, `1d`, `5d`, `30d`, `90d`, `180d`, `365d`];
 
-function hf(e, t = {}) {
+function gf(e, t = {}) {
   let n = new URLSearchParams({
       start: e.start,
       end: e.end,
@@ -12489,7 +12563,7 @@ function hf(e, t = {}) {
   return n.toString()
 }
 
-function gf(e, t) {
+function _f(e, t) {
   switch (e) {
     case `range_too_long`:
       return g.player_metrics_error_range_too_long();
@@ -12537,50 +12611,50 @@ function gf(e, t) {
   }
   return t === q.SERVICE_UNAVAILABLE ? g.revenue_error_unavailable() : g.unexpected_server_error()
 }
-var _f = class extends Y {
+var vf = class extends Y {
   constructor(e, t, n) {
     super(e, t), c(this, `code`, void 0), this.code = n
   }
 };
-async function vf(e) {
+async function yf(e) {
   let t = await e.json().catch(() => null),
     n = typeof(t == null ? void 0 : t.error) == `string` ? t.error : ``,
     r = Number(e.headers.get(`Retry-After`));
-  return new _f(n === `rate_limited` && Number.isFinite(r) && r > 0 ? g.revenue_export_rate_limited_wait({
+  return new vf(n === `rate_limited` && Number.isFinite(r) && r > 0 ? g.revenue_export_rate_limited_wait({
     seconds: Math.ceil(r)
-  }) : gf(n, e.status), e.status, n)
+  }) : _f(n, e.status), e.status, n)
 }
 
-function yf(e) {
+function bf(e) {
   return class extends e {
     async revenueGet(e, t = ``, n) {
-      let r = await this.request(`${df}${e}${t?`?${t}`:``}`, {
+      let r = await this.request(`${ff}${e}${t?`?${t}`:``}`, {
         method: `GET`,
         signal: n,
         throwOnStatus: !1
       });
-      if (r.status !== q.OK) throw await vf(r);
+      if (r.status !== q.OK) throw await yf(r);
       return r.json()
     }
     getRevenueOptions() {
       return this.revenueGet(`/options`)
     }
     getRevenueOverview(e, t) {
-      return this.revenueGet(`/overview`, hf(e), t)
+      return this.revenueGet(`/overview`, gf(e), t)
     }
     getRevenueCustomers(e, t, n) {
       let r = {
         cohorts: t.cohorts
       };
-      return t.experiment && (r.experiment = t.experiment), this.revenueGet(`/customers`, hf(e, r), n)
+      return t.experiment && (r.experiment = t.experiment), this.revenueGet(`/customers`, gf(e, r), n)
     }
     getRevenueTopSpenders(e, t, n) {
-      return this.revenueGet(`/customers/top-spenders`, hf(e, {
+      return this.revenueGet(`/customers/top-spenders`, gf(e, {
         limit: t
       }), n)
     }
     getRevenueProductsGeo(e, t) {
-      return this.revenueGet(`/products-geo`, hf(e), t)
+      return this.revenueGet(`/products-geo`, gf(e), t)
     }
     getRevenueFxLive(e) {
       return this.revenueGet(`/fx/live`, ``, e)
@@ -12590,13 +12664,13 @@ function yf(e) {
       return this.revenueGet(`/fx/history`, n.toString(), t)
     }
     getRevenuePromotions(e, t) {
-      return this.revenueGet(`/promotions`, hf(e), t)
+      return this.revenueGet(`/promotions`, gf(e), t)
     }
     getRevenueEconomy(e, t) {
-      return this.revenueGet(`/economy`, hf(e), t)
+      return this.revenueGet(`/economy`, gf(e), t)
     }
     getRevenueQuality(e, t) {
-      return this.revenueGet(`/quality`, hf(e), t)
+      return this.revenueGet(`/quality`, gf(e), t)
     }
     getRevenueTargets(e, t) {
       return this.revenueGet(`/targets`, `year=${e}`, t)
@@ -12607,7 +12681,7 @@ function yf(e) {
         note: t.note
       };
       t.lockVersion != null && (n.lockVersion = t.lockVersion);
-      let r = await this.request(`${df}/targets/${encodeURIComponent(e)}`, {
+      let r = await this.request(`${ff}/targets/${encodeURIComponent(e)}`, {
         method: `PUT`,
         headers: {
           "Content-Type": `application/json`,
@@ -12616,57 +12690,57 @@ function yf(e) {
         body: JSON.stringify(n),
         throwOnStatus: !1
       });
-      if (r.status !== q.OK) throw await vf(r)
+      if (r.status !== q.OK) throw await yf(r)
     }
     async deleteRevenueTarget(e, t) {
-      let n = await this.request(`${df}/targets/${encodeURIComponent(e)}?lockVersion=${t}`, {
+      let n = await this.request(`${ff}/targets/${encodeURIComponent(e)}?lockVersion=${t}`, {
         method: `DELETE`,
         headers: {
           "Idempotency-Key": crypto.randomUUID()
         },
         throwOnStatus: !1
       });
-      if (n.status !== q.OK) throw await vf(n)
+      if (n.status !== q.OK) throw await yf(n)
     }
     async downloadRevenueExport(e, t, n = {}) {
-      let r = await this.request(`${df}/export?${hf(e,{...n,section:t})}`, {
+      let r = await this.request(`${ff}/export?${gf(e,{...n,section:t})}`, {
         method: `GET`,
         throwOnStatus: !1
       });
-      if (r.status !== q.OK) throw await vf(r);
+      if (r.status !== q.OK) throw await yf(r);
       let i = r.headers.get(`X-Revenue-Export-Rows`);
       return {
         blob: await r.blob(),
-        filename: ed(r.headers.get(`Content-Disposition`)),
+        filename: td(r.headers.get(`Content-Disposition`)),
         rows: i !== null && /^\d+$/.test(i) ? Number(i) : null
       }
     }
   }
 }
-var bf = Pu.tools.wayback.areaMaxSize,
-  xf = 2 ** Au * Mu,
-  Sf = 500;
+var xf = Fu.tools.wayback.areaMaxSize,
+  Sf = 2 ** ju * Nu,
+  Cf = 500;
 
-function Cf(e) {
+function wf(e) {
   return e.x1 - e.x0 + 1
 }
 
-function wf(e) {
+function Tf(e) {
   return e.y1 - e.y0 + 1
 }
 
-function Tf(e) {
-  return Math.max(0, Math.min(xf - 1, Math.trunc(e)))
+function Ef(e) {
+  return Math.max(0, Math.min(Sf - 1, Math.trunc(e)))
 }
 
-function Ef(e, t) {
-  let n = Tf(Math.min(e, t)),
-    r = Tf(Math.max(e, t));
-  return [n, Math.min(r, n + bf - 1)]
+function Df(e, t) {
+  let n = Ef(Math.min(e, t)),
+    r = Ef(Math.max(e, t));
+  return [n, Math.min(r, n + xf - 1)]
 }
 
-function Df(e) {
-  let [t, n] = Ef(e.x0, e.x1), [r, i] = Ef(e.y0, e.y1);
+function Of(e) {
+  let [t, n] = Df(e.x0, e.x1), [r, i] = Df(e.y0, e.y1);
   return {
     x0: t,
     y0: r,
@@ -12675,13 +12749,13 @@ function Df(e) {
   }
 }
 
-function Of(e) {
-  return ![e.x0, e.y0, e.x1, e.y1].every(e => Number.isInteger(e)) || e.x0 < 0 || e.y0 < 0 || e.x1 >= xf || e.y1 >= xf || e.x0 > e.x1 || e.y0 > e.y1 ? !1 : Cf(e) <= bf && wf(e) <= bf
+function kf(e) {
+  return ![e.x0, e.y0, e.x1, e.y1].every(e => Number.isInteger(e)) || e.x0 < 0 || e.y0 < 0 || e.x1 >= Sf || e.y1 >= Sf || e.x0 > e.x1 || e.y0 > e.y1 ? !1 : wf(e) <= xf && Tf(e) <= xf
 }
 
-function kf(e, t, n = Sf) {
-  let r = Math.min(n, bf, xf),
-    i = e => Math.max(0, Math.min(xf - r, Math.trunc(e) - Math.floor(r / 2))),
+function Af(e, t, n = Cf) {
+  let r = Math.min(n, xf, Sf),
+    i = e => Math.max(0, Math.min(Sf - r, Math.trunc(e) - Math.floor(r / 2))),
     a = i(e),
     o = i(t);
   return {
@@ -12692,18 +12766,18 @@ function kf(e, t, n = Sf) {
   }
 }
 
-function Af(e, t) {
-  let n = Math.trunc(e) * Mu,
-    r = Math.trunc(t) * Mu;
-  return Df({
+function jf(e, t) {
+  let n = Math.trunc(e) * Nu,
+    r = Math.trunc(t) * Nu;
+  return Of({
     x0: n,
     y0: r,
-    x1: n + Mu - 1,
-    y1: r + Mu - 1
+    x1: n + Nu - 1,
+    y1: r + Nu - 1
   })
 }
 
-function jf(e, t) {
+function Mf(e, t) {
   let n = new URLSearchParams({
     x0: String(e.x0),
     y0: String(e.y0),
@@ -12713,19 +12787,19 @@ function jf(e, t) {
   return t !== void 0 && n.set(`timestamp`, String(Math.trunc(t))), n
 }
 
-function Mf(e) {
+function Nf(e) {
   return Number.isInteger(e) && e >= 0
 }
 
-function Nf(e) {
+function Pf(e) {
   return class extends e {
     validWaybackInput(e) {
-      let t = Mf(e.timestamp) && e.timestamp <= this.getEstimatedServerNowMs(),
-        n = Mf(e.season) && e.season < Ou.length,
-        r = Number.isInteger(e.limit) && e.limit > 0 && e.limit <= Pu.tools.wayback.limit,
+      let t = Nf(e.timestamp) && e.timestamp <= this.getEstimatedServerNowMs(),
+        n = Nf(e.season) && e.season < ku.length,
+        r = Number.isInteger(e.limit) && e.limit > 0 && e.limit <= Fu.tools.wayback.limit,
         i = e.cursor,
-        a = !i || Mf(i.ts) && i.ts <= e.timestamp && Mf(i.userId) && Mf(i.allianceId) && Mf(i.tileX) && Mf(i.tileY) && Mf(i.pixelsCount);
-      return n && r && t && Of(e) && a
+        a = !i || Nf(i.ts) && i.ts <= e.timestamp && Nf(i.userId) && Nf(i.allianceId) && Nf(i.tileX) && Nf(i.tileY) && Nf(i.pixelsCount);
+      return n && r && t && kf(e) && a
     }
     async getWaybackEvents(e) {
       if (!this.validWaybackInput(e)) throw Error(`Invalid query params`);
@@ -12748,7 +12822,7 @@ function Nf(e) {
     }
   }
 }
-var $ = new class extends id(uf(wu(Eu(Ju(Xu(Zu(Qu(sd(Cd(Dd(zd(Bd(ef(nf(lf(yf(md(xd(Nf(Ed(Su))))))))))))))))))))) {}(m);
+var $ = new class extends ad(df(wu(Du(Yu(Zu(Qu($u(cd(wd(Od(Bd(Vd(tf(rf(uf(bf(hd(Sd(Pf(Dd(Su))))))))))))))))))))) {}(m);
 typeof window < `u` && u(() => {
   let e = $.online;
   l(() => {
@@ -12757,5 +12831,5 @@ typeof window < `u` && u(() => {
   })
 });
 export {
-  mu as $, kt as $t, ud as A, uc as At, Ou as B, Ws as Bt, kd as C, Ic as Ct, bd as D, L as Dt, vd as E, wc as Et, ku as F, Cs as Ft, Lu as G, Ks as Gt, Du as H, Qs as Ht, Iu as I, Vs as It, Cu as J, Jo as Jt, Tu as K, Ps as Kt, ju as L, Hs as Lt, rd as M, fc as Mt, Yu as N, sc as Nt, fd as O, pc as Ot, Fu as P, ic as Pt, fu as Q, At as Qt, Mu as R, Os as Rt, Ad as S, Fc as St, jd as T, Cc as Tt, Nu as U, Zs as Ut, Pu as V, Is as Vt, Ru as W, ks as Wt, gu as X, Nt as Xt, _u as Y, Pt as Yt, pu as Z, Mt as Zt, Hd as _, jl as _t, kf as a, Ce as an, ru as at, Fd as b, G as bt, Cf as c, Se as cn, ou as ct, ff as d, ce as dn, Vl as dt, he as en, hu as et, pf as f, le as fn, Bl as ft, Ud as g, Ml as gt, $d as h, Pl as ht, Df as i, ge as in, q as it, nd as j, dc as jt, dd as k, lc as kt, Af as l, _e as ln, au as lt, Wd as m, K as mt, bf as n, fe as nn, du as nt, wf as o, we as on, iu as ot, _f as p, Dl as pt, Y as q, N as qt, Of as r, pe as rn, J as rt, jf as s, xe as sn, su as st, $ as t, me as tn, uu as tt, mf as u, oe as un, zl as ut, Ld as v, Nl as vt, Od as w, R as wt, Md as x, z as xt, Id as y, Cl as yt, Au as z, Us as zt
+  fu as $, At as $t, dd as A, lc as At, ku as B, Us as Bt, Ad as C, Fc as Ct, xd as D, wc as Dt, yd as E, Cc as Et, Au as F, ic as Ft, Ru as G, ks as Gt, Ou as H, Is as Ht, Lu as I, Cs as It, Y as J, N as Jt, Eu as K, Ks as Kt, Mu as L, Vs as Lt, id as M, dc as Mt, Xu as N, fc as Nt, pd as O, L as Ot, Iu as P, sc as Pt, pu as Q, Mt as Qt, Nu as R, Hs as Rt, jd as S, z as St, Md as T, R as Tt, Pu as U, Qs as Ut, Fu as V, Ws as Vt, zu as W, Zs as Wt, _u as X, Pt as Xt, Cu as Y, Jo as Yt, gu as Z, Nt as Zt, Ud as _, Ml as _t, Af as a, ge as an, q as at, Id as b, Cl as bt, wf as c, xe as cn, su as ct, pf as d, oe as dn, zl as dt, kt as en, mu as et, mf as f, ce as fn, Vl as ft, Wd as g, Pl as gt, ef as h, K as ht, Of as i, pe as in, J as it, rd as j, uc as jt, fd as k, pc as kt, jf as l, Se as ln, ou as lt, Gd as m, Dl as mt, xf as n, me as nn, uu as nt, Tf as o, Ce as on, ru as ot, vf as p, le as pn, Bl as pt, Tu as q, Ps as qt, kf as r, fe as rn, du as rt, Mf as s, we as sn, iu as st, $ as t, he as tn, hu as tt, hf as u, _e as un, au as ut, Rd as v, jl as vt, kd as w, Ic as wt, Nd as x, G as xt, Ld as y, Nl as yt, ju as z, Os as zt
 };

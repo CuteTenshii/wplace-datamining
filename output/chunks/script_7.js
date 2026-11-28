@@ -1,6 +1,6 @@
 import {
   n as e
-} from "./BFn3PD48.js";
+} from "./De4cR7id.js";
 
 function t() {
   return e()
