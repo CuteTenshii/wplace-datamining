@@ -1,9 +1,9 @@
 import {
   t as e
-} from "./Ckej7jkK.js";
+} from "./CgsY1I1r.js";
 import {
   t
-} from "./Bf-K8EBb.js";
+} from "./BPQWzO6n.js";
 var n = [{
     key: `dashboard`,
     href: `/dashboard/home`,
@@ -18,7 +18,7 @@ var n = [{
     key: `mods`,
     href: `/dashboard/team`,
     label: () => e.team(),
-    permissions: t.dashboard.team
+    permissions: t.dashboard.team.but(`rolesPromote`)
   }, {
     key: `appeals`,
     href: `/dashboard/appeals`,
@@ -136,6 +136,11 @@ var n = [{
     href: `/dashboard/team/leaderboard-reports`,
     label: () => `${e.leaderboard()} (${e.reports()})`,
     permissions: t.dashboard.team.only(`reports`)
+  }, {
+    key: `team-roles`,
+    href: `/dashboard/team/roles`,
+    label: () => e.team_roles_title(),
+    permissions: t.dashboard.team.only(`roles`)
   }];
 
 function a(...e) {

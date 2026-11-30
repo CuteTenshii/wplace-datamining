@@ -12,61 +12,65 @@ import {
 } from "./DXDHrD2o.js";
 import {
   t as u
-} from "./Ckej7jkK.js";
+} from "./CgsY1I1r.js";
 import {
   H as d,
   t as f
-} from "./DoqSU0w5.js";
+} from "./DshJyZ3L.js";
 import {
   u as p
-} from "./Cxuw_vC1.js";
+} from "./CMvA65lV.js";
 import {
   d as m,
-  f as ee
-} from "./CdPCmOGK.js";
-var h = 6e4;
-3 * h;
-var te = 15e4,
-  ne = 15e3,
-  re = 5e3,
-  ie = 6e4,
-  g = 250,
-  _ = 1e4,
-  ae = [`stripe`, `fastspring`],
-  oe = [`everyone`, `new_customers`, `returning_customers`],
-  v = /^[A-Z]{3}$/,
-  se = /^[1-9]\d{0,9}$/,
-  ce = 2147483647;
+  f as h
+} from "./mZkd01Pr.js";
+import {
+  r as ee,
+  t as te
+} from "./B1q9RQnz.js";
+var g = 6e4;
+3 * g;
+var ne = 15e4,
+  re = 15e3,
+  ie = 5e3,
+  ae = 6e4,
+  _ = 250,
+  v = 1e4,
+  oe = [`stripe`, `fastspring`],
+  se = [`everyone`, `new_customers`, `returning_customers`, `roles`],
+  y = /^[A-Z]{3}$/,
+  ce = /^[1-9]\d{0,9}$/,
+  le = 2147483647;
 
-function le(e) {
+function ue(e) {
   return e.iosShell ? `ios` : e.twa ? `android` : `web`
 }
-var ue = `fastspring`;
+var de = `fastspring`;
 
-function y(e) {
+function b(e) {
   return (e == null ? void 0 : e.toUpperCase()) === `BR` ? `BRL` : `USD`
 }
 
-function b(e, t) {
+function x(e, t) {
   return t.toUpperCase() === `BRL` ? e * 4 : e
 }
 
-function x(e, t) {
+function S(e, t) {
   let n = t.toUpperCase();
-  return n === `USD` ? `$${ee(e,n)}` : n === `BRL` ? `R$${ee(e,n).replace(`.`,`,`)}` : m(e, n)
+  return n === `USD` ? `$${h(e,n)}` : n === `BRL` ? `R$${h(e,n).replace(`.`,`,`)}` : m(e, n)
 }
 
-function S(e, t, n) {
+function C(e, t, n) {
   if (!Number.isSafeInteger(e) || e <= 0) return null;
   let r = t.toUpperCase(),
     i;
   if (n.discountType === `percent`) {
     let t = n.percentBps;
-    if (!C(t)) return null;
+    if (!w(t)) return null;
     let r = e * t;
     if (!Number.isSafeInteger(r)) return null;
-    let a = r % _;
-    i = (r - a) / _ + +(a * 2 >= _)
+    let a = r % v;
+    i = (r - a) / v + +(a * 2 >= v)
   } else if (n.discountType === `fixed`) {
     var a;
     let e = (a = n.fixedAmounts) == null ? void 0 : a[r];
@@ -82,40 +86,40 @@ function S(e, t, n) {
   }
 }
 
-function C(e) {
+function w(e) {
   return typeof e == `number` && Number.isInteger(e) && e > 0 && e <= 9e3
 }
 
-function w(e) {
+function T(e) {
   return typeof e == `object` && !!e && !Array.isArray(e)
 }
 
-function T(e) {
-  return ae.includes(e)
+function fe(e) {
+  return oe.includes(e)
 }
 
-function de(e) {
-  return oe.includes(e)
+function pe(e) {
+  return se.includes(e)
 }
 
 function E(e) {
   return typeof e == `number` && Number.isSafeInteger(e) && e > 0
 }
 
-function fe(e) {
-  return e == null ? null : typeof e == `number` && Number.isInteger(e) && e > 0 && e <= ce ? e : void 0
+function me(e) {
+  return e == null ? null : typeof e == `number` && Number.isInteger(e) && e > 0 && e <= le ? e : void 0
 }
 
-function pe(e) {
+function he(e) {
   if (!Array.isArray(e)) return [];
   let t = [];
   for (let n of e) {
-    if (!w(n)) continue;
+    if (!T(n)) continue;
     let {
       currency: e,
       amountMinor: r
     } = n;
-    typeof e != `string` || !v.test(e) || E(r) && t.push({
+    typeof e != `string` || !y.test(e) || E(r) && t.push({
       currency: e,
       amountMinor: r
     })
@@ -123,15 +127,15 @@ function pe(e) {
   return t
 }
 
-function me(e) {
-  if (!w(e)) return null;
+function ge(e) {
+  if (!T(e)) return null;
   let t = {};
-  for (let [n, r] of Object.entries(e)) v.test(n) && E(r) && (t[n] = r);
+  for (let [n, r] of Object.entries(e)) y.test(n) && E(r) && (t[n] = r);
   return Object.keys(t).length ? t : null
 }
 
-function he(e) {
-  if (!w(e)) return null;
+function _e(e) {
+  if (!T(e)) return null;
   let {
     id: t,
     kind: n,
@@ -147,9 +151,9 @@ function he(e) {
   let u = Date.parse(o),
     d = Date.parse(s);
   if (!Number.isFinite(u) || !Number.isFinite(d) || d <= u) return null;
-  let f = Array.isArray(c) ? c.filter(T) : [];
-  if (!f.length || !de(l)) return null;
-  let p = fe(e.perUserLimit);
+  let f = Array.isArray(c) ? c.filter(fe) : [];
+  if (!f.length || !pe(l)) return null;
+  let p = me(e.perUserLimit);
   if (p === void 0) return null;
   let m = {
     id: t,
@@ -160,14 +164,14 @@ function he(e) {
     eligibility: l,
     perUserLimit: p
   };
-  if (r === `percent`) return C(i) ? {
+  if (r === `percent`) return w(i) ? {
     ...m,
     discountType: r,
     percentBps: i,
     fixedAmounts: null
   } : null;
   if (r === `fixed`) {
-    let e = me(a);
+    let e = ge(a);
     return e ? {
       ...m,
       discountType: r,
@@ -178,20 +182,32 @@ function he(e) {
   return null
 }
 
-function ge(e) {
-  if (!w(e) || !w(e.products)) return null;
+function ve(e) {
+  let t = {};
+  if (!T(e)) return t;
+  for (let n of ee) {
+    let r = _e(e[n]);
+    (r == null ? void 0 : r.eligibility) === `roles` && (t[n] = r)
+  }
+  return t
+}
+
+function ye(e) {
+  if (!T(e) || !T(e.products)) return null;
   let t = {};
   for (let [n, r] of Object.entries(e.products)) {
-    if (!se.test(n) || !w(r)) continue;
+    if (!ce.test(n) || !T(r)) continue;
     let e = {};
-    if (w(r.prices))
+    if (T(r.prices))
       for (let [t, n] of Object.entries(r.prices)) {
-        if (!T(t)) continue;
-        let r = pe(n);
+        if (!fe(t)) continue;
+        let r = he(n);
         r.length && (e[t] = r)
       }
+    let i = _e(r.promotion);
     t[n] = {
-      promotion: he(r.promotion),
+      promotion: (i == null ? void 0 : i.eligibility) === `roles` ? null : i,
+      rolePromotions: ve(r.rolePromotions),
       prices: e
     }
   }
@@ -203,7 +219,7 @@ function ge(e) {
     products: t
   }
 }
-var _e = Object.entries(d.products).flatMap(([e, t]) => {
+var be = Object.entries(d.products).flatMap(([e, t]) => {
   if (t.priceCurrency !== `fiat` || !t.lookupKey) return [];
   let n = t.items.map(e => e.name),
     r = n.includes(`Prism`) ? `prism` : n.includes(`Droplet`) ? `droplets` : null;
@@ -214,7 +230,7 @@ var _e = Object.entries(d.products).flatMap(([e, t]) => {
   }] : []
 });
 
-function ve(e) {
+function xe(e) {
   let t = e && p.hidden(e);
   if (!e || !t) return [];
   let n = [`droplets`, `prism`].flatMap(t => p.products(e, t).filter(e => e.priceCurrency === `fiat`).map(e => ({
@@ -222,7 +238,7 @@ function ve(e) {
     priceCents: e.price,
     currency: t
   })));
-  return [..._e.filter(e => !t.has(e.productId)), ...n]
+  return [...be.filter(e => !t.has(e.productId)), ...n]
 }
 
 function D(e) {
@@ -249,40 +265,44 @@ function O(e, t) {
   }).format(e / 100)
 }
 
-function ye(e) {
+function Se(e) {
   return e.promotion.discountType === `percent` && e.promotion.percentBps ? u.store_offer_badge_percent({
     percent: O(e.promotion.percentBps)
   }) : u.store_offer_badge_fixed({
-    amount: x(e.estimate.discountMinor, e.estimate.currency)
+    amount: S(e.estimate.discountMinor, e.estimate.currency)
   })
 }
 
-function be(e) {
+function Ce(e, t) {
   switch (e) {
     case `new_customers`:
       return u.store_offer_new_customers_only();
     case `returning_customers`:
       return u.store_offer_returning_customers_only();
+    case `roles`:
+      return t ? u.store_offer_role_only({
+        role: te[t]
+      }) : null;
     case `everyone`:
       return null
   }
 }
 
-function xe(e) {
+function we(e) {
   return typeof e != `number` || !Number.isInteger(e) || e <= 0 ? null : u.store_offer_per_customer_limit({
     count: new Intl.NumberFormat(A()).format(e)
   })
 }
 
-function Se(e) {
+function Te(e) {
   return e.kind === `generic` ? `%` : u.store_offer_badge_percent({
     percent: O(e.percentBps)
   })
 }
 
-function Ce(e) {
+function Ee(e) {
   return e ? {
-    label: Se(e),
+    label: Te(e),
     title: k(e)
   } : null
 }
@@ -297,7 +317,7 @@ function k(e) {
   })
 }
 
-function we(e, t) {
+function De(e, t) {
   let n = e - t;
   if (!Number.isFinite(n) || n <= 0) return null;
   let r = Math.ceil(n / 6e4);
@@ -314,42 +334,42 @@ function we(e, t) {
   })
 }
 
-function Te(e) {
+function Oe(e) {
   return new Date(e).toISOString()
 }
 
 function A() {
   return typeof navigator > `u` ? void 0 : navigator.language
 }
-var Ee = /^[A-Z0-9]{4,32}$/;
+var ke = /^[A-Z0-9]{4,32}$/;
 
-function De(e) {
+function Ae(e) {
   return e.toUpperCase().replace(/[\s_-]+/g, ``)
 }
 
 function j(e, t) {
-  let n = (Array.isArray(e.estimate) ? e.estimate : []).filter(e => w(e) && typeof e.currency == `string` && v.test(e.currency) && E(e.originalMinor) && E(e.discountedMinor) && e.discountedMinor <= e.originalMinor);
+  let n = (Array.isArray(e.estimate) ? e.estimate : []).filter(e => T(e) && typeof e.currency == `string` && y.test(e.currency) && E(e.originalMinor) && E(e.discountedMinor) && e.discountedMinor <= e.originalMinor);
   return n.find(e => e.currency === t.toUpperCase()) ?? n[0] ?? null
 }
 
-function Oe(e, t) {
+function je(e, t) {
   var n;
   let r = e.promotion;
-  if ((r == null ? void 0 : r.discountType) === `percent` && C(r.percentBps)) return u.store_offer_badge_percent({
+  if ((r == null ? void 0 : r.discountType) === `percent` && w(r.percentBps)) return u.store_offer_badge_percent({
     percent: O(r.percentBps)
   });
   let i = t.toUpperCase(),
     a = (r == null ? void 0 : r.discountType) === `fixed` ? (n = r.fixedAmounts) == null ? void 0 : n[i] : void 0;
   if (E(a)) return u.store_offer_badge_fixed({
-    amount: x(a, i)
+    amount: S(a, i)
   });
   let o = j(e, t);
   return !o || o.discountedMinor >= o.originalMinor ? null : u.store_offer_badge_fixed({
-    amount: x(o.originalMinor - o.discountedMinor, o.currency)
+    amount: S(o.originalMinor - o.discountedMinor, o.currency)
   })
 }
 
-function ke(e, t) {
+function Me(e, t) {
   return new Promise((n, r) => {
     let i = setTimeout(() => r(Error(`Store offers request timed out`)), t);
     e.then(e => {
@@ -360,7 +380,7 @@ function ke(e, t) {
   })
 }
 
-function Ae() {
+function Ne() {
   return f.hasServerTimeEstimate() ? f.getEstimatedServerNowMs() : Date.now()
 }
 var M = new WeakMap,
@@ -378,7 +398,7 @@ var M = new WeakMap,
   W = new WeakMap,
   G = new WeakSet,
   K = new WeakMap,
-  je = class {
+  Pe = class {
     get now() {
       return l(o(M, this))
     }
@@ -394,7 +414,7 @@ var M = new WeakMap,
           }
           a(G, this, Q).call(this), o(W, this).call(this) - o(B, this) >= a(G, this, Y).call(this) ? this.refresh() : a(G, this, Z).call(this)
         }
-      }), n(U, this, e.client), n(W, this, e.clock ?? Ae)
+      }), n(U, this, e.client), n(W, this, e.clock ?? Ne)
     }
     get platform() {
       return l(o(F, this))
@@ -404,7 +424,7 @@ var M = new WeakMap,
     }
     get couponEntry() {
       var e;
-      return ((e = a(G, this, J).call(this)) == null ? void 0 : e.couponEntry) === !0
+      return ((e = a(G, this, Ie).call(this)) == null ? void 0 : e.couponEntry) === !0
     }
     watch(e, t = {}) {
       return c(() => {
@@ -412,7 +432,7 @@ var M = new WeakMap,
           platform: e,
           background: t.background === !0
         };
-        o(I, this).push(n), a(G, this, Pe).call(this, e);
+        o(I, this).push(n), a(G, this, J).call(this, e);
         let r = !0;
         return () => c(() => {
           if (!r) return;
@@ -420,7 +440,7 @@ var M = new WeakMap,
           let e = o(I, this).indexOf(n);
           e >= 0 && o(I, this).splice(e, 1);
           let t = o(I, this).at(-1);
-          t ? t.platform !== l(o(F, this)) && a(G, this, Pe).call(this, t.platform) : a(G, this, Fe).call(this)
+          t ? t.platform !== l(o(F, this)) && a(G, this, J).call(this, t.platform) : a(G, this, Re).call(this)
         })
       })
     }
@@ -434,7 +454,7 @@ var M = new WeakMap,
       let s = (async () => {
         let n = null;
         try {
-          n = ge(await ke(i.getStoreOffers(t), ne))
+          n = ye(await Me(i.getStoreOffers(t), re))
         } catch {
           n = null
         }
@@ -448,29 +468,34 @@ var M = new WeakMap,
       });
       return n(z, this, s), s
     }
-    promotionFor(e, t) {
-      var n;
-      let r = (n = a(G, this, J).call(this)) == null || (n = n.products[String(e)]) == null ? void 0 : n.promotion;
-      if (!r || !r.providers.includes(t)) return null;
-      let i = Date.parse(r.startsAt),
-        o = Date.parse(r.endsAt);
-      return this.now >= i && this.now < o ? r : null
+    promotionFor(e, t, n) {
+      var r, i;
+      let o = (r = a(G, this, Ie).call(this)) == null ? void 0 : r.products[String(e)],
+        s = [n ? o == null || (i = o.rolePromotions) == null ? void 0 : i[n] : void 0, o == null ? void 0 : o.promotion];
+      for (let e of s) {
+        if (!e || !e.providers.includes(t)) continue;
+        let n = Date.parse(e.startsAt),
+          r = Date.parse(e.endsAt);
+        if (this.now >= n && this.now < r) return e
+      }
+      return null
     }
     saleSummary(e, t) {
-      let n = y(e);
-      return D(ve(l(o(F, this))).filter(e => !t || e.currency === t).map(e => {
-        var t;
-        return (t = this.packPricing({
-          productId: e.productId,
+      let n = b(e == null ? void 0 : e.country);
+      return D(xe(l(o(F, this))).filter(e => !t || e.currency === t).map(t => {
+        var r;
+        return (r = this.packPricing({
+          productId: t.productId,
           provider: `fastspring`,
           currency: n,
-          fallbackMinor: b(e.priceCents, n)
-        })) == null ? void 0 : t.offer
+          fallbackMinor: x(t.priceCents, n),
+          role: e == null ? void 0 : e.role
+        })) == null ? void 0 : r.offer
       }))
     }
     verifiedPrices(e, t) {
       var n;
-      return ((n = a(G, this, Ne).call(this)) == null || (n = n.products[String(e)]) == null || (n = n.prices) == null ? void 0 : n[t]) ?? []
+      return ((n = a(G, this, Le).call(this)) == null || (n = n.products[String(e)]) == null || (n = n.prices) == null ? void 0 : n[t]) ?? []
     }
     verifiedPrice(e, t, n) {
       let r = n.toUpperCase();
@@ -488,8 +513,8 @@ var M = new WeakMap,
           currency: e.currency.toUpperCase(),
           verified: !1
         },
-        r = this.promotionFor(e.productId, e.provider),
-        i = r ? S(n.amountMinor, n.currency, r) : null,
+        r = this.promotionFor(e.productId, e.provider, e.role),
+        i = r ? C(n.amountMinor, n.currency, r) : null,
         s = r && i ? {
           kind: `sale`,
           promotion: r,
@@ -497,7 +522,7 @@ var M = new WeakMap,
           verifiedPrice: n.verified,
           endsAt: Date.parse(r.endsAt)
         } : null,
-        c = a(G, this, Me).call(this, e, n);
+        c = a(G, this, Fe).call(this, e, n);
       return {
         price: n,
         offer: c && (!s || c.estimate.discountMinor >= s.estimate.discountMinor) ? c : s,
@@ -506,14 +531,14 @@ var M = new WeakMap,
     }
   };
 
-function Me(e, t) {
+function Fe(e, t) {
   let n = e.coupon;
   if (!n || !n.validation.productIds.includes(e.productId)) return null;
   let {
     promotion: r
   } = n.validation, i = Date.parse(r.endsAt);
   if (!Number.isFinite(i) || this.now >= i) return null;
-  let a = S(t.amountMinor, t.currency, r);
+  let a = C(t.amountMinor, t.currency, r);
   return a ? {
     kind: `coupon`,
     code: n.code,
@@ -529,31 +554,31 @@ function q() {
   return l(o(F, this)) === `web` && (e == null ? void 0 : e.platform) === `web` ? e : null
 }
 
-function J() {
+function Ie() {
   let e = a(G, this, q).call(this);
   return !e || l(o(P, this)) || !e.offers.promotionsEnabled ? null : this.now - e.fetchedAt <= 18e4 ? e.offers : null
 }
 
-function Ne() {
+function Le() {
   let e = a(G, this, q).call(this);
   return e && this.now - e.fetchedAt <= 6e5 ? e.offers : null
 }
 
-function Pe(t) {
+function J(t) {
   if (o(L, this) || (n(L, this, !0), typeof document < `u` && document.addEventListener(`visibilitychange`, o(K, this))), p.load(t), a(G, this, Q).call(this), l(o(F, this)) !== t) {
     var r;
     e(o(F, this), t, !0), n(R, this, (r = o(R, this), r++, r)), n(z, this, null), this.refresh();
     return
   }
-  o(W, this).call(this) - o(B, this) >= re ? this.refresh() : a(G, this, Z).call(this)
+  o(W, this).call(this) - o(B, this) >= ie ? this.refresh() : a(G, this, Z).call(this)
 }
 
-function Fe() {
+function Re() {
   n(L, this, !1), clearTimeout(o(V, this)), clearTimeout(o(H, this)), typeof document < `u` && document.removeEventListener(`visibilitychange`, o(K, this))
 }
 
 function Y() {
-  return o(I, this).some(e => !e.background) ? h : te
+  return o(I, this).some(e => !e.background) ? g : ne
 }
 
 function X() {
@@ -567,26 +592,27 @@ function Z() {
 }
 
 function Q() {
-  this.now = o(W, this).call(this), clearTimeout(o(H, this)), !(!o(L, this) || a(G, this, X).call(this)) && n(H, this, setTimeout(() => a(G, this, Q).call(this), a(G, this, Ie).call(this)))
+  this.now = o(W, this).call(this), clearTimeout(o(H, this)), !(!o(L, this) || a(G, this, X).call(this)) && n(H, this, setTimeout(() => a(G, this, Q).call(this), a(G, this, ze).call(this)))
 }
 
-function Ie() {
+function ze() {
   var e;
-  let t = ie,
+  let t = ae,
     n = ((e = a(G, this, q).call(this)) == null ? void 0 : e.offers.products) ?? {};
   for (let e of Object.values(n)) {
-    let n = e.promotion;
-    if (n)
-      for (let e of [Date.parse(n.startsAt), Date.parse(n.endsAt)]) {
-        let n = e - this.now;
-        n > 0 && n + g < t && (t = n + g)
-      }
+    let n = [e.promotion, ...Object.values(e.rolePromotions ?? {})];
+    for (let e of n)
+      if (e)
+        for (let n of [Date.parse(e.startsAt), Date.parse(e.endsAt)]) {
+          let e = n - this.now;
+          e > 0 && e + _ < t && (t = e + _)
+        }
   }
-  return Math.max(t, g)
+  return Math.max(t, _)
 }
-var Le = new je,
+var Be = new Pe,
   $ = new WeakMap,
-  Re = new class {
+  Ve = new class {
     constructor() {
       s(this, $, r(null))
     }
@@ -605,5 +631,5 @@ var Le = new je,
     }
   };
 export {
-  Re as _, b as a, D as b, O as c, ye as d, be as f, k as g, Ce as h, j as i, Te as l, le as m, Ee as n, we as o, xe as p, Oe as r, x as s, ue as t, De as u, y as v, Le as y
+  Ve as _, x as a, D as b, O as c, Se as d, Ce as f, k as g, Ee as h, j as i, Oe as l, ue as m, ke as n, De as o, we as p, je as r, S as s, de as t, Ae as u, b as v, Be as y
 };

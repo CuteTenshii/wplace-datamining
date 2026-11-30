@@ -1,6 +1,6 @@
 import {
   t as e
-} from "./Ckej7jkK.js";
+} from "./CgsY1I1r.js";
 
 function t(e, t) {
   return t.includes(e)
@@ -9,7 +9,8 @@ function t(e, t) {
 function n(e) {
   return t(e, [`sac`, `game_master`, `game_master_leader`, `dev`, `admin`])
 }
-var r = {
+var r = [`user`, `discord_mod`, `discord_leader`, `sac`, `game_master`, `game_master_leader`, `dev`, `admin`],
+  i = {
     user: e.user(),
     discord_mod: `Disc. Mod`,
     discord_leader: `Disc. Lead`,
@@ -19,7 +20,7 @@ var r = {
     dev: `Dev`,
     admin: `Admin`
   },
-  i = {
+  a = {
     user: e.user(),
     discord_mod: e.discord_moderator(),
     discord_leader: e.discord_leader(),
@@ -30,5 +31,5 @@ var r = {
     admin: e.administrator()
   };
 export {
-  r as n, n as r, i as t
+  n as i, i as n, r, a as t
 };

@@ -1,6 +1,6 @@
 import {
   t as e
-} from "./De4cR7id.js";
+} from "./ByvvQkUF.js";
 var t = /\{([A-Za-z_$][\w$]*)\}/g,
   n = new Map,
   r = new Proxy(Object.create(null), {
