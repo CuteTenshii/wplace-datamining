@@ -1,9 +1,9 @@
 import {
   t as e
-} from "./CgsY1I1r.js";
+} from "./D9o6dtXB.js";
 import {
   t
-} from "./BPQWzO6n.js";
+} from "./BhD79Nd5.js";
 var n = [{
     key: `dashboard`,
     href: `/dashboard/home`,
@@ -18,7 +18,7 @@ var n = [{
     key: `mods`,
     href: `/dashboard/team`,
     label: () => e.team(),
-    permissions: t.dashboard.team.but(`rolesPromote`)
+    permissions: t.dashboard.team
   }, {
     key: `appeals`,
     href: `/dashboard/appeals`,
@@ -50,10 +50,10 @@ var n = [{
     label: () => e.businesses(),
     permissions: t.dashboard.businesses
   }, {
-    key: `permissions`,
-    href: `/dashboard/permissions`,
-    label: () => e.permissions(),
-    permissions: t.dashboard.permissions
+    key: `staff`,
+    href: `/dashboard/staff`,
+    label: () => e.staff(),
+    permissions: [...t.dashboard.roles.only(`set`), ...t.dashboard.permissions]
   }, {
     key: `view-logs`,
     href: `/dashboard/view-logs`,
@@ -136,32 +136,38 @@ var n = [{
     href: `/dashboard/team/leaderboard-reports`,
     label: () => `${e.leaderboard()} (${e.reports()})`,
     permissions: t.dashboard.team.only(`reports`)
+  }],
+  a = [{
+    key: `staff-roles`,
+    href: `/dashboard/staff/roles`,
+    label: () => e.staff_roles_title(),
+    permissions: t.dashboard.roles.only(`set`)
   }, {
-    key: `team-roles`,
-    href: `/dashboard/team/roles`,
-    label: () => e.team_roles_title(),
-    permissions: t.dashboard.team.only(`roles`)
+    key: `staff-permissions`,
+    href: `/dashboard/staff/permissions`,
+    label: () => e.permissions(),
+    permissions: t.dashboard.permissions
   }];
 
-function a(...e) {
+function o(...e) {
   return e.map(e => n.find(t => t.key === e))
 }
-var o = [{
+var s = [{
   key: `home`,
   label: () => e.home(),
-  pages: a(`dashboard`)
+  pages: o(`dashboard`)
 }, {
   key: `support`,
   label: () => e.support_title(),
-  pages: a(`support`)
+  pages: o(`support`)
 }, {
   key: `moderation`,
   label: () => e.moderation(),
-  pages: a(`tickets`, `my-tickets`, `appeals`, `ticket-reversals`, `punishment-analysis`, `anticheat`, `protections`, `mods`)
+  pages: o(`tickets`, `my-tickets`, `appeals`, `ticket-reversals`, `punishment-analysis`, `anticheat`, `protections`, `mods`)
 }, {
   key: `community`,
   label: () => e.dashboard_group_community(),
-  pages: a(`users`, `alliances`, `businesses`)
+  pages: o(`users`, `alliances`, `businesses`)
 }, {
   key: `metrics`,
   label: () => e.metrics(),
@@ -169,29 +175,29 @@ var o = [{
 }, {
   key: `store`,
   label: () => e.store(),
-  pages: a(`store-manager`, `commerce`)
+  pages: o(`store-manager`, `commerce`)
 }, {
   key: `admin`,
   label: () => e.admin(),
-  pages: a(`permissions`, `audit-logs`, `view-logs`)
+  pages: o(`staff`, `audit-logs`, `view-logs`)
 }];
 
-function s(e, t) {
+function c(e, t) {
   return e === t || e.startsWith(t + `/`)
 }
-var c = n.filter(e => e.key === `commerce` || e.key === `metrics`);
-
-function l(e) {
-  return c.some(t => s(e, t.href))
-}
+var l = n.filter(e => e.key === `commerce` || e.key === `metrics`);
 
 function u(e) {
-  return o.map(t => ({
+  return l.some(t => c(e, t.href))
+}
+
+function d(e) {
+  return s.map(t => ({
     ...t,
     pages: t.pages.filter(t => e.hasAnyPermission(t.permissions))
   })).filter(e => e.pages.length > 0)
 }
-var d = [{
+var f = [{
   key: `commerce-overview`,
   href: `/dashboard/commerce`,
   label: () => e.commerce_tab_overview(),
@@ -238,31 +244,41 @@ var d = [{
   permissions: t.commerce.only(`viewAudit`)
 }];
 
-function f(e) {
+function p(e) {
   if (e === `/dashboard/commerce`) {
     var r;
     return (r = n.find(e => e.key === `commerce`)) == null ? void 0 : r.permissions
   }
   if (!e.startsWith(`/dashboard/commerce/`)) return;
-  let i = [...d].filter(e => e.href !== `/dashboard/commerce`).find(t => e === t.href || e.startsWith(t.href + `/`));
+  let i = [...f].filter(e => e.href !== `/dashboard/commerce`).find(t => e === t.href || e.startsWith(t.href + `/`));
   return i ? /^\/dashboard\/commerce\/changes\/new$/.test(e) ? t.commerce.only(`draftChanges`) : /^\/dashboard\/commerce\/promotions\/new$/.test(e) ? t.commerce.only(`managePromotions`) : /^\/dashboard\/commerce\/products\/(new|[^/]+\/edit)$/.test(e) ? t.commerce.only(`manageProducts`) : i.permissions : []
 }
 
-function p(e) {
-  var a;
-  let o = e.replace(/\/$/, ``),
-    s = f(o);
-  if (s) return s;
-  let c = i.find(e => e.href === o);
-  if (c) return c.permissions;
-  if (/^\/dashboard\/ticket-reversals\/[^/]+$/.test(o)) return t.tickets.only(`revertReview`);
-  let l = r.find(e => e.href === o);
-  return l ? l.permissions : ((a = n.find(e => e.href === o)) == null ? void 0 : a.permissions) ?? []
+function m(e) {
+  var o;
+  let s = e.replace(/\/$/, ``),
+    c = p(s);
+  if (c) return c;
+  let l = [...i, ...a].find(e => e.href === s);
+  if (l) return l.permissions;
+  if (/^\/dashboard\/ticket-reversals\/[^/]+$/.test(s)) return t.tickets.only(`revertReview`);
+  let u = r.find(e => e.href === s);
+  return u ? u.permissions : ((o = n.find(e => e.href === s)) == null ? void 0 : o.permissions) ?? []
 }
 
-function m(e) {
+function h(e) {
   return n.find(t => e.hasAnyPermission(t.permissions))
 }
 export {
-  i as a, s as c, c as i, l, n, p as o, r, m as s, d as t, u
+  a,
+  h as c,
+  d,
+  l as i,
+  c as l,
+  n,
+  i as o,
+  r,
+  m as s,
+  f as t,
+  u
 };
