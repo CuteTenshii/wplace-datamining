@@ -1,25 +1,25 @@
 import {
   n as e,
   o as t
-} from "./D7A96SMl.js";
+} from "./DgQwqhaR.js";
 import {
   r as n
 } from "./BbWnuau8.js";
 var r = `https://wplace.live`,
   i = `${r}/img/og-image.png`,
   a = Object.assign({
-    "../../../messages/ch.json": () => t(() => import(`./Cq0PzG6c.js`), [], import.meta.url),
-    "../../../messages/de.json": () => t(() => import(`./DSn1ZAHu.js`), [], import.meta.url),
-    "../../../messages/en.json": () => t(() => import(`./8WmJq7W5.js`), [], import.meta.url),
-    "../../../messages/es.json": () => t(() => import(`./CTe46QKE.js`), [], import.meta.url),
-    "../../../messages/fr.json": () => t(() => import(`./Cq6LjWlO.js`), [], import.meta.url),
-    "../../../messages/it.json": () => t(() => import(`./C16MIReU.js`), [], import.meta.url),
-    "../../../messages/jp.json": () => t(() => import(`./BPmKgyGY.js`), [], import.meta.url),
-    "../../../messages/pl.json": () => t(() => import(`./kgMyHprN.js`), [], import.meta.url),
-    "../../../messages/pt.json": () => t(() => import(`./DUQePfRy.js`), [], import.meta.url),
-    "../../../messages/ru.json": () => t(() => import(`./OM95xloR.js`), [], import.meta.url),
-    "../../../messages/uk.json": () => t(() => import(`./OY2-Dn7J.js`), [], import.meta.url),
-    "../../../messages/vi.json": () => t(() => import(`./B_uImzSJ.js`), [], import.meta.url)
+    "../../../messages/ch.json": () => t(() => import(`./B2UQR7OC.js`), [], import.meta.url),
+    "../../../messages/de.json": () => t(() => import(`./B5aQgu7x.js`), [], import.meta.url),
+    "../../../messages/en.json": () => t(() => import(`./BlgODV9e.js`), [], import.meta.url),
+    "../../../messages/es.json": () => t(() => import(`./xC7Y09U6.js`), [], import.meta.url),
+    "../../../messages/fr.json": () => t(() => import(`./HtwiHOHk.js`), [], import.meta.url),
+    "../../../messages/it.json": () => t(() => import(`./nI_cgxEb.js`), [], import.meta.url),
+    "../../../messages/jp.json": () => t(() => import(`./Bb4xsXwY.js`), [], import.meta.url),
+    "../../../messages/pl.json": () => t(() => import(`./QkiOljGh.js`), [], import.meta.url),
+    "../../../messages/pt.json": () => t(() => import(`./Ck3b_uR1.js`), [], import.meta.url),
+    "../../../messages/ru.json": () => t(() => import(`./_LKnio1W.js`), [], import.meta.url),
+    "../../../messages/uk.json": () => t(() => import(`./1fCfXXTz.js`), [], import.meta.url),
+    "../../../messages/vi.json": () => t(() => import(`./NyxelJ7l.js`), [], import.meta.url)
   });
 async function o(t = e()) {
   return (await a[`../../../messages/${t}.json`]()).default

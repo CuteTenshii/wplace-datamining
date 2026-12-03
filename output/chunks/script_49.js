@@ -7,7 +7,7 @@ var e = {
   favorites: [],
   leaderboard: [`regions`, `countries`, `players`, `alliances`],
   alliances: [`settings`, `store`, `activity`, `members`, `requests`, `templates`, `headquarters`, `invites`],
-  "alliance-gallery": [],
+  "alliance-gallery": [`headquarters`],
   overlays: [],
   notifications: [],
   "payment-history": [],

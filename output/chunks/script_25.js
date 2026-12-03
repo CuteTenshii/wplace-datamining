@@ -1,4 +1,4 @@
-const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./d9SCRkE0.js", "./DXDHrD2o.js", "./D7A96SMl.js", "./pKOrQQBa.js", "./DbUzVlSs.js", "./BJfCmLl9.js", "./SY_sUpFu.js"]))) => i.map(i => d[i]);
+const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./nQkFOs4V.js", "./DXDHrD2o.js", "./DgQwqhaR.js", "./pKOrQQBa.js", "./3-tqpL5j.js", "./Ci7aC_vl.js", "./DaUf80iM.js"]))) => i.map(i => d[i]);
 import {
   Bt as e,
   Ft as t,
@@ -14,7 +14,7 @@ import {
 } from "./DXDHrD2o.js";
 import {
   o as d
-} from "./D7A96SMl.js";
+} from "./DgQwqhaR.js";
 import {
   n as f,
   t as p
@@ -26,13 +26,13 @@ import {
 } from "./pKOrQQBa.js";
 import {
   r as ne
-} from "./D8k6VFMx.js";
+} from "./Dh9u78hW.js";
 import {
   n as h
-} from "./BOiCmQqh.js";
+} from "./CNLmQ5eR.js";
 import {
   t as g
-} from "./SY_sUpFu.js";
+} from "./DaUf80iM.js";
 import {
   i as re,
   r as ie
@@ -5607,7 +5607,7 @@ var fu = 6e3,
             headers: n
           }
         }, o = await this.guardedFetch(e, await a());
-      if (o.headers.get(`x-device-reattest`) && d(() => import(`./d9SCRkE0.js`).then(e => e.n).then(e => e.IOSAppServices.reattest()), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6]), import.meta.url), o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `tor`) throw Error(g.tor_blocked());
+      if (o.headers.get(`x-device-reattest`) && d(() => import(`./nQkFOs4V.js`).then(e => e.n).then(e => e.IOSAppServices.reattest()), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6]), import.meta.url), o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `tor`) throw Error(g.tor_blocked());
       if (o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `integrity`) throw Error(g.request_integrity_blocked());
       let s = ((n = o.headers.get(`cf-mitigated`)) == null ? void 0 : n.toLowerCase()) === `challenge`;
       if (o.status === 403 && s) {
@@ -8610,6 +8610,9 @@ function Vu(e) {
     async getPublicAllianceHeadquartersManifest(e, t = {}) {
       return this.getAllianceHeadquartersManifestAt(`/alliances/${e}/headquarters/manifest`, t)
     }
+    async getAdminAllianceHeadquartersManifest(e, t = {}) {
+      return this.getAllianceHeadquartersManifestAt(`/staff/dashboard/alliances/${e}/headquarters/manifest`, t)
+    }
     async getAllianceHeadquartersManifestAt(e, t) {
       let n = new URLSearchParams;
       t.metadataOnly && n.set(`metadataOnly`, `true`), t.viewport && (n.set(`minX`, String(t.viewport.minX)), n.set(`minY`, String(t.viewport.minY)), n.set(`maxX`, String(t.viewport.maxX)), n.set(`maxY`, String(t.viewport.maxY)));
@@ -8626,6 +8629,9 @@ function Vu(e) {
     }
     async getPublicAllianceHeadquartersSnapshot(e, t, n, r) {
       return this.getAllianceHeadquartersSnapshotAt(`/alliances/${e}/headquarters/snapshot`, t, n, `omit`, r)
+    }
+    async getAdminAllianceHeadquartersSnapshot(e, t, n, r) {
+      return this.getAllianceHeadquartersSnapshotAt(`/staff/dashboard/alliances/${e}/headquarters/snapshot`, t, n, `include`, r)
     }
     async getAllianceHeadquartersSnapshotAt(e, t, n, r, i) {
       let a = await this.request(e, {
@@ -9124,11 +9130,14 @@ function Vu(e) {
     }
     async getAllianceHqWaybackEvents(e, t) {
       let n = new URLSearchParams;
-      n.set(`limit`, String((t == null ? void 0 : t.limit) ?? Du.tools.wayback.hqLimit)), t != null && t.before && n.set(`before`, String(t.before)), t != null && t.area && (n.set(`minX`, String(t.area.minX)), n.set(`minY`, String(t.area.minY)), n.set(`maxX`, String(t.area.maxX)), n.set(`maxY`, String(t.area.maxY)));
+      n.set(`limit`, String((t == null ? void 0 : t.limit) ?? Du.tools.wayback.hqLimit)), t != null && t.before && n.set(`before`, String(t.before)), (t == null ? void 0 : t.timestamp) !== void 0 && n.set(`timestamp`, String(Math.trunc(t.timestamp))), t != null && t.area && (n.set(`minX`, String(t.area.minX)), n.set(`minY`, String(t.area.minY)), n.set(`maxX`, String(t.area.maxX)), n.set(`maxY`, String(t.area.maxY)));
       let r = await this.request(`/staff/dashboard/alliances/${e}/headquarters/events?${n.toString()}`, {
         credentials: `include`
       });
       if (r.status === q.NOT_FOUND) throw Error(g.alliances_not_found());
+      if (r.status === q.BAD_REQUEST && t != null && t.area) throw Error(g.wayback_area_invalid({
+        max: Du.tools.wayback.areaMaxSize
+      }));
       if (r.status !== q.OK) throw Error(g.unexpected_server_error());
       return r.json()
     }
@@ -12738,18 +12747,44 @@ function wf(e, t) {
   return t !== void 0 && n.set(`timestamp`, String(Math.trunc(t))), n
 }
 
-function Tf(e) {
+function Tf(e, t, n) {
+  let r = wf({
+    x0: t.minX,
+    y0: t.minY,
+    x1: t.maxX,
+    y1: t.maxY
+  }, n);
+  return r.set(`hq`, String(Math.trunc(e))), r
+}
+
+function Ef(e, t, n, r = hf) {
+  let i = (e, t, n) => {
+      let i = Math.min(r, pf, n - t + 1),
+        a = Math.max(t, Math.min(n - i + 1, Math.trunc(e) - Math.floor(i / 2)));
+      return [a, a + i - 1]
+    },
+    [a, o] = i(e, n.minX, n.maxX),
+    [s, c] = i(t, n.minY, n.maxY);
+  return {
+    minX: a,
+    minY: s,
+    maxX: o,
+    maxY: c
+  }
+}
+
+function Df(e) {
   return Number.isInteger(e) && e >= 0
 }
 
-function Ef(e) {
+function Of(e) {
   return class extends e {
     validWaybackInput(e) {
-      let t = Tf(e.timestamp) && e.timestamp <= this.getEstimatedServerNowMs(),
-        n = Tf(e.season) && e.season < Su.length,
+      let t = Df(e.timestamp) && e.timestamp <= this.getEstimatedServerNowMs(),
+        n = Df(e.season) && e.season < Su.length,
         r = Number.isInteger(e.limit) && e.limit > 0 && e.limit <= Du.tools.wayback.limit,
         i = e.cursor,
-        a = !i || Tf(i.ts) && i.ts <= e.timestamp && Tf(i.userId) && Tf(i.allianceId) && Tf(i.tileX) && Tf(i.tileY) && Tf(i.pixelsCount);
+        a = !i || Df(i.ts) && i.ts <= e.timestamp && Df(i.userId) && Df(i.allianceId) && Df(i.tileX) && Df(i.tileY) && Df(i.pixelsCount);
       return n && r && t && xf(e) && a
     }
     async getWaybackEvents(e) {
@@ -12773,7 +12808,7 @@ function Ef(e) {
     }
   }
 }
-var $ = new class extends Zu(nf(_u(bu(Vu(Uu(Wu(Gu(ed(gd(bd(Md(Nd(qd(Yd(tf(ff(sd(md(Ef(yd(hu))))))))))))))))))))) {}(m);
+var $ = new class extends Zu(nf(_u(bu(Vu(Uu(Wu(Gu(ed(gd(bd(Md(Nd(qd(Yd(tf(ff(sd(md(Of(yd(hu))))))))))))))))))))) {}(m);
 typeof window < `u` && u(() => {
   let e = $.online;
   l(() => {
@@ -12782,5 +12817,5 @@ typeof window < `u` && u(() => {
   })
 });
 export {
-  su as $, fe as $t, rd as A, rc as At, Du as B, Ws as Bt, Sd as C, kc as Ct, pd as D, L as Dt, dd as E, _c as Et, Cu as F, Cs as Ft, yu as G, Jo as Gt, Eu as H, zs as Ht, ku as I, Os as It, gu as J, Mt as Jt, vu as K, Pt as Kt, Tu as L, Ls as Lt, Xu as M, ac as Mt, Hu as N, ec as Nt, ad as O, oc as Ot, Ou as P, Zs as Pt, au as Q, me as Qt, wu as R, Is as Rt, Cd as S, Oc as St, wd as T, gc as Tt, ju as U, Ps as Ut, xu as V, ks as Vt, Au as W, N as Wt, lu as X, kt as Xt, uu as Y, At as Yt, ou as Z, he as Zt, Fd as _, wl as _t, Sf as a, Se as an, Xl as at, Od as b, G as bt, gf as c, ce as cn, $l as ct, af as d, Pl as dt, pe as en, cu as et, of as f, Nl as ft, Id as g, Tl as gt, Kd as h, Dl as ht, bf as i, xe as in, q as it, Yu as j, ic as jt, id as k, nc as kt, Cf as l, le as ln, Ql as lt, Ld as m, K as mt, pf as n, Ce as nn, iu as nt, _f as o, _e as on, Zl as ot, uf as p, bl as pt, Y as q, Nt as qt, xf as r, we as rn, J as rt, wf as s, oe as sn, eu as st, $ as t, ge as tn, ru as tt, sf as u, Ml as ut, Ad as v, El as vt, xd as w, R as wt, Td as x, z as xt, kd as y, gl as yt, Su as z, Gs as zt
+  ou as $, he as $t, ad as A, oc as At, wu as B, Is as Bt, Td as C, z as Ct, wd as D, gc as Dt, xd as E, R as Et, Hu as F, ec as Ft, ju as G, Ps as Gt, Du as H, Ws as Ht, Ou as I, Zs as It, vu as J, Pt as Jt, Au as K, N as Kt, Cu as L, Cs as Lt, rd as M, rc as Mt, Yu as N, ic as Nt, dd as O, _c as Ot, Xu as P, ac as Pt, lu as Q, kt as Qt, ku as R, Os as Rt, Od as S, G as St, Sd as T, kc as Tt, xu as U, ks as Ut, Su as V, Gs as Vt, Eu as W, zs as Wt, gu as X, Mt as Xt, Y, Nt as Yt, uu as Z, At as Zt, Kd as _, Dl as _t, xf as a, we as an, J as at, Ad as b, El as bt, _f as c, _e as cn, Zl as ct, Cf as d, le as dn, Ql as dt, me as en, au as et, sf as f, Ml as ft, Ld as g, K as gt, uf as h, bl as ht, Tf as i, Ce as in, iu as it, id as j, nc as jt, pd as k, L as kt, wf as l, oe as ln, eu as lt, of as m, Nl as mt, pf as n, pe as nn, cu as nt, bf as o, xe as on, q as ot, af as p, Pl as pt, yu as q, Jo as qt, Ef as r, ge as rn, ru as rt, Sf as s, Se as sn, Xl as st, $ as t, fe as tn, su as tt, gf as u, ce as un, $l as ut, Id as v, Tl as vt, Cd as w, Oc as wt, kd as x, gl as xt, Fd as y, wl as yt, Tu as z, Ls as zt
 };

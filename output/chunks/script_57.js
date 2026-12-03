@@ -1,21 +1,21 @@
-const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./DP0nkXNj.js", "./BnXnEyF8.js", "./DXDHrD2o.js", "./D7A96SMl.js", "./a7QZC4SB.js", "./pKOrQQBa.js", "./D8k6VFMx.js", "./B3E93o2j.js", "./DJf9i38S.js", "./BOiCmQqh.js", "./SY_sUpFu.js", "./DzedHffB.js", "./BrohplP5.js", "./-d8bC4tg.js"]))) => i.map(i => d[i]);
+const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./BgZ8Jwne.js", "./C2uvvXt3.js", "./DXDHrD2o.js", "./DgQwqhaR.js", "./a7QZC4SB.js", "./pKOrQQBa.js", "./Dh9u78hW.js", "./BDWbPbSm.js", "./DJf9i38S.js", "./CNLmQ5eR.js", "./DaUf80iM.js", "./DzedHffB.js", "./BrohplP5.js", "./-d8bC4tg.js"]))) => i.map(i => d[i]);
 import {
   un as e
 } from "./DXDHrD2o.js";
 import {
   o as t
-} from "./D7A96SMl.js";
+} from "./DgQwqhaR.js";
 import {
-  Wt as n,
+  Kt as n,
   ft as r,
-  ut as i
-} from "./BnXnEyF8.js";
+  mt as i
+} from "./C2uvvXt3.js";
 import {
   n as a,
   t as o
 } from "./-d8bC4tg.js";
-var s = r(`Haptics`, {
-    web: () => t(() => import(`./DP0nkXNj.js`).then(e => new e.HapticsWeb), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]), import.meta.url)
+var s = i(`Haptics`, {
+    web: () => t(() => import(`./BgZ8Jwne.js`).then(e => new e.HapticsWeb), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]), import.meta.url)
   }),
   c, l = {
     success: {
@@ -313,7 +313,7 @@ var _ = 0,
     }
   }, e(c, `isSupported`, typeof navigator < `u` && typeof navigator.vibrate == `function`), c),
   y = navigator.maxTouchPoints > 0 ? new v : null,
-  b = i.isNativePlatform() && i.isPluginAvailable(`Haptics`),
+  b = r.isNativePlatform() && r.isPluginAvailable(`Haptics`),
   x = {
     success: a.Success,
     warning: a.Warning,

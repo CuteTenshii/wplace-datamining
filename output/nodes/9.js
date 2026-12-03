@@ -1,4 +1,4 @@
-const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["../chunks/DLVp_8e3.js", "../chunks/DXDHrD2o.js", "../chunks/B3E93o2j.js", "../chunks/B76Sn3Re.js", "../chunks/SY_sUpFu.js", "../chunks/D7A96SMl.js", "../chunks/BnXnEyF8.js", "../chunks/a7QZC4SB.js", "../chunks/pKOrQQBa.js", "../chunks/D8k6VFMx.js", "../chunks/DJf9i38S.js", "../chunks/BOiCmQqh.js", "../chunks/DzedHffB.js", "../chunks/BrohplP5.js", "../chunks/DbUzVlSs.js", "../chunks/BJfCmLl9.js", "../chunks/DCEagYC0.js", "../chunks/Dr1NCj_4.js", "../chunks/d9SCRkE0.js", "../chunks/BGL3fwXZ.js", "../chunks/hQDOWrNG.js", "../chunks/B8UK1oE5.js", "../chunks/BaE5pl88.js", "../chunks/BjgVV1ld.js", "../chunks/C6QZBn_u.js", "../chunks/dV_hY48k.js", "../chunks/DPTO6EKp.js", "../chunks/C8T-m6q-.js", "../chunks/DF03I5-x.js", "../chunks/C9fuSrRa.js", "../chunks/ByPCGfb_.js", "../chunks/DyblU0kC.js", "../chunks/DqUWPDze.js", "../chunks/BpgoRBcI.js", "../chunks/BB082uy_.js", "../chunks/BwXooAKc.js", "../chunks/j9LGPc4-.js", "../chunks/BHYzSWjN.js", "../chunks/Cql93TgI.js", "../chunks/DlG5EzC4.js", "../chunks/r7bU_1FO.js", "../chunks/jgKdJARC.js", "../chunks/CMvjTs6Y.js", "../chunks/BxTT-G_s.js", "../chunks/Ch5o5WW4.js", "../chunks/82fiVbZd.js", "../chunks/CKE_tCu2.js", "../chunks/hek_E4yR.js", "../chunks/B_voXB5i.js", "../chunks/CrNyoBlc.js", "../chunks/CZ2nkupL.js", "../chunks/DZ2KLHm1.js", "../chunks/9rhzW8Rk.js", "../chunks/Cuf3lwTG.js", "../chunks/CyTqST3-.js", "../chunks/CZ5Gv1Q4.js", "../chunks/CoA0GWht.js", "../chunks/Bje1NLaH.js", "../chunks/C7EiSYhE.js", "../chunks/BxFklnAj.js", "../chunks/hdUnCNqs.js", "../chunks/DQN-rfz_.js", "../chunks/DmVx-r04.js", "../chunks/R9EBekfu.js", "../chunks/Ckkf6moa.js", "../chunks/BaEqO8nD.js", "../chunks/vBL7Hp-1.js", "../chunks/wxpu9iD_.js", "../chunks/Cjagtjzp.js", "../chunks/DFbaDeM2.js", "../chunks/BUXP5qNy.js", "../chunks/C5aEo9kj.js", "../chunks/D33Eji-0.js", "../chunks/DeCKlqeF.js", "../chunks/BnpyLzzZ.js", "../chunks/BCs1hM3G.js", "../chunks/DMmUeQKJ.js", "../chunks/BNUm3fLP.js", "../chunks/Kc36eigb.js", "../chunks/0tkxuTPg.js", "../chunks/DVY_ZV9y.js", "../chunks/D8MSctIR.js", "../chunks/CoDIVBmV.js", "../chunks/DHW8sxkn.js", "../chunks/BZb4rLWf.js", "../chunks/BQfWr2KV.js", "../chunks/LprBbJcZ.js", "../chunks/BVa8Gu4h.js", "../chunks/Cz7vT1Lh.js", "../chunks/DJdyTEiL.js", "../chunks/CwijzmuL.js", "../chunks/B22x9wbk.js", "../chunks/B4bbcFj7.js", "../chunks/C3UlAi5x.js", "../chunks/1_Lt9-0h.js", "../chunks/Cy0DyeVK.js", "../chunks/UKMl86fv.js", "../chunks/B6LaskuO.js", "../chunks/IKzG-xw1.js", "../chunks/CwCwVJ0L.js", "../chunks/Dtz7tqQe.js", "../chunks/CMjksT9C.js", "../chunks/DYigWpMi.js", "../chunks/CyqxlfYZ.js", "../chunks/CqewpbYw.js", "../chunks/Cer7CYwu.js", "../chunks/C-zr-Gco.js", "../chunks/Bdz12Vwe.js", "../chunks/CiztQLle.js", "../chunks/BS7q5jjD.js", "../chunks/KBSr0dM1.js", "../chunks/LFiCA4Q8.js", "../chunks/BOqdYZcs.js", "../chunks/Oz7zaL2z.js", "../chunks/BAauT2eg.js", "../chunks/DSTmfAlo.js", "../chunks/CP_nZN4L.js", "../chunks/DKJQUJdT.js", "../chunks/DX0aLhHI.js", "../chunks/-d8bC4tg.js", "../chunks/DQMdRgiU.js", "../chunks/DkOkDMaa.js", "../chunks/BUE_38AQ.js", "../chunks/C1LMBjzZ.js", "../chunks/DxdGK6Xj.js", "../assets/ProfileAvatar.BJvbSQGv.css", "../chunks/Cxir_rn-.js", "../chunks/BMDe1V_H.js", "../chunks/BTpbptw8.js", "../chunks/Bon1hrL8.js", "../chunks/p_gYhtYL.js", "../chunks/Cy_FOVw2.js", "../chunks/Ops_aBFT.js", "../chunks/BT1f7WLO.js", "../chunks/DpqcwaCs.js", "../chunks/CbiUhudp.js", "../assets/ProfileAvatarWithLevel.C1r4yqVt.css", "../chunks/DIYsnTTs.js", "../chunks/-EYDWL4y.js", "../chunks/B1MPPhJ4.js", "../chunks/acRWsI0F.js", "../chunks/B9NdbvcV.js", "../assets/ProfileButton.DDE_hxvr.css", "../chunks/frWF__2r.js", "../chunks/BfkATHgM.js", "../chunks/Be-5IUA8.js", "../chunks/D2tq3noV.js", "../chunks/COvEtWIu.js", "../chunks/NkRs5mto.js", "../assets/Dialog.DNSr87Ge.css", "../chunks/CN1neIu-.js", "../chunks/CzHJhBIg.js", "../chunks/miwv3Qa3.js", "../chunks/DeeOCfU7.js", "../chunks/AeBerItl.js", "../chunks/HG18el4D.js", "../chunks/FpDdV8LA.js", "../chunks/D19og8VY.js", "../chunks/DgtiiHLO.js", "../chunks/PRG18HG6.js", "../chunks/Dd_SZExA.js", "../chunks/BxKcaKQX.js", "../chunks/CJ7kTKA6.js", "../chunks/DNDWtI83.js", "../chunks/CzokHyIl.js", "../chunks/DbRDiT-E.js", "../chunks/C-eMczVL.js", "../chunks/D12ktp1R.js", "../chunks/DKvbnD4c.js", "../chunks/B6fySmRE.js", "../chunks/BbWnuau8.js", "../chunks/Q3_rBER3.js", "../chunks/D9izSaV8.js", "../chunks/Nhh1WEAA.js", "../chunks/DHBCvdtj.js", "../chunks/BgJQllrb.js", "../chunks/Lfn3ZaJA.js", "../chunks/CuIJJdUZ.js", "../chunks/CweD_RgE.js", "../chunks/CD9clNdO.js", "../chunks/1N5tzdSR.js", "../chunks/CUjGe48s.js", "../assets/AllianceEmblem.D0apFo1m.css", "../chunks/CokOsEty.js", "../chunks/Bx4iPjWn.js", "../chunks/BKK0Evts.js", "../assets/ReportIcon.DFV4bYFa.css", "../chunks/B2QBmavG.js", "../chunks/CzBykvTk.js", "../chunks/Apb-uc90.js", "../chunks/DsGwFoXE.js", "../chunks/DXymKIbi.js", "../chunks/BZTSdfQF.js", "../chunks/BX1JSmbV.js", "../chunks/BQPEKGDK.js", "../assets/SelectedPixel.BY4AFl_N.css", "../chunks/KRH2t7fv.js", "../chunks/BbCjWVpj.js", "../chunks/DNQfZryu.js", "../chunks/9nA833ue.js", "../chunks/DYNpU7ft.js", "../chunks/DkOpTL09.js", "../chunks/Dp5WnyL8.js", "../chunks/BJRn3dvz.js", "../chunks/CMdq5DbV.js", "../chunks/BH5PwBe6.js", "../assets/number.DAJQRV_t.css", "../chunks/YAd6xByd.js", "../chunks/D20EUBW5.js", "../chunks/CEIzrwON.js", "../chunks/C_SFQGni.js", "../chunks/klZTfawH.js", "../chunks/_b9uV5XS.js", "../chunks/QekaCda4.js", "../assets/dist.CMIz6mFI.css", "../chunks/CK4ab-AG.js", "../chunks/DsqpaO2t.js", "../chunks/Bn4hCLzM.js", "../chunks/Db0yzbxn.js", "../chunks/DAViK3Th.js", "../chunks/CwSnGc_b.js", "../chunks/73iyu0Av.js", "../chunks/BjQ7rOn-.js", "../chunks/3Sc86ES2.js", "../chunks/CxsoEbng.js", "../chunks/D70MKFm6.js", "../chunks/TwBIz_JE.js", "../chunks/GAsCNpeS.js", "../chunks/Cm4IK96u.js", "../assets/MinimizedPaintPanel.CuxsFp3A.css", "../chunks/D0phAoEp.js", "../chunks/DrD42ohq.js", "../assets/PaintPixel.BCnxfxKA.css", "../chunks/8ooPzY5z.js", "../chunks/BrucLnIN.js", "../chunks/rSAFSr4I.js", "../chunks/D5TWiWS4.js", "../chunks/CmGMalES.js", "../chunks/BVn3GOV7.js", "../chunks/CiCiXHZE.js", "../chunks/DT6klgai.js", "../chunks/DOiZHrxQ.js", "../chunks/am8iqSbk.js", "../chunks/DKNJbtUw.js", "../chunks/C3HKcGA9.js", "../assets/timelapse-engine.DGPO1p94.css", "../assets/SelectAreaInfo.DL4EVZ8P.css", "../chunks/DHCyG1cf.js", "../chunks/B1DqsjN7.js", "../chunks/CZHtPpi9.js", "../chunks/D5sRVC_3.js", "../chunks/DU2WrUGW.js", "../chunks/DXHnUcuv.js", "../chunks/EfbFnhpn.js", "../chunks/JsnzxGgX.js", "../chunks/B_EeHIy_.js", "../chunks/B6AhDjDI.js", "../chunks/8ThpZnGy.js", "../chunks/v3-1OtKf.js", "../chunks/CavFQi80.js", "../chunks/CNaoEFtF.js", "../chunks/WvZ_s13q.js", "../chunks/Do_lei5W.js", "../chunks/BotVQ3a9.js", "../assets/overlay-export.BCoWN7Ma.css", "../chunks/Ch3sG4Uc.js", "../assets/OverlayPanel.BAkup74B.css", "../chunks/DFZTfPHi.js", "../chunks/1Bw-iJxj.js", "../chunks/QPqmXuVP.js", "../chunks/B_hM7Qzf.js", "../chunks/DZlYz2gK.js", "../chunks/B4AH9C3h.js", "../assets/LoginForm.DbzI4ELs.css", "../chunks/Fi7RGK8z.js", "../chunks/DW1Gtul-.js", "../chunks/CgTemYMo.js", "../assets/LoginDialog.DxnBO-ZV.css", "../chunks/B0C5jc9i.js", "../chunks/fr3Ehzlo.js", "../chunks/cySkff8z.js", "../chunks/CtVlTAlW.js", "../chunks/Cc_GtLAs.js", "../chunks/CTo6HYH3.js", "../chunks/C0fX1277.js", "../chunks/CLKvt0yn.js", "../chunks/Bhvp3OZh.js", "../chunks/DYuVLRjy.js", "../chunks/dCB7h6XM.js", "../chunks/DmLv5GPw.js", "../chunks/CNOUmdj4.js", "../assets/BundleCard.CS9ERZ83.css", "../chunks/uLPk5zMD.js", "../chunks/vfJLv2Cb.js", "../chunks/CTKKLkUt.js", "../chunks/CVA8O15L.js", "../chunks/CEqPIUA-.js", "../chunks/ChwtFg-F.js", "../assets/StorePriceNote.DSBOLbwD.css", "../chunks/XuWLie7X.js", "../chunks/BRO934tg.js", "../assets/StoreDialog.ew_iiSye.css", "../chunks/BOijgNTs.js", "../chunks/nxJPxd2T.js", "../chunks/CTUa6r48.js", "../chunks/348x7rD8.js", "../chunks/ppI-7V7O.js", "../chunks/BLoEZLRR.js", "../assets/InfoDialog.ChTlrXfi.css", "../chunks/isPgUNkA.js", "../chunks/CYukfVZS.js", "../chunks/CH0fFWT9.js", "../chunks/CNZ46CIG.js", "../chunks/D0mDv1gY.js", "../chunks/CYY0YQo-.js", "../chunks/zAWmx7_5.js", "../assets/LimitedTextArea.CcOx7Kbg.css", "../chunks/BQTbuyl0.js", "../chunks/BRXqvLbA.js", "../chunks/DPDP_bAQ.js", "../chunks/HD3s_3LD.js", "../chunks/BpngZ0Au.js", "../chunks/Du9JKDOm.js", "../chunks/By5V7nR4.js", "../chunks/CJG9tabZ.js", "../chunks/C2S7c1f5.js", "../chunks/CKPIHYZ0.js", "../chunks/Ddu5r4ia.js", "../chunks/B6H2Cawy.js", "../chunks/KPBICK0p.js", "../chunks/Buyr-EXj.js", "../chunks/D5A-baCd.js", "../chunks/DX15EXa4.js", "../chunks/C-RsV3E1.js", "../chunks/Cjy9X_u2.js", "../chunks/DW4MzwZq.js", "../chunks/D8wZK-Da.js", "../chunks/DDlU5Kta.js", "../chunks/BFJg_RUQ.js", "../chunks/-1jz4nM5.js", "../chunks/BhwGczD7.js", "../assets/AlliancePixelBurst.O4J_SVfL.css", "../chunks/sPlWd1w8.js", "../chunks/CNhqLWBp.js", "../assets/OverlayDetail.CTuXZZvV.css", "../chunks/DybCtxBx.js", "../chunks/CuYwBRKD.js", "../assets/OverlayBuildHud.DkpYg5px.css", "../chunks/CoDfuqDo.js", "../assets/AllianceDialog.BJh7N1ME.css", "../chunks/DS1Z-Xmb.js", "../assets/AllianceGalleryDialog.CkWt2wOR.css", "../chunks/B2QQtzqS.js", "../chunks/VMNc9byv.js", "../chunks/CuJTntJq.js", "../chunks/Bp-AGoOd.js", "../chunks/Clqdz6mJ.js", "../chunks/LWnPpEzU.js", "../chunks/DLuR-j7A.js", "../chunks/D5FgQ3cZ.js", "../chunks/BPPa7lvx.js", "../chunks/Bsu_0J3u.js", "../chunks/B8BoDxza.js", "../chunks/C2cQDzJt.js", "../chunks/DC4BQqP6.js", "../chunks/vrq3Vz0W.js", "../chunks/D_KZ4ex5.js", "../assets/PlayerSettingsDialog.01kkP59D.css", "../chunks/CCB4a94D.js", "../chunks/B6w64F_J.js", "../chunks/DnXFbNIU.js", "../chunks/DBjgDYE7.js", "../assets/FavoritesDialog.G5nJAhi9.css", "../chunks/DjFlZSHo.js", "../chunks/B0PocPYF.js"]))) => i.map(i => d[i]);
+const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["../chunks/NdKaZy1g.js", "../chunks/DXDHrD2o.js", "../chunks/BDWbPbSm.js", "../chunks/BWhVOXNT.js", "../chunks/DaUf80iM.js", "../chunks/DgQwqhaR.js", "../chunks/C2uvvXt3.js", "../chunks/a7QZC4SB.js", "../chunks/pKOrQQBa.js", "../chunks/Dh9u78hW.js", "../chunks/DJf9i38S.js", "../chunks/CNLmQ5eR.js", "../chunks/DzedHffB.js", "../chunks/BrohplP5.js", "../chunks/3-tqpL5j.js", "../chunks/Ci7aC_vl.js", "../chunks/DCEagYC0.js", "../chunks/DwCgC0T1.js", "../chunks/nQkFOs4V.js", "../chunks/BGL3fwXZ.js", "../chunks/CKtBom4K.js", "../chunks/B8UK1oE5.js", "../chunks/BaE5pl88.js", "../chunks/BjgVV1ld.js", "../chunks/DQSzQwC0.js", "../chunks/dV_hY48k.js", "../chunks/DukY7Qc6.js", "../chunks/C8T-m6q-.js", "../chunks/DF03I5-x.js", "../chunks/C9fuSrRa.js", "../chunks/ByPCGfb_.js", "../chunks/DyblU0kC.js", "../chunks/DqUWPDze.js", "../chunks/BpgoRBcI.js", "../chunks/BB082uy_.js", "../chunks/BwXooAKc.js", "../chunks/j9LGPc4-.js", "../chunks/BHYzSWjN.js", "../chunks/Cql93TgI.js", "../chunks/DlG5EzC4.js", "../chunks/r7bU_1FO.js", "../chunks/jgKdJARC.js", "../chunks/CMvjTs6Y.js", "../chunks/BxTT-G_s.js", "../chunks/Ch5o5WW4.js", "../chunks/82fiVbZd.js", "../chunks/CKE_tCu2.js", "../chunks/hek_E4yR.js", "../chunks/B_voXB5i.js", "../chunks/CrNyoBlc.js", "../chunks/CZ2nkupL.js", "../chunks/DZ2KLHm1.js", "../chunks/9rhzW8Rk.js", "../chunks/Cuf3lwTG.js", "../chunks/CyTqST3-.js", "../chunks/CZ5Gv1Q4.js", "../chunks/CoA0GWht.js", "../chunks/Bje1NLaH.js", "../chunks/C7EiSYhE.js", "../chunks/BxFklnAj.js", "../chunks/hdUnCNqs.js", "../chunks/DQN-rfz_.js", "../chunks/DmVx-r04.js", "../chunks/R9EBekfu.js", "../chunks/Ckkf6moa.js", "../chunks/BaEqO8nD.js", "../chunks/vBL7Hp-1.js", "../chunks/wxpu9iD_.js", "../chunks/Cjagtjzp.js", "../chunks/DFbaDeM2.js", "../chunks/BUXP5qNy.js", "../chunks/C5aEo9kj.js", "../chunks/D33Eji-0.js", "../chunks/DeCKlqeF.js", "../chunks/BnpyLzzZ.js", "../chunks/BCs1hM3G.js", "../chunks/DMmUeQKJ.js", "../chunks/BNUm3fLP.js", "../chunks/Kc36eigb.js", "../chunks/0tkxuTPg.js", "../chunks/DVY_ZV9y.js", "../chunks/D8MSctIR.js", "../chunks/CoDIVBmV.js", "../chunks/DHW8sxkn.js", "../chunks/BZb4rLWf.js", "../chunks/BQfWr2KV.js", "../chunks/LprBbJcZ.js", "../chunks/BVa8Gu4h.js", "../chunks/CgwQBdeh.js", "../chunks/Cz7vT1Lh.js", "../chunks/DJdyTEiL.js", "../chunks/CwijzmuL.js", "../chunks/B22x9wbk.js", "../chunks/B4bbcFj7.js", "../chunks/C3UlAi5x.js", "../chunks/1_Lt9-0h.js", "../chunks/Cy0DyeVK.js", "../chunks/UKMl86fv.js", "../chunks/B6LaskuO.js", "../chunks/CBjY9MOi.js", "../chunks/CwCwVJ0L.js", "../chunks/Dtz7tqQe.js", "../chunks/0UYA_mAT.js", "../chunks/DZDklVcb.js", "../chunks/BlDNJkXW.js", "../chunks/C4QSR__w.js", "../chunks/D4lLVYCK.js", "../chunks/Bnpx7AVT.js", "../chunks/BeLODDFQ.js", "../chunks/m4Y0Cr9y.js", "../chunks/C0_h0ErB.js", "../chunks/DBvLH-oU.js", "../chunks/LFiCA4Q8.js", "../chunks/BOqdYZcs.js", "../chunks/DTN_EnJ_.js", "../chunks/CeXZFRuu.js", "../chunks/DxbhPH7m.js", "../chunks/DjzTch3k.js", "../chunks/DVLbibsK.js", "../chunks/_jg4vxtv.js", "../chunks/-d8bC4tg.js", "../chunks/BFrLFQ6Q.js", "../chunks/CaE5bvng.js", "../chunks/BUE_38AQ.js", "../chunks/C1LMBjzZ.js", "../chunks/DxdGK6Xj.js", "../assets/ProfileAvatar.BJvbSQGv.css", "../chunks/C_1NJwDI.js", "../chunks/DZJKilFn.js", "../chunks/CnfYjlaT.js", "../chunks/D7xdOWxf.js", "../chunks/BbVW7b16.js", "../chunks/aI1lB6EZ.js", "../chunks/BOeJFx9c.js", "../chunks/Cbh7lBl9.js", "../chunks/BMChoVrB.js", "../chunks/CbiUhudp.js", "../assets/ProfileAvatarWithLevel.C1r4yqVt.css", "../chunks/0QC8nRtU.js", "../chunks/BYini0Vm.js", "../chunks/CJSKIXk-.js", "../chunks/B5pNVhjz.js", "../chunks/0GsOQ5RR.js", "../assets/ProfileButton.DDE_hxvr.css", "../chunks/__Tp1-fD.js", "../chunks/DF--JDh2.js", "../chunks/CWvM-FDv.js", "../chunks/BIzSRTtK.js", "../chunks/D8dZixkF.js", "../chunks/C0w5mCbf.js", "../chunks/NkRs5mto.js", "../assets/Dialog.DNSr87Ge.css", "../chunks/Dfb1KSIr.js", "../chunks/pfHBpx-T.js", "../chunks/Bzfp2FFd.js", "../chunks/AeBerItl.js", "../chunks/DXn5xGxJ.js", "../chunks/BsAvT5pp.js", "../chunks/BclEnIpM.js", "../chunks/ChynbIqK.js", "../chunks/PRG18HG6.js", "../chunks/DoO3eNdu.js", "../chunks/BxKcaKQX.js", "../chunks/DlmWJuen.js", "../chunks/uw4EUsW9.js", "../chunks/DBMasPMt.js", "../chunks/CVvcTUcG.js", "../chunks/CGAxqu-E.js", "../chunks/Ejd4qDyE.js", "../chunks/DG9qzfcU.js", "../chunks/BXqJMFTe.js", "../chunks/BbWnuau8.js", "../chunks/CqEifLuB.js", "../chunks/BekRhv6m.js", "../chunks/CBxgoz7S.js", "../chunks/DHBCvdtj.js", "../chunks/BgJQllrb.js", "../chunks/Lfn3ZaJA.js", "../chunks/CuIJJdUZ.js", "../chunks/CweD_RgE.js", "../chunks/DZIt18kd.js", "../chunks/1N5tzdSR.js", "../chunks/B5h0iPJm.js", "../assets/AllianceEmblem.D0apFo1m.css", "../chunks/CLMIL3s-.js", "../chunks/Bx4iPjWn.js", "../chunks/C_zz-wTH.js", "../assets/ReportIcon.DFV4bYFa.css", "../chunks/DeLFvh6A.js", "../chunks/CzR2N0NU.js", "../chunks/DSWCc1Xg.js", "../chunks/DBJhhjCT.js", "../chunks/B8Q9OLHb.js", "../chunks/hVrFnSR7.js", "../chunks/BEBxQEND.js", "../chunks/afscvN0S.js", "../assets/SelectedPixel.BY4AFl_N.css", "../chunks/BuMuQqOG.js", "../chunks/ZX66Kf0I.js", "../chunks/0VEo-URx.js", "../chunks/YgZtzp0o.js", "../chunks/CnqIQZ1C.js", "../chunks/DkOpTL09.js", "../chunks/rNLeZDl-.js", "../chunks/DtQWqnKF.js", "../chunks/32OG_ED_.js", "../chunks/BH5PwBe6.js", "../assets/number.DAJQRV_t.css", "../chunks/DiIigEen.js", "../chunks/t_PDnwWK.js", "../chunks/CvYOX8XD.js", "../chunks/UA5gJc8d.js", "../chunks/klZTfawH.js", "../chunks/Lf-Dt3Yp.js", "../chunks/QekaCda4.js", "../assets/dist.CMIz6mFI.css", "../chunks/B9m_6eTM.js", "../chunks/hEPGIv5f.js", "../chunks/CJ8ptGUf.js", "../chunks/Db0yzbxn.js", "../chunks/DwJxn3sh.js", "../chunks/CwSnGc_b.js", "../chunks/73iyu0Av.js", "../chunks/Df0rTKwX.js", "../chunks/fMvXmQY8.js", "../chunks/DgCXCGiy.js", "../chunks/D70MKFm6.js", "../chunks/TwBIz_JE.js", "../chunks/BaaM__Fo.js", "../chunks/BRQaJ2aK.js", "../assets/MinimizedPaintPanel.CuxsFp3A.css", "../chunks/Cp50k2ta.js", "../chunks/Xy-asMYm.js", "../assets/PaintPixel.BCnxfxKA.css", "../chunks/BwZ6Le4m.js", "../chunks/EOcp5K1T.js", "../chunks/DpmcAsx0.js", "../chunks/8Awe3GJT.js", "../chunks/BKl17w9t.js", "../chunks/Doj0Awe5.js", "../chunks/CiCiXHZE.js", "../chunks/CixadRH0.js", "../chunks/vxow4JvE.js", "../chunks/hghr-AS5.js", "../chunks/DXEgGDY7.js", "../chunks/ClTWh0mb.js", "../assets/timelapse-engine.DGPO1p94.css", "../assets/SelectAreaInfo.DL4EVZ8P.css", "../chunks/BM6FMTUi.js", "../chunks/CFYj5oWm.js", "../chunks/CUQPNlad.js", "../chunks/DrXqkQyK.js", "../chunks/Dc0ZN_0L.js", "../chunks/DxmYHzhO.js", "../chunks/EfbFnhpn.js", "../chunks/DpuOquQz.js", "../chunks/JloyfGvP.js", "../chunks/NzWLi7hh.js", "../chunks/BYPGarPL.js", "../chunks/Bo5cO2_G.js", "../chunks/BNCp6cMG.js", "../chunks/DzzFBLEI.js", "../chunks/DS3IX0jM.js", "../chunks/Do_lei5W.js", "../chunks/BHS4UIq3.js", "../assets/overlay-export.BCoWN7Ma.css", "../chunks/Ch3sG4Uc.js", "../assets/OverlayPanel.BAkup74B.css", "../chunks/DFUr8RLH.js", "../chunks/1Bw-iJxj.js", "../chunks/QPqmXuVP.js", "../chunks/Ccqx41H3.js", "../chunks/DZlYz2gK.js", "../chunks/DA6G5ovY.js", "../assets/LoginForm.DbzI4ELs.css", "../chunks/UTrYl4Wb.js", "../chunks/DW1Gtul-.js", "../chunks/CgTemYMo.js", "../assets/LoginDialog.DxnBO-ZV.css", "../chunks/9aiFH7G0.js", "../chunks/CcZKQK-s.js", "../chunks/DlSNOIpL.js", "../chunks/Z6DIg4Kw.js", "../chunks/DwlFeM2j.js", "../chunks/DY7QaIad.js", "../chunks/D1_StaM4.js", "../chunks/CgcDu_Xi.js", "../chunks/DH5eP6Qv.js", "../chunks/ANi5ElDb.js", "../chunks/BZ9XTJDZ.js", "../chunks/Yjqg98PD.js", "../chunks/_MJnnFVV.js", "../assets/BundleCard.CS9ERZ83.css", "../chunks/uLPk5zMD.js", "../chunks/rB9hzCaF.js", "../chunks/qPl9qFK6.js", "../chunks/6BHBoTen.js", "../chunks/CEqPIUA-.js", "../chunks/BVPhE_jx.js", "../assets/StorePriceNote.DSBOLbwD.css", "../chunks/BkD1Xu4t.js", "../chunks/BsGo538u.js", "../assets/StoreDialog.ew_iiSye.css", "../chunks/C8AgMq4G.js", "../chunks/BZI0PIyn.js", "../chunks/BUjHSogJ.js", "../chunks/CDJKcf7v.js", "../chunks/ByObpDyt.js", "../chunks/SXYI94HQ.js", "../assets/InfoDialog.ChTlrXfi.css", "../chunks/ap2PFwoj.js", "../chunks/CNhXoIri.js", "../chunks/CH0fFWT9.js", "../chunks/dV2fVQwE.js", "../chunks/BI_Bc_AT.js", "../chunks/DdjnCQgc.js", "../chunks/Bhd5DgP1.js", "../assets/LimitedTextArea.CcOx7Kbg.css", "../chunks/CS7XsFkE.js", "../chunks/C0GhQyIR.js", "../chunks/DKNrVtmQ.js", "../chunks/GRDeoeCl.js", "../chunks/1DhAyAMq.js", "../chunks/dBNJc6AG.js", "../chunks/By5V7nR4.js", "../chunks/C7dP_2hP.js", "../chunks/CU_lNaSA.js", "../chunks/BxB9n1n2.js", "../chunks/BrhGBLGn.js", "../chunks/DKEMv3pc.js", "../chunks/CTLG8xYT.js", "../chunks/Buyr-EXj.js", "../chunks/D5A-baCd.js", "../chunks/uCc8uXrZ.js", "../chunks/NnFAffWV.js", "../chunks/DXQUq-Z0.js", "../chunks/BduDgdWS.js", "../chunks/BmiuH8c4.js", "../chunks/LJO7xMNY.js", "../chunks/GoYX2rLL.js", "../chunks/CfoXNBH8.js", "../chunks/BhwGczD7.js", "../assets/AlliancePixelBurst.O4J_SVfL.css", "../chunks/C_20_Pkx.js", "../chunks/B5I9x9Na.js", "../assets/OverlayDetail.CTuXZZvV.css", "../chunks/Dc8JixhK.js", "../chunks/CuYwBRKD.js", "../assets/OverlayBuildHud.BN6e4qm8.css", "../chunks/BQlz2Drn.js", "../assets/AllianceDialog.BJh7N1ME.css", "../chunks/D5daGLgj.js", "../assets/AllianceGalleryDialog.CkWt2wOR.css", "../chunks/BCt3SpXP.js", "../chunks/DlC0Rb80.js", "../chunks/7GOC6bzh.js", "../chunks/C6fpA4L9.js", "../chunks/zuww1ihA.js", "../chunks/DVe9De-B.js", "../chunks/BCSzz0Aw.js", "../chunks/BUSv2bkq.js", "../chunks/DnM5Uilk.js", "../chunks/Bsu_0J3u.js", "../chunks/BC3q4XUR.js", "../chunks/CShaFa8m.js", "../chunks/lRQSRLUU.js", "../chunks/Dhgj11f6.js", "../chunks/D82MPGXe.js", "../assets/PlayerSettingsDialog.01kkP59D.css", "../chunks/9HkyA86f.js", "../chunks/Bl-BQ1Gv.js", "../chunks/DnXFbNIU.js", "../chunks/BZfgh4F2.js", "../assets/FavoritesDialog.G5nJAhi9.css", "../chunks/MV0KXR5y.js", "../chunks/CgIcCnmk.js"]))) => i.map(i => d[i]);
 import {
   At as e,
   B as t,
@@ -52,52 +52,52 @@ import {
 import {
   i as _e,
   x as ve
-} from "../chunks/B3E93o2j.js";
+} from "../chunks/BDWbPbSm.js";
 import {
   o as j
-} from "../chunks/D7A96SMl.js";
+} from "../chunks/DgQwqhaR.js";
 import {
   a as ye,
   l as be
 } from "../chunks/pKOrQQBa.js";
 import "../chunks/B8UK1oE5.js";
-import "../chunks/B76Sn3Re.js";
+import "../chunks/BWhVOXNT.js";
 import {
   t as M
-} from "../chunks/CyqxlfYZ.js";
+} from "../chunks/BlDNJkXW.js";
 import {
   n as xe
-} from "../chunks/BOiCmQqh.js";
+} from "../chunks/CNLmQ5eR.js";
 import {
   r as Se
-} from "../chunks/DYigWpMi.js";
+} from "../chunks/DZDklVcb.js";
 import {
   t as N
 } from "../chunks/BH5PwBe6.js";
 import {
   t as P
-} from "../chunks/SY_sUpFu.js";
+} from "../chunks/DaUf80iM.js";
 import {
   c as Ce,
   l as we,
   t as Te
 } from "../chunks/BaE5pl88.js";
 import {
+  B as Ee,
+  Ct as De,
   Et as F,
-  F as Ee,
-  Ft as De,
+  Kt as I,
   L as Oe,
-  R as ke,
-  V as Ae,
-  Wt as I,
-  bt as je,
-  t as L,
-  wt as R,
-  xt as Me
-} from "../chunks/BnXnEyF8.js";
+  Lt as ke,
+  Ot as L,
+  St as Ae,
+  U as je,
+  t as R,
+  z as Me
+} from "../chunks/C2uvvXt3.js";
 import {
   t as Ne
-} from "../chunks/d9SCRkE0.js";
+} from "../chunks/nQkFOs4V.js";
 import {
   i as Pe,
   n as Fe,
@@ -111,7 +111,7 @@ import {
 } from "../chunks/DCEagYC0.js";
 import {
   n as Ve
-} from "../chunks/Dr1NCj_4.js";
+} from "../chunks/DwCgC0T1.js";
 import {
   t as z
 } from "../chunks/BOqdYZcs.js";
@@ -121,37 +121,37 @@ import {
 import {
   n as He,
   t as Ue
-} from "../chunks/BbCjWVpj.js";
+} from "../chunks/ZX66Kf0I.js";
 import {
   t as We
-} from "../chunks/Oz7zaL2z.js";
+} from "../chunks/DTN_EnJ_.js";
 import {
   t as Ge
-} from "../chunks/CMjksT9C.js";
+} from "../chunks/0UYA_mAT.js";
 import {
   t as Ke
-} from "../chunks/CP_nZN4L.js";
+} from "../chunks/DjzTch3k.js";
 import {
   t as qe
-} from "../chunks/BzQFF7qe.js";
+} from "../chunks/DZ6zHttl.js";
 import {
   r as Je,
   t as Ye
 } from "../chunks/CiCiXHZE.js";
 import {
   t as Xe
-} from "../chunks/DKJQUJdT.js";
+} from "../chunks/DVLbibsK.js";
 import {
   t as Ze
-} from "../chunks/DYNpU7ft.js";
+} from "../chunks/CnqIQZ1C.js";
 import {
   t as Qe
-} from "../chunks/DgtiiHLO.js";
+} from "../chunks/ChynbIqK.js";
 import {
   i as $e,
   n as et,
   r as tt
-} from "../chunks/COvEtWIu.js";
+} from "../chunks/C0w5mCbf.js";
 import {
   n as nt
 } from "../chunks/NkRs5mto.js";
@@ -175,10 +175,10 @@ import {
   i as V,
   n as lt,
   r as ut
-} from "../chunks/Dp5WnyL8.js";
+} from "../chunks/rNLeZDl-.js";
 import {
   n as dt
-} from "../chunks/DX0aLhHI.js";
+} from "../chunks/_jg4vxtv.js";
 import {
   t as H
 } from "../chunks/QPqmXuVP.js";
@@ -187,31 +187,31 @@ import {
 } from "../chunks/PRG18HG6.js";
 import {
   o as pt
-} from "../chunks/CZHtPpi9.js";
+} from "../chunks/CUQPNlad.js";
 import {
   a as mt,
   i as ht,
   n as gt,
   r as _t,
   t as vt
-} from "../chunks/Dd_SZExA.js";
+} from "../chunks/DoO3eNdu.js";
 import {
   t as yt
 } from "../chunks/BxKcaKQX.js";
 import {
   n as bt,
   t as xt
-} from "../chunks/CJ7kTKA6.js";
-import "../chunks/CiztQLle.js";
+} from "../chunks/DlmWJuen.js";
+import "../chunks/m4Y0Cr9y.js";
 import {
   i as St,
   t as Ct
-} from "../chunks/B6fySmRE.js";
+} from "../chunks/BXqJMFTe.js";
 import {
   i as wt,
   r as Tt,
   t as Et
-} from "../chunks/CMdq5DbV.js";
+} from "../chunks/32OG_ED_.js";
 import {
   t as Dt
 } from "../chunks/Bsu_0J3u.js";
@@ -219,54 +219,54 @@ import {
   h as Ot,
   m as kt,
   y as At
-} from "../chunks/cySkff8z.js";
+} from "../chunks/DlSNOIpL.js";
 import {
   t as jt
-} from "../chunks/BrucLnIN.js";
+} from "../chunks/EOcp5K1T.js";
 import {
   t as Mt
-} from "../chunks/D5sRVC_3.js";
+} from "../chunks/DrXqkQyK.js";
 import {
   t as Nt
-} from "../chunks/rSAFSr4I.js";
+} from "../chunks/DpmcAsx0.js";
 import {
   n as Pt
-} from "../chunks/DU2WrUGW.js";
+} from "../chunks/Dc0ZN_0L.js";
 import {
   t as Ft
-} from "../chunks/D9izSaV8.js";
+} from "../chunks/BekRhv6m.js";
 import {
   t as It
-} from "../chunks/CYukfVZS.js";
+} from "../chunks/CNhXoIri.js";
 import {
   t as Lt
-} from "../chunks/YAd6xByd.js";
+} from "../chunks/DiIigEen.js";
 import {
   t as Rt
-} from "../chunks/D20EUBW5.js";
+} from "../chunks/t_PDnwWK.js";
 import {
   a as zt,
   c as Bt,
   s as Vt
-} from "../chunks/B6w64F_J.js";
+} from "../chunks/Bl-BQ1Gv.js";
 import {
   t as Ht
-} from "../chunks/CLkbESHY.js";
+} from "../chunks/CZsogtpm.js";
 import {
   t as Ut
-} from "../chunks/Cc_GtLAs.js";
+} from "../chunks/DwlFeM2j.js";
 import {
   t as Wt
-} from "../chunks/DNDWtI83.js";
+} from "../chunks/uw4EUsW9.js";
 import {
   t as Gt
-} from "../chunks/DXHnUcuv.js";
+} from "../chunks/DxmYHzhO.js";
 import {
   t as Kt
 } from "../chunks/C1LMBjzZ.js";
 import {
   t as qt
-} from "../chunks/CEIzrwON.js";
+} from "../chunks/CvYOX8XD.js";
 var Jt = T(`<div class="absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-md sm:-translate-x-1/2"><section class="pixel-panel rounded-t-box bg-base-100 border-base-300 sm:rounded-b-box pb-safe w-full border-t px-3 pt-3 sm:mb-3 sm:shadow-xl"><p class="font-medium"><!> </p> <p class="text-base-content/60 mt-1 text-sm"> </p> <div class="flex flex-wrap justify-end gap-2 py-3"><button type="button" class="btn btn-ghost min-h-11"> </button> <button type="button" class="btn btn-primary min-h-11"> </button></div></section></div>`);
 
 function Yt(n, r) {
@@ -1287,22 +1287,22 @@ function sr(r, h) {
               }
             };
           y(f, e => {
-            R.data.storeHasNew && e(p)
+            F.data.storeHasNew && e(p)
           }), x(s), a(s, () => B(E(r), {
             placement: `left`
           })), i(e => {
             g(s, `aria-label`, e), g(s, `aria-expanded`, E(Z))
-          }, [() => E(Zt) ? R.data.storeHasNew ? P.store_sale_new_items_label({
+          }, [() => E(Zt) ? F.data.storeHasNew ? P.store_sale_new_items_label({
             sale: E(Zt).title
-          }) : E(r) : R.data.storeHasNew ? P.store_new_items() : P.store()]), D(`click`, s, () => {
+          }) : E(r) : F.data.storeHasNew ? P.store_new_items() : P.store()]), D(`click`, s, () => {
             var e;
-            L.postTelemetry(`click_store`), o(Z, !0);
+            R.postTelemetry(`click_store`), o(Z, !0);
             let t = (e = E(U)) == null ? void 0 : e.getCenter();
             t && Re(t, E(W))
           }), S(t, s)
         };
       y(s, e => {
-        R.data && e(c)
+        F.data && e(c)
       }), S(t, r)
     },
     C = l(!1),
@@ -1314,15 +1314,15 @@ function sr(r, h) {
     k = l(``),
     ve = `wplace_last_seen_event_notification_id`,
     Se = n(() => Dt.filter(e => I.language === `pt` ? e.textPt : e.textEn).map(e => e.id)),
-    N = ke,
-    et = Oe,
+    N = Ee,
+    et = Me,
     tt = `map-load-status`,
     nt = new vt(et),
     dt = N - .4,
     H = bt(M.url),
-    yt = H.season ?? Ee,
-    Jt = n(() => !!R.data),
-    Zt = n(() => R.data ? Ot(At.saleSummary(R.data)) : null);
+    yt = H.season ?? Oe,
+    Jt = n(() => !!F.data),
+    Zt = n(() => F.data ? Ot(At.saleSummary(F.data)) : null);
   A(() => {
     if (!E(Jt)) return;
     let e = !1,
@@ -1330,7 +1330,7 @@ function sr(r, h) {
     return j(async () => {
       let {
         TWAServices: e
-      } = await import(`../chunks/DLVp_8e3.js`).then(e => e.i);
+      } = await import(`../chunks/NdKaZy1g.js`).then(e => e.i);
       return {
         TWAServices: e
       }
@@ -1405,7 +1405,7 @@ function sr(r, h) {
     G = l(!1),
     gn = n(() => {
       var e;
-      return ((e = R.data) == null ? void 0 : e.id) === 401
+      return ((e = F.data) == null ? void 0 : e.id) === 401
     }),
     _n = l(!1),
     vn = Ve() || Ne.isIOSApp(),
@@ -1424,13 +1424,13 @@ function sr(r, h) {
   let wn = n(() => E(_n) || pt.placementSession || E(T) && Cn(E(K))),
     En = n(() => E(C) || pt.placementSession || E(T)),
     Dn = n(() => {
-      let e = R.charges;
-      if (!R.data || e === void 0) {
+      let e = F.charges;
+      if (!F.data || e === void 0) {
         var t;
         return (t = M.data.seo) == null ? void 0 : t.title
       }
-      let n = R.data.charges.infinite ? `∞` : `${Math.floor(e)} / ${R.data.charges.max}`;
-      return `${R.notificationCount?`(${R.notificationCount}) `:``}Wplace - ${n}`
+      let n = F.data.charges.infinite ? `∞` : `${Math.floor(e)} / ${F.data.charges.max}`;
+      return `${F.notificationCount?`(${F.notificationCount}) `:``}Wplace - ${n}`
     });
 
   function On() {
@@ -1523,7 +1523,7 @@ function sr(r, h) {
     let e;
 
     function t() {
-      br || (e == null || e.abort(), e = new AbortController, o(fn, `loading`), F.dismiss(tt), Dr(e.signal).then(e => {
+      br || (e == null || e.abort(), e = new AbortController, o(fn, `loading`), L.dismiss(tt), Dr(e.signal).then(e => {
         if (br) {
           e.remove();
           return
@@ -1592,7 +1592,7 @@ function sr(r, h) {
   }
 
   function Sr() {
-    F.error(P.map_load_failed(), {
+    L.error(P.map_load_failed(), {
       id: tt,
       duration: 8e3,
       action: pn ? {
@@ -1603,7 +1603,7 @@ function sr(r, h) {
   }
 
   function Cr(e) {
-    return R.loading ? new Promise(t => {
+    return F.loading ? new Promise(t => {
       let n, r = !1,
         i = () => {
           r || (r = !0, clearTimeout(a), e.removeEventListener(`abort`, i), queueMicrotask(() => n == null ? void 0 : n()), t())
@@ -1613,13 +1613,13 @@ function sr(r, h) {
         once: !0
       }), n = he(() => {
         A(() => {
-          R.loading || i()
+          F.loading || i()
         })
       })
     }) : Promise.resolve()
   }
   async function wr(e) {
-    return V.done || !V.introduces || H.pos || H.zoom !== void 0 || $e(M.url.hash) ? !1 : (await Cr(e), !V.done && !R.data)
+    return V.done || !V.introduces || H.pos || H.zoom !== void 0 || $e(M.url.hash) ? !1 : (await Cr(e), !V.done && !F.data)
   }
 
   function Tr(e, t) {
@@ -1639,7 +1639,7 @@ function sr(r, h) {
   }
 
   function Er() {
-    br || !E(zi) || V.autoOpened || E(K).name !== `mainMenu` || E(ya) || (Bi(), o(Ri, !0))
+    br || !E(zi) || V.autoOpened || E(K).name !== `mainMenu` || E(ba) || (Bi(), o(Ri, !0))
   }
   async function Dr(e) {
     let t, n;
@@ -1701,7 +1701,7 @@ function sr(r, h) {
       })
     });
     if (br) return r;
-    let i = Ae.refreshIntervalMs;
+    let i = je.refreshIntervalMs;
 
     function a() {
       if (br) return;
@@ -1715,11 +1715,11 @@ function sr(r, h) {
     yr = setTimeout(a, i), t && Tr(r, t), r.on(`load`, () => {
       requestAnimationFrame(() => r.resize())
     }), r.on(`load`, () => {
-      H.discordLinked && (F.success(P.discord_link_success()), M.url.searchParams.delete(`discord-linked`), _e(M.url.toString())), H.twitchMigration && (F.success(P.twich_migration_success()), M.url.searchParams.delete(`twitch-migration`), _e(M.url.toString())), H.error === `captcha` && (F.error(P.invalid_captcha(), {
+      H.discordLinked && (L.success(P.discord_link_success()), M.url.searchParams.delete(`discord-linked`), _e(M.url.toString())), H.twitchMigration && (L.success(P.twich_migration_success()), M.url.searchParams.delete(`twitch-migration`), _e(M.url.toString())), H.error === `captcha` && (L.error(P.invalid_captcha(), {
         duration: 5e3
       }), o(X, !0), M.url.searchParams.delete(`error`), _e(M.url.toString()));
       let e = H.error;
-      e && e !== `captcha` && e !== `unknown` && (F.error({
+      e && e !== `captcha` && e !== `unknown` && (L.error({
         "login-denied": () => P.login_error_denied(),
         "login-expired": () => P.login_error_expired(),
         "login-failed": () => P.login_error_failed(),
@@ -1779,7 +1779,7 @@ function sr(r, h) {
       }
       let l = r.getZoom();
       if (l < dt) {
-        F.info(P.you_need_zoom_in());
+        L.info(P.you_need_zoom_in());
         return
       }
       Re({
@@ -1800,7 +1800,7 @@ function sr(r, h) {
   function kr(e) {
     e.getSource(q) || e.addSource(q, {
       type: `raster`,
-      tiles: [`${ye}/s${Ee}/tiles/{x}/{y}.png`],
+      tiles: [`${ye}/s${Oe}/tiles/{x}/{y}.png`],
       minzoom: N,
       maxzoom: N,
       tileSize: window.innerWidth > 640 ? 550 : 400
@@ -1900,7 +1900,7 @@ function sr(r, h) {
     H.opaque === !1 && (xe.artOpacity = 50)
   });
   let zr = l(!0),
-    Br = n(() => R.data ? !R.data.hideAllianceHqPins : xe.showAllianceHqPins),
+    Br = n(() => F.data ? !F.data.hideAllianceHqPins : xe.showAllianceHqPins),
     Vr = n(() => xe.showHotspots),
     Hr = n(() => E(zr) ? E(Lr) : 0);
   A(() => {
@@ -1998,9 +1998,9 @@ function sr(r, h) {
     ti = n(() => E(W) < N + 5 ? `1.0` : `0.7`);
   A(() => {
     var e;
-    let t = (((e = R.data) == null ? void 0 : e.favoriteLocations) ?? []).filter(e => {
+    let t = (((e = F.data) == null ? void 0 : e.favoriteLocations) ?? []).filter(e => {
       var t;
-      return !e.hidden && !((t = R.data) != null && (t = t.favoriteFolders) != null && t.some(t => t.id === e.folderId && t.hidden))
+      return !e.hidden && !((t = F.data) != null && (t = t.favoriteFolders) != null && t.some(t => t.id === e.folderId && t.hidden))
     });
     if (E(U)) {
       let e = t.map(e => {
@@ -2120,7 +2120,7 @@ function sr(r, h) {
     if (ai && Date.now() - ai.at < 6e4 && li(ai.viewport, t)) return;
     let n = oi(e, .5),
       r = ++ii;
-    L.getPublicAllianceHeadquartersPins(n).then(e => {
+    R.getPublicAllianceHeadquartersPins(n).then(e => {
       r === ii && (ai = {
         at: Date.now(),
         viewport: n
@@ -2141,7 +2141,7 @@ function sr(r, h) {
   A(() => {
     var e;
     let t = E(U),
-      n = (e = R.data) == null ? void 0 : e.allianceId,
+      n = (e = F.data) == null ? void 0 : e.allianceId,
       r = E(hn).filter(e => e.allianceId !== n);
     if (!t) return;
     let i = new Map(b(() => E(di))),
@@ -2165,7 +2165,7 @@ function sr(r, h) {
           avatarSeed: e.avatarSeed,
           pictureVersionId: e.pictureVersionId,
           isOwn: !1,
-          onactivate: () => va(e.allianceId)
+          onactivate: () => ya(e.allianceId)
         }),
         o = new en.default.Marker({
           element: r,
@@ -2197,7 +2197,7 @@ function sr(r, h) {
     let i = ri({
       accessibleLabel: r ? `${r.name} - ${P.headquarters()}` : P.headquarters(),
       name: (r == null ? void 0 : r.name) ?? P.headquarters(),
-      allianceId: (r == null ? void 0 : r.allianceId) ?? ((t = R.data) == null ? void 0 : t.allianceId) ?? 0,
+      allianceId: (r == null ? void 0 : r.allianceId) ?? ((t = F.data) == null ? void 0 : t.allianceId) ?? 0,
       avatarSeed: r == null ? void 0 : r.avatarSeed,
       pictureVersionId: r == null ? void 0 : r.pictureVersionId,
       isOwn: !0,
@@ -2219,7 +2219,7 @@ function sr(r, h) {
   let pi = !1;
   A(() => {
     var e;
-    !((e = R.data) != null && e.allianceId) || pi || (pi = !0, L.getAlliance().then(e => {
+    !((e = F.data) != null && e.allianceId) || pi || (pi = !0, R.getAlliance().then(e => {
       st.hq = e == null ? void 0 : e.hq, st.hasHeadquarters = !!(e != null && e.headquarters), st.emblem = e && {
         allianceId: e.id,
         name: e.name,
@@ -2232,31 +2232,31 @@ function sr(r, h) {
   });
   let mi = Number.MAX_VALUE;
   A(() => {
-    if (R.charges !== void 0 && R.data) {
-      let e = R.data.charges.max,
-        t = R.charges;
-      mi < e && t >= e && xe.alerts.charges && De.notification1.play(), mi = R.charges
+    if (F.charges !== void 0 && F.data) {
+      let e = F.data.charges.max,
+        t = F.charges;
+      mi < e && t >= e && xe.alerts.charges && ke.notification1.play(), mi = F.charges
     }
   });
   let hi = l(!1),
     gi = Date.now();
   de(() => {
     let e = () => {
-      if (!document.hidden && (L.online || L.checkConnection(), Date.now() - gi > 30 * Me.minute)) {
+      if (!document.hidden && (R.online || R.checkConnection(), Date.now() - gi > 30 * De.minute)) {
         if (vn) {
           var e;
           let t = (e = E(U)) == null ? void 0 : e.getCenter();
           t && Re(t, E(W)), window.location.replace(M.url.origin)
-        } else R.refresh();
+        } else F.refresh();
         gi = Date.now()
       }
     };
     return document.addEventListener(`visibilitychange`, e), () => document.removeEventListener(`visibilitychange`, e)
   }), de(() => {
     let e = Ce(async () => {
-      o(mn, await L.getMapHotspots(), !0)
+      o(mn, await R.getMapHotspots(), !0)
     }, {
-      interval: 15 * Me.minute,
+      interval: 15 * De.minute,
       immediate: !0
     });
     return () => {
@@ -2264,21 +2264,21 @@ function sr(r, h) {
     }
   }), de(() => {
     function e() {
-      L.online = !0
+      R.online = !0
     }
     window.addEventListener(`online`, e);
 
     function t() {
-      L.checkConnection()
+      R.checkConnection()
     }
     return window.addEventListener(`offline`, t), () => {
       window.removeEventListener(`online`, e), window.removeEventListener(`offline`, t)
     }
   }), A(() => {
-    if (!L.online) {
+    if (!R.online) {
       let e = setInterval(() => {
-        L.checkConnection().then(e => {
-          e && !R.data && !R.loading && R.refresh()
+        R.checkConnection().then(e => {
+          e && !F.data && !F.loading && F.refresh()
         })
       }, 5e3);
       return () => {
@@ -2288,7 +2288,7 @@ function sr(r, h) {
   }), de(() => {
     if (!navigator.serviceWorker) {
       setTimeout(() => {
-        console.log(`Setting up service worker message listener`, navigator.serviceWorker), F.warning(P.sw_not_supported(), {
+        console.log(`Setting up service worker message listener`, navigator.serviceWorker), L.warning(P.sw_not_supported(), {
           duration: 5e3
         })
       });
@@ -2320,12 +2320,12 @@ function sr(r, h) {
     }, !0), Pr()
   }
   async function Ei(e) {
-    if (!(E(ya) || I.playerSettingsOpen)) {
+    if (!(E(ba) || I.playerSettingsOpen)) {
       if (E(K).name === `selectFavoritePosition`) {
         e instanceof KeyboardEvent && e.code === `Escape` && (e.preventDefault(), Ii());
         return
       }
-      e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || Ue.matches(e, `map.select-area`) && !He(e) && R.hasAnyPermission(We.tools.selectArea) && E(K).name !== `paintingPixel` && (Ti(), await ie(), o(K, {
+      e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || Ue.matches(e, `map.select-area`) && !He(e) && F.hasAnyPermission(We.tools.selectArea) && E(K).name !== `paintingPixel` && (Ti(), await ie(), o(K, {
         name: `selectArea`
       }, !0))
     }
@@ -2356,8 +2356,8 @@ function sr(r, h) {
 
   function Fi() {
     var e;
-    if (!E(U) || !R.data) return Promise.resolve(void 0);
-    let t = R.data.id;
+    if (!E(U) || !F.data) return Promise.resolve(void 0);
+    let t = F.data.id;
     return Fn(), On(), (e = E(Y)) == null || e.clear(), o(_n, !1), o(K, {
       name: `selectFavoritePosition`
     }, !0), new Promise(e => {
@@ -2383,12 +2383,12 @@ function sr(r, h) {
   }
   A(() => {
     var e;
-    E(Pi) && (!E(Mi) || ((e = R.data) == null ? void 0 : e.id) !== E(Pi).accountId || E(K).name !== `selectFavoritePosition`) && b(() => Ii())
+    E(Pi) && (!E(Mi) || ((e = F.data) == null ? void 0 : e.id) !== E(Pi).accountId || E(K).name !== `selectFavoritePosition`) && b(() => Ii())
   });
   let X = l(!1),
     Li = l(`login`),
     Ri = l(!1),
-    zi = n(() => !V.done && !R.loading && !R.data);
+    zi = n(() => !V.done && !F.loading && !F.data);
 
   function Bi() {
     V.autoOpened = !0, o(Li, `onboarding`), o(X, !0), E(U) && E(W) >= dt && Re(E(U).getCenter(), E(W))
@@ -2396,7 +2396,7 @@ function sr(r, h) {
   Be(() => E(X), e => {
     e || (o(Li, `login`), o(Ri, !1))
   }), A(() => {
-    R.data && V.complete()
+    F.data && V.complete()
   }), A(() => {
     E(zi) && V.expose()
   });
@@ -2406,7 +2406,7 @@ function sr(r, h) {
   });
   let Vi = !1;
   A(() => {
-    !E(Z) && Vi && (o(Yi, void 0), window.dispatchEvent(new CustomEvent(`wplace:store-closed`))), Vi = E(Z)
+    !E(Z) && Vi && (o(Xi, void 0), window.dispatchEvent(new CustomEvent(`wplace:store-closed`))), Vi = E(Z)
   });
   let Hi = l(!1),
     Ui = l(!1),
@@ -2415,10 +2415,11 @@ function sr(r, h) {
     Wi = l(void 0),
     Gi = l(!1),
     Ki = l(!1),
-    qi = l(void 0),
-    Ji = z(() => E(Ki)),
-    Yi = l(void 0),
-    Xi = {
+    qi = l(!1),
+    Ji = l(void 0),
+    Yi = z(() => E(qi)),
+    Xi = l(void 0),
+    Zi = {
       settings: {
         show: e => {
           e.panel === `settings` && (I.playerSettingsTab = e.section ?? `interface`), I.playerSettingsOpen = !0
@@ -2430,7 +2431,7 @@ function sr(r, h) {
       },
       store: {
         show: e => {
-          e.panel === `store` && o(Yi, e, !0), o(Z, !0)
+          e.panel === `store` && o(Xi, e, !0), o(Z, !0)
         },
         hide: () => {
           o(Z, !1)
@@ -2439,12 +2440,12 @@ function sr(r, h) {
       },
       profile: {
         show: e => {
-          e.panel === `profile` && o(qi, e, !0), o(Ki, !0)
+          e.panel === `profile` && o(Ji, e, !0), o(qi, !0)
         },
         hide: () => {
-          o(Ki, !1)
+          o(qi, !1)
         },
-        isOpen: () => E(Ki)
+        isOpen: () => E(qi)
       },
       info: {
         show: () => {
@@ -2483,14 +2484,19 @@ function sr(r, h) {
         isOpen: () => E(Hi)
       },
       alliances: {
-        show: () => _a(),
+        show: () => va(),
         hide: () => {
           o(Q, !1), o($, !1)
         },
         isOpen: () => E(Q) || E($)
       },
       "alliance-gallery": {
-        show: () => {
+        show: e => {
+          let t = Number(e.target);
+          if (e.section === `headquarters` && Number.isSafeInteger(t) && t > 0) {
+            ya(t, !0);
+            return
+          }
           o(Wi, void 0), o($, !0)
         },
         hide: () => {
@@ -2562,40 +2568,40 @@ function sr(r, h) {
         isOpen: () => E(X)
       }
     },
-    Zi = z(() => E(X)),
-    Qi = z(() => E(Z)),
-    $i = z(() => !!R.data && !R.data.rulesRead),
-    ea = z(() => {
+    Qi = z(() => E(X)),
+    $i = z(() => E(Z)),
+    ea = z(() => !!F.data && !F.data.rulesRead),
+    ta = z(() => {
       var e;
-      return !!((e = R.data) != null && e.accountConflict) || I.accountConflictDialogOpen
+      return !!((e = F.data) != null && e.accountConflict) || I.accountConflictDialogOpen
     }),
-    ta = z(() => E(Ui)),
-    na = z(() => E(Hi)),
-    ra = z(() => E(Gi)),
-    ia = l(!1),
+    na = z(() => E(Ui)),
+    ra = z(() => E(Hi)),
+    ia = z(() => E(Ki)),
     aa = l(!1),
-    oa = z(() => I.dropletsDialogOpen || E(ia)),
-    sa = z(() => I.prismDialogOpen || E(aa)),
-    ca = z(() => E(Q)),
-    la = z(() => E($)),
-    ua = z(() => E(Yr)),
-    da = z(() => E(Di)),
-    fa = z(() => E(Ai)),
-    pa = z(() => E(fe)),
-    ma = z(() => E(ji)),
-    ha = z(() => E(Mi)),
-    ga = z(() => I.playerSettingsOpen);
+    oa = l(!1),
+    sa = z(() => I.dropletsDialogOpen || E(aa)),
+    ca = z(() => I.prismDialogOpen || E(oa)),
+    la = z(() => E(Q)),
+    ua = z(() => E($)),
+    da = z(() => E(Yr)),
+    fa = z(() => E(Di)),
+    pa = z(() => E(Ai)),
+    ma = z(() => E(fe)),
+    ha = z(() => E(ji)),
+    ga = z(() => E(Mi)),
+    _a = z(() => I.playerSettingsOpen);
 
-  function _a() {
+  function va() {
     var e;
-    o(le, void 0), (e = R.data) != null && e.allianceId ? o(Q, !0) : (o(Wi, void 0), o($, !0))
+    o(le, void 0), (e = F.data) != null && e.allianceId ? o(Q, !0) : (o(Wi, void 0), o($, !0))
   }
 
-  function va(e) {
-    o(Wi, e, !0), o($, !0)
+  function ya(e, t = !1) {
+    o(Wi, e, !0), o(Gi, t, !0), o($, !0)
   }
-  let ya = n(() => we.open || E(Ki) || E(Di) || E(Ai) || E(ji) || E(Mi) && !E(Pi) || E(X) || E(Z) || E(Hi) || E(Ui) || E(Q) || E($) || E(Gi));
-  var ba = or();
+  let ba = n(() => we.open || E(qi) || E(Di) || E(Ai) || E(ji) || E(Mi) && !E(Pi) || E(X) || E(Z) || E(Hi) || E(Ui) || E(Q) || E($) || E(Ki));
+  var xa = or();
   te(`keydown`, oe, Ei), c(`nco2ly`, e => {
     var t = Rn(),
       n = d(w(t), 2),
@@ -2608,26 +2614,26 @@ function sr(r, h) {
       E(Dn) && e(r)
     }), S(e, t)
   });
-  var xa = w(ba);
+  var Sa = w(xa);
   {
-    let e = n(() => !!R.data);
-    Xt(xa, {
+    let e = n(() => !!F.data);
+    Xt(Sa, {
       get handlers() {
-        return Xi
+        return Zi
       },
       get signedIn() {
         return E(e)
       },
       get loading() {
-        return R.loading
+        return F.loading
       }
     })
   }
-  var Sa = d(xa, 2),
-    Ca = e => {
+  var Ca = d(Sa, 2),
+    wa = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/hQDOWrNG.js`), __vite__mapDeps([20, 1, 21, 11, 4, 5, 22, 6, 7, 8, 9, 2, 10, 12, 13, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/CKtBom4K.js`), __vite__mapDeps([20, 1, 21, 11, 4, 5, 22, 6, 7, 8, 9, 2, 10, 12, 13, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -2635,10 +2641,10 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Sa, e => {
-    E(fn) === `ready` && !R.loading && !E(zi) && e(Ca)
+  y(Ca, e => {
+    E(fn) === `ready` && !F.loading && !E(zi) && e(wa)
   });
-  var wa = d(Sa, 2);
+  var Ta = d(Ca, 2);
   {
     let r = t => {
         var n = zn(),
@@ -2662,14 +2668,14 @@ function sr(r, h) {
           g(n, `aria-label`, e), g(n, `aria-expanded`, E(Mi))
         }, [() => P.favorite_places()]), D(`click`, n, () => o(Mi, !0)), S(t, n)
       };
-    var Ta = e(wa),
-      Ea = e(Ta, !0);
-    x(Ta);
-    var Da = d(Ta, 4),
-      Oa = e => {
+    var Ea = e(Ta),
+      Da = e(Ea, !0);
+    x(Ea);
+    var Oa = d(Ea, 4),
+      ka = e => {
         var t = O(),
           n = w(t);
-        v(n, () => j(() => import(`../chunks/IKzG-xw1.js`), __vite__mapDeps([98, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 99, 100, 101, 102, 103, 104, 105, 106]), import.meta.url), null, (e, t) => {
+        v(n, () => j(() => import(`../chunks/CBjY9MOi.js`), __vite__mapDeps([99, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 100, 101, 102, 103, 104, 105, 106, 107]), import.meta.url), null, (e, t) => {
           var n = O(),
             r = w(n);
           _(r, () => E(t).default, (e, t) => {
@@ -2677,15 +2683,15 @@ function sr(r, h) {
           }), S(e, n)
         }), S(e, t)
       };
-    y(Da, e => {
-      E(dn) && e(Oa)
+    y(Oa, e => {
+      E(dn) && e(ka)
     });
-    var ka = d(Da, 2);
+    var Aa = d(Oa, 2);
     let l;
-    var Aa = e(ka);
+    var ja = e(Aa);
     let f;
-    var ja = e(Aa),
-      Ma = t => {
+    var Ma = e(ja),
+      Na = t => {
         var n = Vn(),
           r = e(n, !0);
         x(n), i(e => m(r, e), [() => P.log_in()]), D(`click`, n, () => {
@@ -2695,19 +2701,19 @@ function sr(r, h) {
           }
         }), S(t, n)
       },
-      Na = n => {
+      Pa = n => {
         var r = Un(),
           i = e(r),
           a = t => {
             var n = Hn(),
               r = e(n);
-            v(r, () => j(() => import(`../chunks/Bdz12Vwe.js`).then(e => e.n), __vite__mapDeps([107, 1, 21, 99, 100, 108, 4, 5]), import.meta.url), null, (e, t) => {
+            v(r, () => j(() => import(`../chunks/BeLODDFQ.js`).then(e => e.n), __vite__mapDeps([108, 1, 21, 100, 101, 109, 4, 5]), import.meta.url), null, (e, t) => {
               var n = O(),
                 r = w(n);
               _(r, () => E(t).default, (e, t) => {
                 t(e, {
                   get role() {
-                    return R.data.role
+                    return F.data.role
                   }
                 })
               }), S(e, n)
@@ -2715,16 +2721,16 @@ function sr(r, h) {
           };
         y(i, e => {
           var t;
-          (t = R.data) != null && t.role && R.data.role !== `user` && e(a)
+          (t = F.data) != null && t.role && F.data.role !== `user` && e(a)
         });
         var s = d(i, 2);
-        v(s, () => j(() => import(`../chunks/BS7q5jjD.js`), __vite__mapDeps([109, 1, 5, 110, 21, 103, 2, 102, 11, 4, 111, 22, 6, 7, 8, 9, 10, 12, 13, 18, 14, 15, 17, 19, 16, 112, 25, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 138, 106, 139, 140, 141, 142]), import.meta.url), null, (e, t) => {
+        v(s, () => j(() => import(`../chunks/C0_h0ErB.js`), __vite__mapDeps([110, 1, 5, 111, 21, 104, 2, 103, 11, 4, 112, 22, 6, 7, 8, 9, 10, 12, 13, 18, 14, 15, 17, 19, 16, 113, 25, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 139, 107, 140, 141, 142, 143]), import.meta.url), null, (e, t) => {
           var n = O(),
             r = w(n);
           _(r, () => E(t).default, (e, t) => {
             t(e, {
               get user() {
-                return R
+                return F
               },
               onlogout: () => {
                 o(K, {
@@ -2743,11 +2749,11 @@ function sr(r, h) {
           duration: 150
         })), S(n, r)
       };
-    y(ja, e => {
-      !R.loading && !R.data ? e(Ma) : R.data && E(U) && E(K).name !== `paintingPixel` && e(Na, 1)
+    y(Ma, e => {
+      !F.loading && !F.data ? e(Na) : F.data && E(U) && E(K).name !== `paintingPixel` && e(Pa, 1)
     });
-    var Pa = d(ja, 2),
-      Fa = n => {
+    var Fa = d(Ma, 2),
+      Ia = n => {
         var r = qn(),
           c = e(r),
           l = t => {
@@ -2789,19 +2795,19 @@ function sr(r, h) {
                     "btn-primary": E(C)
                   }), g(c, `aria-pressed`, E(C))
                 }), D(`click`, r, () => {
-                  L.postTelemetry(`click_alliance`), _a()
+                  R.postTelemetry(`click_alliance`), va()
                 }), D(`click`, c, () => {
-                  L.postTelemetry(`click_overlays`), E(C) || On(), o(C, !E(C))
+                  R.postTelemetry(`click_overlays`), E(C) || On(), o(C, !E(C))
                 }), S(t, n)
               };
             y(f, e => {
-              R.data && e(p)
+              F.data && e(p)
             }), i(() => {
               g(s, `aria-expanded`, E(Hi)), g(l, `aria-expanded`, E(ji))
             }), D(`click`, s, () => {
-              L.postTelemetry(`click_leaderboard`), o(Hi, !0)
+              R.postTelemetry(`click_leaderboard`), o(Hi, !0)
             }), D(`click`, l, () => {
-              L.postTelemetry(`click_search`), o(ji, !0)
+              R.postTelemetry(`click_search`), o(ji, !0)
             }), S(t, n)
           },
           f = t => {
@@ -2835,7 +2841,7 @@ function sr(r, h) {
                 "btn-primary": E(G)
               }), g(r, `aria-pressed`, E(G))
             }), D(`click`, r, () => {
-              o(G, !E(G)), E(G) ? De.plop.play() : De.smallPlop.play()
+              o(G, !E(G)), E(G) ? ke.plop.play() : ke.smallPlop.play()
             }), S(t, n)
           };
         y(c, e => {
@@ -2844,13 +2850,13 @@ function sr(r, h) {
           duration: 150
         })), S(n, r)
       };
-    y(Pa, e => {
-      E(U) && e(Fa)
-    }), x(Aa), x(ka);
-    var Ia = d(ka, 2);
+    y(Fa, e => {
+      E(U) && e(Ia)
+    }), x(ja), x(Aa);
+    var La = d(Aa, 2);
     let p, h;
-    var La = e(Ia),
-      Ra = t => {
+    var Ra = e(La),
+      za = t => {
         var n = Jn(),
           r = e(n);
         Pt(r, {
@@ -2858,23 +2864,23 @@ function sr(r, h) {
         }), x(n), a(n, () => B(P.info(), {
           placement: `right`
         })), i(() => g(n, `aria-expanded`, E(Ui))), D(`click`, n, () => {
-          L.postTelemetry(`click_info`), o(Ui, !0)
+          R.postTelemetry(`click_info`), o(Ui, !0)
         }), S(t, n)
       };
-    y(La, e => {
-      E(K).name !== `paintingPixel` && e(Ra)
+    y(Ra, e => {
+      E(K).name !== `paintingPixel` && e(za)
     });
-    var za = d(La, 2),
-      Ba = e(za);
-    a(Ba, () => B(P.zoom_in(), {
+    var Ba = d(Ra, 2),
+      Va = e(Ba);
+    a(Va, () => B(P.zoom_in(), {
       placement: `right`
     }));
-    var Va = d(Ba, 2);
-    a(Va, () => B(P.zoom_out(), {
+    var Ha = d(Va, 2);
+    a(Ha, () => B(P.zoom_out(), {
       placement: `right`
-    })), x(za);
-    var Ha = d(za, 2),
-      Ua = t => {
+    })), x(Ba);
+    var Ua = d(Ba, 2),
+      Wa = t => {
         var n = Yn(),
           r = e(n);
         jt(r, {
@@ -2888,12 +2894,12 @@ function sr(r, h) {
           }, !0)
         }), S(t, n)
       },
-      Wa = n(() => E(K).name !== `paintingPixel` && R.hasAnyPermission(We.tools.selectArea));
-    y(Ha, e => {
-      E(Wa) && e(Ua)
+      Ga = n(() => E(K).name !== `paintingPixel` && F.hasAnyPermission(We.tools.selectArea));
+    y(Ua, e => {
+      E(Ga) && e(Wa)
     });
-    var Ga = d(Ha, 2),
-      Ka = t => {
+    var Ka = d(Ua, 2),
+      qa = t => {
         var n = Yn(),
           r = e(n);
         Ke(r, {
@@ -2905,11 +2911,11 @@ function sr(r, h) {
           placement: `right`
         })), S(t, n)
       };
-    y(Ga, e => {
-      E(gn) && e(Ka)
+    y(Ka, e => {
+      E(gn) && e(qa)
     });
-    var qa = d(Ga, 2),
-      Ja = t => {
+    var Ja = d(Ka, 2),
+      Ya = t => {
         var n = Xn();
         let r;
         var o = e(n);
@@ -2923,22 +2929,22 @@ function sr(r, h) {
           window.location.replace(M.url.origin)
         }), S(t, n)
       };
-    y(qa, e => {
-      E(K).name !== `paintingPixel` && e(Ja)
-    }), x(Ia), re(Ia, e => o(nn, e), () => E(nn));
-    var Ya = d(Ia, 2);
+    y(Ja, e => {
+      E(K).name !== `paintingPixel` && e(Ya)
+    }), x(La), re(La, e => o(nn, e), () => E(nn));
+    var Xa = d(La, 2);
     let b;
-    var Xa = e(Ya),
-      Za = e => {
+    var Za = e(Xa),
+      Qa = e => {
         var t = O(),
           n = w(t);
-        v(n, () => j(() => import(`../chunks/frWF__2r.js`).then(e => e.n), __vite__mapDeps([143, 1, 21, 103, 2, 4, 5, 111, 6, 7, 8, 9, 10, 11, 12, 13, 19, 25, 117, 102, 104, 144, 145, 124, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 23]), import.meta.url), null, (e, t) => {
+        v(n, () => j(() => import(`../chunks/__Tp1-fD.js`).then(e => e.n), __vite__mapDeps([144, 1, 21, 104, 2, 4, 5, 112, 6, 7, 8, 9, 10, 11, 12, 13, 19, 25, 118, 103, 105, 145, 146, 147, 125, 148, 149, 150, 151, 152, 153, 154, 155, 156, 23]), import.meta.url), null, (e, t) => {
           var n = O(),
             r = w(n);
           _(r, () => E(t).default, (e, t) => {
             t(e, {
               get userData() {
-                return R.data
+                return F.data
               },
               get map() {
                 return E(U)
@@ -2956,12 +2962,12 @@ function sr(r, h) {
           }), S(e, n)
         }), S(e, t)
       },
-      Qa = n(() => R.data && R.timeoutUntil && R.timeoutUntil.getTime() > Date.now());
-    y(Xa, e => {
-      E(Qa) && e(Za)
+      $a = n(() => F.data && F.timeoutUntil && F.timeoutUntil.getTime() > Date.now());
+    y(Za, e => {
+      E($a) && e(Qa)
     });
-    var $a = d(Xa, 2),
-      eo = n => {
+    var eo = d(Za, 2),
+      to = n => {
         var r = Zn(),
           a = e(r);
         qe(a, {
@@ -2972,23 +2978,23 @@ function sr(r, h) {
           duration: 1e3
         })), t(2, r, () => Ye), S(n, r)
       };
-    y($a, e => {
-      L.online || e(eo)
+    y(eo, e => {
+      R.online || e(to)
     });
-    var to = d($a, 2),
-      no = n => {
+    var no = d(eo, 2),
+      ro = n => {
         var r = Qn(),
           a = e(r, !0);
         x(r), i(e => m(a, e), [() => P.duplicate_account_banner()]), D(`click`, r, () => I.accountConflictDialogOpen = !0), t(1, r, () => Ye, () => ({
           duration: 300
         })), t(2, r, () => Ye), S(n, r)
       };
-    y(to, e => {
+    y(no, e => {
       var t;
-      (t = R.data) != null && t.accountConflict && !I.accountConflictDialogOpen && e(no)
+      (t = F.data) != null && t.accountConflict && !I.accountConflictDialogOpen && e(ro)
     });
-    var ro = d(to, 2),
-      io = n => {
+    var io = d(no, 2),
+      ao = n => {
         var r = $n(),
           a = e(r);
         Ht(a, {
@@ -3005,16 +3011,16 @@ function sr(r, h) {
           duration: 300
         })), S(n, r)
       };
-    y(ro, e => {
-      E(W) < dt && e(io)
-    }), x(Ya), re(Ya, e => o(tn, e), () => E(tn));
-    var ao = d(Ya, 2);
+    y(io, e => {
+      E(W) < dt && e(ao)
+    }), x(Xa), re(Xa, e => o(tn, e), () => E(tn));
+    var oo = d(Xa, 2);
     let te;
-    r(e(ao)), x(ao), re(ao, e => o(on, e), () => E(on));
-    var oo = d(ao, 2);
+    r(e(oo)), x(oo), re(oo, e => o(on, e), () => E(on));
+    var so = d(oo, 2);
     let ne;
-    var so = e(oo),
-      co = e => {
+    var co = e(so),
+      lo = e => {
         {
           let t = n(() => E(Qt) - 96 - 32);
           $t(e, {
@@ -3026,7 +3032,7 @@ function sr(r, h) {
           })
         }
       },
-      lo = e => {
+      uo = e => {
         {
           let t = n(() => E(Qt) - 96 - 32);
           wt(e, {
@@ -3035,65 +3041,65 @@ function sr(r, h) {
               return E(t)
             },
             onclick: async () => {
-              if (L.postTelemetry(`click_paint`), !R.data) o(X, !0), E(U) && Re(E(U).getCenter(), E(W));
-              else if (!E(U)) E(fn) === `failed` ? Sr() : F.info(P.map_still_loading(), {
+              if (R.postTelemetry(`click_paint`), !F.data) o(X, !0), E(U) && Re(E(U).getCenter(), E(W));
+              else if (!E(U)) E(fn) === `failed` ? Sr() : L.info(P.map_still_loading(), {
                 id: tt
               });
-              else if (R.charges !== void 0 && R.charges < 1) {
+              else if (F.charges !== void 0 && F.charges < 1) {
                 let {
                   default: e
                 } = await j(async () => {
                   let {
                     default: e
-                  } = await import(`../chunks/FpDdV8LA.js`);
+                  } = await import(`../chunks/BsAvT5pp.js`);
                   return {
                     default: e
                   }
-                }, __vite__mapDeps([156, 1, 21, 6, 5, 7, 8, 9, 2, 10, 11, 4, 12, 13, 23]), import.meta.url);
-                F.warning(e, {
+                }, __vite__mapDeps([157, 1, 21, 6, 5, 7, 8, 9, 2, 10, 11, 4, 12, 13, 23]), import.meta.url);
+                L.warning(e, {
                   icon: Wt
                 })
               } else {
-                if (R.timeoutUntil) {
+                if (F.timeoutUntil) {
                   o(ki, !0);
                   return
                 }
-                De.smallDropplet.play(), await je.loadPawtect(), o(K, {
+                ke.smallDropplet.play(), await Ae.loadPawtect(), o(K, {
                   name: `paintingPixel`
                 }, !0)
               }
             },
             get disabled() {
-              return R.loading
+              return F.loading
             },
             get loading() {
-              return R.loading
+              return F.loading
             },
             get charges() {
-              return R.charges
+              return F.charges
             }
           })
         }
       },
-      uo = e => {
+      fo = e => {
         var t = er();
         S(e, t)
       };
-    y(so, e => {
-      E(K).name === `mainMenu` && E(zi) && V.introduces ? e(co) : E(K).name === `mainMenu` ? e(lo, 1) : e(uo, -1)
-    }), x(oo);
-    var fo = d(oo, 2);
+    y(co, e => {
+      E(K).name === `mainMenu` && E(zi) && V.introduces ? e(lo) : E(K).name === `mainMenu` ? e(uo, 1) : e(fo, -1)
+    }), x(so);
+    var po = d(so, 2);
     let ie;
-    c(e(fo)), x(fo), re(fo, e => o(sn, e), () => E(sn));
-    var po = d(fo, 2),
-      mo = r => {
+    c(e(po)), x(po), re(po, e => o(sn, e), () => E(sn));
+    var mo = d(po, 2),
+      ho = r => {
         var s = O(),
           c = w(s),
           l = n => {
             var r = tr(),
               i = e(r),
               a = e(i);
-            v(a, () => j(() => import(`../chunks/D19og8VY.js`), __vite__mapDeps([157, 1, 21, 103, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 25, 113, 117, 102, 158, 159, 160, 161, 162, 19, 108, 120, 163, 133, 134, 144, 122, 123, 124, 125, 107, 99, 100, 164, 165, 166, 167, 168, 169, 170, 171, 172, 121, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 132, 191, 192, 193, 145, 146, 147, 148, 149, 138, 106, 194, 140, 195]), import.meta.url), null, (e, t) => {
+            v(a, () => j(() => import(`../chunks/BclEnIpM.js`), __vite__mapDeps([158, 1, 21, 104, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 25, 114, 118, 103, 159, 160, 161, 162, 163, 19, 109, 121, 164, 134, 135, 145, 123, 124, 125, 126, 108, 100, 101, 165, 166, 167, 168, 169, 170, 171, 172, 173, 122, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 133, 192, 193, 194, 147, 148, 149, 150, 151, 139, 107, 195, 141, 196]), import.meta.url), null, (e, t) => {
               var n = O(),
                 r = w(n);
               _(r, () => E(t).default, (e, t) => {
@@ -3128,7 +3134,7 @@ function sr(r, h) {
                   onclose: () => o(K, {
                     name: `mainMenu`
                   }, !0),
-                  onclickalliance: va,
+                  onclickalliance: ya,
                   oneditfavorite: e => {
                     o(Ni, e, !0), o(Mi, !0)
                   },
@@ -3137,19 +3143,19 @@ function sr(r, h) {
                   },
                   onclickpaint: async ([e, t]) => {
                     var n, r;
-                    if (L.postTelemetry(`click_paint_selected_pixel`), !R.data) {
+                    if (R.postTelemetry(`click_paint_selected_pixel`), !F.data) {
                       o(X, !0);
                       return
                     }
-                    if (R.timeoutUntil) {
+                    if (F.timeoutUntil) {
                       o(ki, !0);
                       return
                     }
-                    if (R.charges !== void 0 && R.charges < 1) {
-                      F.warning(P.you_dont_have_charges_to_paint());
+                    if (F.charges !== void 0 && F.charges < 1) {
+                      L.warning(P.you_dont_have_charges_to_paint());
                       return
                     }
-                    await je.loadPawtect();
+                    await Ae.loadPawtect();
                     let i = _t(nt.latLonToPixelBoundsLatLon(e, t, N));
                     (n = E(U)) == null || n.flyTo({
                       center: {
@@ -3162,7 +3168,7 @@ function sr(r, h) {
                     }, !0), (r = E(Y)) == null || r.clear()
                   },
                   onclickregion: e => {
-                    o(Zr, e, !0), o(Gi, !0)
+                    o(Zr, e, !0), o(Ki, !0)
                   },
                   onclickmodaction: (e, t, n, r) => {
                     let i = E(U);
@@ -3172,7 +3178,7 @@ function sr(r, h) {
                         lat: a.min[0],
                         lng: (a.max[1] + a.min[1]) / 2
                       }), !(e != null && e.paintedBy)) {
-                      F.error(P.report_failed());
+                      L.error(P.report_failed());
                       return
                     }
                     let s = e.paintedBy;
@@ -3200,7 +3206,7 @@ function sr(r, h) {
             var a = nr(),
               s = e(a),
               c = e(s);
-            v(c, () => j(() => import(`../chunks/KRH2t7fv.js`), __vite__mapDeps([196, 1, 2, 8, 21, 3, 11, 4, 5, 22, 6, 7, 9, 10, 12, 13, 19, 16, 25, 197, 102, 103, 113, 114, 198, 199, 115, 116, 117, 200, 201, 202, 203, 118, 119, 160, 204, 205, 120, 104, 206, 207, 208, 209, 134, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232]), import.meta.url), null, (e, t) => {
+            v(c, () => j(() => import(`../chunks/BuMuQqOG.js`), __vite__mapDeps([197, 1, 2, 8, 21, 3, 11, 4, 5, 22, 6, 7, 9, 10, 12, 13, 19, 16, 25, 198, 103, 104, 114, 115, 199, 200, 116, 117, 118, 201, 202, 203, 204, 119, 120, 161, 205, 206, 121, 105, 207, 208, 209, 210, 135, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233]), import.meta.url), null, (e, t) => {
               var r = O(),
                 i = w(r),
                 a = () => E(Lr) === 1,
@@ -3264,7 +3270,7 @@ function sr(r, h) {
           f = t => {
             var n = rr(),
               r = e(n);
-            v(r, () => j(() => import(`../chunks/8ooPzY5z.js`), __vite__mapDeps([233, 1, 2, 8, 21, 102, 103, 11, 4, 5, 22, 6, 7, 9, 10, 12, 13, 25, 197, 113, 114, 198, 199, 117, 159, 160, 234, 235, 209, 134, 128, 187, 236, 237, 207, 133, 145, 124, 146, 147, 148, 149, 238, 239, 108, 104, 163, 122, 123, 125, 107, 99, 100, 164, 240, 165, 166, 212, 241, 242, 243, 244, 245, 221, 246]), import.meta.url), null, (e, t) => {
+            v(r, () => j(() => import(`../chunks/BwZ6Le4m.js`), __vite__mapDeps([234, 1, 2, 8, 21, 103, 104, 11, 4, 5, 22, 6, 7, 9, 10, 12, 13, 25, 198, 114, 115, 199, 200, 118, 160, 161, 235, 236, 210, 135, 129, 188, 237, 238, 208, 134, 147, 125, 148, 149, 150, 151, 239, 240, 109, 105, 164, 123, 124, 126, 108, 100, 101, 165, 241, 166, 167, 213, 242, 243, 244, 245, 246, 222, 247]), import.meta.url), null, (e, t) => {
               var n = O(),
                 r = w(n);
               _(r, () => E(t).default, (e, t) => {
@@ -3276,7 +3282,7 @@ function sr(r, h) {
                     return et
                   },
                   get pixelArtZoom() {
-                    return ke
+                    return Ee
                   },
                   get season() {
                     return yt
@@ -3295,7 +3301,7 @@ function sr(r, h) {
                       onSuccess: c
                     } = e;
                     if (!n || n.length === 0) {
-                      F.error(P.report_failed());
+                      L.error(P.report_failed());
                       return
                     }
                     o(yi, r, !0), o(bi, n, !0), o(xi, i, !0), o(Ci, a ?? ((t = E(U)) == null ? void 0 : t.getZoom()) ?? 0, !0), o(Si, void 0), o(vi, s, !0), o(wi, {
@@ -3340,14 +3346,14 @@ function sr(r, h) {
                 let t = E(K).hq;
                 if (t) try {
                   var e;
-                  o(hi, !0), E(K).purpose === `unlock` ? (await L.unlockAllianceHeadquarters({
+                  o(hi, !0), E(K).purpose === `unlock` ? (await R.unlockAllianceHeadquarters({
                     latitude: t[0],
                     longitude: t[1]
-                  }), F.success(P.alliance_hq_unlocked_successfully())) : await L.updateAllianceHeadquarters(t[0], t[1]), (e = E(Y)) == null || e.clear(), st.shouldReload = !0, st.openHeadquarters = !0, o(Q, !0), o(K, {
+                  }), L.success(P.alliance_hq_unlocked_successfully())) : await R.updateAllianceHeadquarters(t[0], t[1]), (e = E(Y)) == null || e.clear(), st.shouldReload = !0, st.openHeadquarters = !0, o(Q, !0), o(K, {
                     name: `mainMenu`
                   }, !0)
                 } catch (e) {
-                  F.error(e.message)
+                  L.error(e.message)
                 } finally {
                   o(hi, !1)
                 }
@@ -3422,14 +3428,14 @@ function sr(r, h) {
           E(K).name === `pixelSelected` && E(Y) ? e(l) : E(K).name === `paintingPixel` && E(Jr) ? e(u, 1) : E(K).name === `selectArea` ? e(f, 2) : E(K).name === `selectHq` ? e(p, 3) : E(K).name === `selectFavoritePosition` ? e(h, 4) : E(K).name === `selectOverlayStart` && e(ee, 5)
         }), S(r, s)
       };
-    y(po, e => {
-      E(U) && e(mo)
+    y(mo, e => {
+      E(U) && e(ho)
     });
-    var ho = d(po, 2),
-      go = e => {
+    var go = d(mo, 2),
+      _o = e => {
         var t = O(),
           r = w(t);
-        v(r, () => j(() => import(`../chunks/DHCyG1cf.js`), __vite__mapDeps([247, 1, 5, 8, 21, 4, 22, 6, 7, 9, 2, 10, 11, 12, 13, 25, 197, 102, 103, 113, 114, 198, 199, 101, 248, 117, 180, 249, 160, 161, 120, 104, 250, 251, 172, 225, 226, 252, 253, 209, 134, 144, 145, 124, 146, 147, 148, 149, 254, 126, 255, 256, 219, 212, 257, 215, 244, 258, 207, 208, 240, 167, 259, 260, 210, 261, 216, 224, 223, 262, 263, 264, 222, 265, 266]), import.meta.url), null, (e, t) => {
+        v(r, () => j(() => import(`../chunks/BM6FMTUi.js`), __vite__mapDeps([248, 1, 5, 8, 21, 4, 22, 6, 7, 9, 2, 10, 11, 12, 13, 25, 198, 103, 104, 114, 115, 199, 200, 102, 249, 118, 181, 250, 161, 162, 121, 105, 251, 252, 173, 226, 227, 253, 254, 210, 135, 145, 147, 125, 148, 149, 150, 151, 255, 127, 256, 257, 220, 213, 258, 216, 245, 259, 208, 209, 241, 168, 260, 261, 211, 262, 217, 225, 224, 263, 264, 265, 223, 266, 267]), import.meta.url), null, (e, t) => {
           var r = O(),
             i = w(r);
           {
@@ -3464,6 +3470,9 @@ function sr(r, h) {
                 get storeButton() {
                   return E(e)
                 },
+                get zoomButtons() {
+                  return xe.showZoomWhilePaintingOverlay
+                },
                 onopenbuild: Nn,
                 onstopbuild: Pn,
                 onclose: Fn,
@@ -3479,46 +3488,46 @@ function sr(r, h) {
           S(e, r)
         }), S(e, t)
       };
-    y(ho, e => {
-      se.current && E(U) && e(go)
+    y(go, e => {
+      se.current && E(U) && e(_o)
     });
-    var _o = d(ho, 2),
-      vo = e(_o),
-      yo = e(vo);
-    Ct(yo, {}), x(vo), x(_o), x(wa), i(e => {
-      m(Ea, e), l = u(ka, 1, `top-safe-2 right-safe-2 absolute z-40`, null, l, {
+    var vo = d(go, 2),
+      yo = e(vo),
+      bo = e(yo);
+    Ct(bo, {}), x(yo), x(vo), x(Ta), i(e => {
+      m(Da, e), l = u(Aa, 1, `top-safe-2 right-safe-2 absolute z-40`, null, l, {
         hidden: E(wn)
-      }), f = u(Aa, 1, `flex flex-col gap-[var(--game-control-gap,1rem)]`, null, f, {
-        "items-end": !R.data,
-        "items-center": R.data
-      }), p = u(Ia, 1, `top-safe-2 left-safe-2 absolute z-30 flex flex-col gap-[var(--game-control-gap,0.75rem)]`, null, p, {
+      }), f = u(ja, 1, `flex flex-col gap-[var(--game-control-gap,1rem)]`, null, f, {
+        "items-end": !F.data,
+        "items-center": F.data
+      }), p = u(La, 1, `top-safe-2 left-safe-2 absolute z-30 flex flex-col gap-[var(--game-control-gap,0.75rem)]`, null, p, {
         hidden: E(wn)
-      }), h = ae(Ia, ``, h, {
+      }), h = ae(La, ``, h, {
         top: `calc(env(safe-area-inset-top, 0px) + ${E(rn)}px)`
-      }), b = u(Ya, 1, `top-safe-2 absolute left-1/2 z-30 flex -translate-x-1/2 flex-col items-center justify-center gap-2`, null, b, {
+      }), b = u(Xa, 1, `top-safe-2 absolute left-1/2 z-30 flex -translate-x-1/2 flex-col items-center justify-center gap-2`, null, b, {
         hidden: E(wn)
-      }), te = u(ao, 1, `bottom-safe-min-3 left-safe-3 absolute z-30`, null, te, {
+      }), te = u(oo, 1, `bottom-safe-min-3 left-safe-3 absolute z-30`, null, te, {
         hidden: E(wn),
         invisible: E(cn)
-      }), ne = u(oo, 1, `bottom-safe-min-3 absolute left-1/2 z-30 -translate-x-1/2`, null, ne, {
+      }), ne = u(so, 1, `bottom-safe-min-3 absolute left-1/2 z-30 -translate-x-1/2`, null, ne, {
         hidden: E(wn)
-      }), ie = u(fo, 1, `right-safe-3 bottom-safe-min-3 absolute z-30`, null, ie, {
+      }), ie = u(po, 1, `right-safe-3 bottom-safe-min-3 absolute z-30`, null, ie, {
         hidden: E(wn),
         invisible: E(ln)
       })
-    }, [() => P.seo_home_title()]), D(`click`, Ba, () => {
+    }, [() => P.seo_home_title()]), D(`click`, Va, () => {
       var e;
       (e = E(U)) == null || e.zoomIn()
-    }), D(`click`, Va, () => {
+    }), D(`click`, Ha, () => {
       var e;
       (e = E(U)) == null || e.zoomOut()
     })
   }
-  var bo = d(wa, 2),
-    xo = e => {
+  var xo = d(Ta, 2),
+    So = e => {
       var t = O(),
         r = w(t);
-      v(r, () => j(() => import(`../chunks/DFZTfPHi.js`).then(e => e.n), __vite__mapDeps([267, 1, 2, 170, 21, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 112, 25, 239, 117, 102, 103, 268, 202, 203, 269, 120, 163, 240, 146, 147, 148, 150, 270, 271, 236, 272, 23, 18, 14, 15, 104, 273, 274, 137, 275, 276, 277]), import.meta.url), null, (e, t) => {
+      v(r, () => j(() => import(`../chunks/DFUr8RLH.js`).then(e => e.n), __vite__mapDeps([268, 1, 2, 171, 21, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 113, 25, 240, 118, 103, 104, 269, 203, 204, 270, 121, 164, 146, 241, 148, 149, 150, 271, 272, 237, 273, 23, 18, 14, 15, 105, 274, 275, 138, 276, 277, 278]), import.meta.url), null, (e, t) => {
         var r = O(),
           i = w(r);
         {
@@ -3546,20 +3555,20 @@ function sr(r, h) {
         S(e, r)
       }), S(e, t)
     };
-  y(bo, e => {
-    Zi.current && e(xo)
+  y(xo, e => {
+    Qi.current && e(So)
   });
-  var So = d(bo, 2),
-    Co = e => {
+  var Co = d(xo, 2),
+    wo = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/B0C5jc9i.js`), __vite__mapDeps([278, 1, 2, 5, 21, 3, 102, 103, 11, 4, 6, 7, 8, 9, 10, 12, 13, 18, 14, 15, 17, 19, 16, 25, 198, 248, 239, 117, 279, 148, 104, 280, 281, 110, 108, 121, 173, 282, 122, 123, 124, 125, 240, 145, 146, 147, 149, 283, 270, 184, 284, 127, 219, 185, 211, 285, 286, 287, 250, 212, 288, 289, 163, 290, 213, 214, 291, 292, 0, 217, 218, 293, 203, 100, 228, 294, 295, 174, 296, 176, 297, 132, 133, 113, 134, 298, 243, 299, 300, 301]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/9aiFH7G0.js`), __vite__mapDeps([279, 1, 2, 5, 21, 3, 103, 104, 11, 4, 6, 7, 8, 9, 10, 12, 13, 18, 14, 15, 17, 19, 16, 25, 199, 249, 240, 118, 280, 150, 105, 281, 282, 111, 109, 122, 174, 283, 123, 124, 125, 126, 241, 147, 148, 149, 151, 284, 271, 185, 285, 128, 220, 186, 212, 286, 287, 288, 251, 213, 289, 290, 164, 291, 214, 215, 292, 293, 0, 218, 219, 294, 204, 101, 229, 295, 296, 175, 297, 177, 298, 133, 134, 114, 135, 299, 244, 300, 301, 302]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
           t(e, {
             get destination() {
-              return E(Yi)
+              return E(Xi)
             },
             get open() {
               return E(Z)
@@ -3571,20 +3580,20 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(So, e => {
-    Qi.current && e(Co)
+  y(Co, e => {
+    $i.current && e(wo)
   });
-  var wo = d(So, 2),
-    To = e => {
+  var To = d(Co, 2),
+    Eo = e => {
       var t = O(),
         r = w(t);
-      v(r, () => j(() => import(`../chunks/BOijgNTs.js`), __vite__mapDeps([302, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 99, 100, 303, 104, 102, 103, 173, 259, 304, 199, 115, 116, 148, 250]), import.meta.url), null, (e, t) => {
+      v(r, () => j(() => import(`../chunks/C8AgMq4G.js`), __vite__mapDeps([303, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 100, 101, 304, 105, 103, 104, 174, 260, 305, 200, 116, 117, 150, 251]), import.meta.url), null, (e, t) => {
         var r = O(),
           i = w(r);
         {
           let e = n(() => {
             var e;
-            return !!R.data && !((e = R.data) != null && e.rulesRead)
+            return !!F.data && !((e = F.data) != null && e.rulesRead)
           });
           _(i, () => E(t).default, (t, n) => {
             n(t, {
@@ -3597,14 +3606,14 @@ function sr(r, h) {
         S(e, r)
       }), S(e, t)
     };
-  y(wo, e => {
-    $i.current && e(To)
+  y(To, e => {
+    ea.current && e(Eo)
   });
-  var Eo = d(wo, 2),
-    Do = e => {
+  var Do = d(To, 2),
+    Oo = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/348x7rD8.js`), __vite__mapDeps([305, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 250, 102, 103, 122, 123, 124, 125, 145, 117, 146, 147, 148, 149, 254, 211, 285, 306]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/CDJKcf7v.js`), __vite__mapDeps([306, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 251, 103, 104, 123, 124, 125, 126, 147, 118, 148, 149, 150, 151, 255, 212, 286, 307]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3612,14 +3621,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Eo, e => {
-    ea.current && e(Do)
+  y(Do, e => {
+    ta.current && e(Oo)
   });
-  var Oo = d(Eo, 2),
-    ko = e => {
+  var ko = d(Do, 2),
+    Ao = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/BLoEZLRR.js`), __vite__mapDeps([307, 1, 2, 170, 21, 102, 103, 11, 4, 5, 6, 7, 8, 9, 10, 12, 13, 23, 112, 25, 99, 100, 117, 200, 148, 169, 171, 172, 121, 173, 208, 145, 124, 146, 147, 149, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 304, 199, 115, 116, 250, 105, 106, 303, 104, 259, 308]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/SXYI94HQ.js`), __vite__mapDeps([308, 1, 2, 171, 21, 103, 104, 11, 4, 5, 6, 7, 8, 9, 10, 12, 13, 23, 113, 25, 100, 101, 118, 201, 150, 170, 172, 173, 122, 174, 209, 147, 125, 148, 149, 151, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 305, 200, 116, 117, 251, 106, 107, 304, 105, 260, 309]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3634,14 +3643,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Oo, e => {
-    ta.current && e(ko)
+  y(ko, e => {
+    na.current && e(Ao)
   });
-  var Ao = d(Oo, 2),
-    jo = e => {
+  var jo = d(ko, 2),
+    Mo = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/isPgUNkA.js`), __vite__mapDeps([309, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 117, 102, 103, 147, 148, 180, 169, 170, 171, 172, 121, 173, 310, 134, 181, 123, 182, 144, 164, 113, 145, 124, 146, 149, 174, 175, 176, 177, 295, 248, 296, 297, 168, 178, 179, 120, 183, 184, 185, 186, 187, 132, 133, 311, 276, 138, 106, 312, 313, 122, 125, 314, 315, 316]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/ap2PFwoj.js`), __vite__mapDeps([310, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 118, 103, 104, 149, 150, 181, 170, 171, 172, 173, 122, 174, 311, 135, 182, 124, 183, 145, 165, 114, 147, 125, 148, 151, 175, 176, 177, 178, 296, 249, 297, 298, 169, 179, 180, 121, 184, 185, 186, 187, 188, 133, 134, 312, 277, 139, 107, 313, 314, 123, 126, 315, 316, 317]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3650,13 +3659,13 @@ function sr(r, h) {
               var t;
               (t = E(U)) == null || t.flyTo({
                 center: e,
-                zoom: ke + 1
+                zoom: Ee + 1
               }), Re(e, E(W)), Ie.push({
                 pos: e,
                 zoom: E(W)
               }), o(Hi, !1)
             },
-            onclickalliance: va,
+            onclickalliance: ya,
             get open() {
               return E(Hi)
             },
@@ -3667,14 +3676,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Ao, e => {
-    na.current && e(jo)
+  y(jo, e => {
+    ra.current && e(Mo)
   });
-  var Mo = d(Ao, 2),
-    No = e => {
+  var No = d(jo, 2),
+    Po = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/BQTbuyl0.js`), __vite__mapDeps([317, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 112, 25, 117, 102, 103, 180, 169, 170, 171, 172, 121, 173, 134, 181, 123, 182, 164, 113, 168, 174, 175, 176, 177, 178, 179, 120, 183, 184, 185, 186, 132, 133, 311, 276, 138, 106, 312, 313, 122, 124, 125, 314, 145, 146, 147, 148, 149, 315, 316]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/CS7XsFkE.js`), __vite__mapDeps([318, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 113, 25, 118, 103, 104, 181, 170, 171, 172, 173, 122, 174, 135, 182, 124, 183, 165, 114, 169, 175, 176, 177, 178, 179, 180, 121, 184, 185, 186, 187, 133, 134, 312, 277, 139, 107, 313, 314, 123, 125, 126, 315, 147, 148, 149, 150, 151, 316, 317]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3682,25 +3691,25 @@ function sr(r, h) {
             get region() {
               return E(Zr)
             },
-            onclickalliance: va,
+            onclickalliance: ya,
             get open() {
-              return E(Gi)
+              return E(Ki)
             },
             set open(e) {
-              o(Gi, e, !0)
+              o(Ki, e, !0)
             }
           })
         }), S(e, n)
       }), S(e, t)
     };
-  y(Mo, e => {
-    ra.current && e(No)
+  y(No, e => {
+    ia.current && e(Po)
   });
-  var Po = d(Mo, 2),
-    Fo = e => {
+  var Fo = d(No, 2),
+    Io = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/BRXqvLbA.js`).then(e => e.n), __vite__mapDeps([318, 1, 2, 110, 5, 21, 4, 6, 7, 8, 9, 10, 11, 12, 13, 18, 14, 15, 25, 101, 102, 103, 117, 280, 281, 108, 121, 173, 240, 145, 124, 146, 147, 148, 149, 211, 285, 289, 163, 290, 215, 216, 0, 3, 16, 17, 19, 217, 218, 219, 319, 293, 203, 100, 228, 104, 250, 122, 123, 125, 270, 294, 295, 248, 174, 296, 176, 297, 132, 133, 113, 134, 298, 320, 282, 185]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/C0GhQyIR.js`).then(e => e.n), __vite__mapDeps([319, 1, 2, 111, 5, 21, 4, 6, 7, 8, 9, 10, 11, 12, 13, 18, 14, 15, 25, 102, 103, 104, 118, 281, 282, 109, 122, 174, 241, 147, 125, 148, 149, 150, 151, 212, 286, 290, 164, 291, 216, 217, 0, 3, 16, 17, 19, 218, 219, 220, 320, 294, 204, 101, 229, 105, 251, 123, 124, 126, 271, 295, 296, 249, 175, 297, 177, 298, 133, 134, 114, 135, 299, 321, 283, 186]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3712,23 +3721,23 @@ function sr(r, h) {
               I.dropletsDialogOpen = e
             },
             get paymentDialogOpen() {
-              return E(ia)
+              return E(aa)
             },
             set paymentDialogOpen(e) {
-              o(ia, e, !0)
+              o(aa, e, !0)
             }
           })
         }), S(e, n)
       }), S(e, t)
     };
-  y(Po, e => {
-    oa.current && e(Fo)
+  y(Fo, e => {
+    sa.current && e(Io)
   });
-  var Io = d(Po, 2),
-    Lo = e => {
+  var Lo = d(Fo, 2),
+    Ro = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/BpngZ0Au.js`), __vite__mapDeps([321, 1, 2, 110, 5, 21, 4, 6, 7, 8, 9, 10, 11, 12, 13, 18, 14, 15, 25, 280, 281, 108, 121, 102, 103, 240, 145, 117, 124, 146, 147, 148, 149, 285, 289, 163, 290, 0, 3, 16, 17, 19, 319, 293, 203, 100, 228, 104, 250, 173, 122, 123, 125, 270, 294, 295, 248, 174, 296, 176, 297, 132, 133, 113, 134, 298, 320, 282, 185, 299, 218, 219]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/1DhAyAMq.js`), __vite__mapDeps([322, 1, 2, 111, 5, 21, 4, 6, 7, 8, 9, 10, 11, 12, 13, 18, 14, 15, 25, 281, 282, 109, 122, 103, 104, 241, 147, 118, 125, 148, 149, 150, 151, 286, 290, 164, 291, 0, 3, 16, 17, 19, 320, 294, 204, 101, 229, 105, 251, 174, 123, 124, 126, 271, 295, 296, 249, 175, 297, 177, 298, 133, 134, 114, 135, 299, 321, 283, 186, 300, 219, 220]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3740,23 +3749,23 @@ function sr(r, h) {
               I.prismDialogOpen = e
             },
             get paymentDialogOpen() {
-              return E(aa)
+              return E(oa)
             },
             set paymentDialogOpen(e) {
-              o(aa, e, !0)
+              o(oa, e, !0)
             }
           })
         }), S(e, n)
       }), S(e, t)
     };
-  y(Io, e => {
-    sa.current && e(Lo)
+  y(Lo, e => {
+    ca.current && e(Ro)
   });
-  var Ro = d(Io, 2),
-    zo = e => {
+  var zo = d(Lo, 2),
+    Bo = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/Du9JKDOm.js`), __vite__mapDeps([322, 1, 2, 5, 21, 3, 103, 102, 11, 4, 6, 7, 8, 9, 10, 12, 13, 16, 25, 197, 113, 114, 198, 199, 101, 248, 115, 116, 239, 117, 148, 201, 180, 249, 108, 169, 170, 171, 172, 121, 173, 204, 205, 118, 119, 120, 104, 206, 234, 250, 235, 310, 207, 208, 163, 226, 209, 133, 134, 181, 123, 182, 144, 122, 124, 125, 107, 99, 100, 164, 240, 165, 145, 146, 147, 149, 254, 315, 316, 323, 126, 166, 324, 167, 325, 326, 327, 110, 328, 15, 329, 330, 331, 97, 184, 332, 255, 106, 294, 129, 168, 174, 175, 176, 177, 178, 179, 183, 185, 186, 188, 259, 260, 219, 210, 211, 286, 212, 261, 131, 333, 215, 216, 190, 334, 132, 275, 276, 335, 311, 336, 128, 337, 112, 338, 314, 238, 241, 242, 243, 244, 245, 221, 138, 312, 313, 258, 251, 225, 256, 224, 223, 262, 263, 264, 227, 228, 229, 231, 194, 140, 339, 22, 23, 158, 268, 253, 284, 274, 340, 300, 341, 342, 343, 191, 344, 345, 346, 347, 141, 348, 349]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/dBNJc6AG.js`), __vite__mapDeps([323, 1, 2, 5, 21, 3, 104, 103, 11, 4, 6, 7, 8, 9, 10, 12, 13, 16, 25, 198, 114, 115, 199, 200, 102, 249, 116, 117, 240, 118, 150, 202, 181, 250, 109, 170, 171, 172, 173, 122, 174, 205, 206, 119, 120, 121, 105, 207, 235, 251, 236, 311, 208, 209, 164, 227, 210, 134, 135, 182, 124, 183, 145, 123, 125, 126, 108, 100, 101, 165, 241, 166, 147, 148, 149, 151, 255, 316, 317, 324, 127, 167, 325, 168, 326, 327, 328, 111, 329, 15, 330, 331, 332, 98, 185, 333, 256, 107, 295, 130, 169, 175, 176, 177, 178, 179, 180, 184, 186, 187, 188, 189, 260, 261, 220, 211, 212, 287, 213, 262, 132, 334, 216, 217, 191, 335, 133, 276, 277, 336, 312, 337, 129, 338, 113, 339, 315, 239, 242, 243, 244, 245, 246, 222, 139, 313, 314, 259, 252, 226, 257, 225, 224, 263, 264, 265, 228, 229, 230, 232, 195, 141, 340, 22, 23, 159, 269, 254, 285, 275, 341, 301, 342, 343, 344, 192, 345, 346, 347, 348, 142, 349, 350]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3810,20 +3819,23 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Ro, e => {
-    E(U) && ca.current && e(zo)
+  y(zo, e => {
+    E(U) && la.current && e(Bo)
   });
-  var Bo = d(Ro, 2),
-    Vo = e => {
+  var Vo = d(zo, 2),
+    Ho = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/DS1Z-Xmb.js`), __vite__mapDeps([350, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 16, 25, 113, 248, 102, 103, 239, 201, 180, 169, 170, 171, 172, 121, 173, 120, 234, 181, 123, 134, 182, 240, 145, 117, 124, 146, 147, 148, 149, 324, 183, 328, 15, 330, 331, 97, 184, 284, 106, 219, 185, 211, 275, 276, 336, 128, 337, 112, 104, 163, 133, 122, 125, 164, 338, 108, 254, 315, 316, 166, 314, 238, 197, 114, 198, 199, 207, 209, 107, 99, 100, 165, 212, 241, 242, 243, 244, 245, 221, 179, 186, 194, 339, 205, 22, 23, 158, 268, 208, 253, 259, 274, 313, 224, 225, 226, 263, 340, 300, 341, 351]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/D5daGLgj.js`), __vite__mapDeps([351, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 16, 25, 198, 103, 104, 114, 115, 199, 200, 249, 240, 202, 181, 170, 171, 172, 173, 122, 174, 121, 235, 210, 182, 124, 135, 183, 241, 147, 118, 125, 148, 149, 150, 151, 325, 184, 329, 15, 331, 332, 98, 185, 285, 107, 220, 186, 212, 276, 277, 337, 129, 188, 338, 113, 105, 164, 134, 123, 126, 165, 339, 109, 255, 316, 317, 167, 315, 239, 208, 108, 100, 101, 166, 213, 242, 243, 244, 245, 246, 222, 180, 187, 195, 340, 206, 22, 23, 159, 269, 209, 254, 260, 275, 314, 225, 226, 227, 264, 341, 301, 342, 352]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
           t(e, {
             get initialAllianceId() {
               return E(Wi)
+            },
+            get initialHeadquarters() {
+              return E(Gi)
             },
             oncreated: () => {
               o($, !1), o(Q, !0)
@@ -3851,14 +3863,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Bo, e => {
-    la.current && e(Vo)
+  y(Vo, e => {
+    ua.current && e(Ho)
   });
-  var Ho = d(Bo, 2),
-    Uo = e => {
+  var Uo = d(Vo, 2),
+    Wo = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/B2QQtzqS.js`), __vite__mapDeps([352, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 112, 159, 165, 102, 103, 145, 25, 117, 124, 146, 147, 148, 149, 167, 128, 189, 191]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/BCt3SpXP.js`), __vite__mapDeps([353, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 113, 160, 166, 103, 104, 147, 25, 118, 125, 148, 149, 150, 151, 168, 129, 190, 192]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3887,14 +3899,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Ho, e => {
-    E(U) && ua.current && e(Uo)
+  y(Uo, e => {
+    E(U) && da.current && e(Wo)
   });
-  var Wo = d(Ho, 2),
-    Go = e => {
+  var Go = d(Uo, 2),
+    Ko = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/DDlU5Kta.js`).then(e => e.n), __vite__mapDeps([337, 1, 8, 21, 4, 5, 6, 7, 9, 2, 10, 11, 12, 13, 112, 25, 117, 102, 103, 104, 163, 133, 113, 134, 122, 123, 124, 125, 164, 338, 108, 254, 145, 146, 147, 148, 149, 315, 316, 166, 314]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/LJO7xMNY.js`).then(e => e.n), __vite__mapDeps([338, 1, 8, 21, 4, 5, 6, 7, 9, 2, 10, 11, 12, 13, 113, 25, 118, 103, 104, 105, 164, 134, 114, 135, 123, 124, 125, 126, 165, 339, 109, 255, 147, 148, 149, 150, 151, 316, 317, 167, 315]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3934,20 +3946,20 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Wo, e => {
-    E(bi) && E(bi).length > 0 && E(xi) && (E(vi) === `report-user` && E(Si) || E(yi)) && e(Go)
+  y(Go, e => {
+    E(bi) && E(bi).length > 0 && E(xi) && (E(vi) === `report-user` && E(Si) || E(yi)) && e(Ko)
   });
-  var Ko = d(Wo, 2),
-    qo = e => {
+  var qo = d(Go, 2),
+    Jo = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/VMNc9byv.js`).then(e => e.n), __vite__mapDeps([353, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 117, 102, 103, 104, 145, 124, 146, 147, 148, 149, 315, 316]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/DlC0Rb80.js`).then(e => e.n), __vite__mapDeps([354, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 118, 103, 104, 105, 147, 125, 148, 149, 150, 151, 316, 317]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
           t(e, {
             get userData() {
-              return R.data
+              return F.data
             },
             get punishment() {
               return E(Oi)
@@ -3965,14 +3977,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Ko, e => {
-    R.data && da.current && e(qo)
+  y(qo, e => {
+    F.data && fa.current && e(Jo)
   });
-  var Jo = d(Ko, 2),
-    Yo = e => {
+  var Yo = d(qo, 2),
+    Xo = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/CuJTntJq.js`), __vite__mapDeps([354, 1, 2, 5, 110, 21, 3, 102, 103, 11, 4, 111, 6, 7, 8, 9, 10, 12, 13, 235, 145, 25, 117, 124, 146, 147, 148, 149, 323, 355, 126, 324, 167, 325, 183, 327, 328, 15, 326, 356, 294, 357, 188, 211, 290, 131, 358, 359, 14, 151, 152, 153, 154, 155, 23, 335, 306]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/7GOC6bzh.js`), __vite__mapDeps([355, 1, 2, 5, 111, 21, 3, 103, 104, 11, 4, 112, 6, 7, 8, 9, 10, 12, 13, 236, 147, 25, 118, 125, 148, 149, 150, 151, 324, 356, 127, 325, 168, 326, 184, 328, 329, 15, 327, 357, 295, 358, 189, 212, 291, 132, 359, 360, 14, 152, 153, 154, 155, 156, 23, 336, 307]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -3987,14 +3999,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Jo, e => {
-    fa.current && e(Yo)
+  y(Yo, e => {
+    pa.current && e(Xo)
   });
-  var Xo = d(Jo, 2),
-    Zo = e => {
+  var Zo = d(Yo, 2),
+    Qo = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/BPPa7lvx.js`), __vite__mapDeps([360, 1, 5, 110, 21, 4, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 100, 117, 102, 103, 361, 97, 144, 124, 145, 146, 147, 148, 149, 106]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/DnM5Uilk.js`), __vite__mapDeps([361, 1, 5, 111, 21, 4, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 101, 118, 103, 104, 362, 98, 145, 125, 147, 148, 149, 150, 151, 107]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -4017,14 +4029,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Xo, e => {
-    pa.current && e(Zo)
+  y(Zo, e => {
+    ma.current && e(Qo)
   });
-  var Qo = d(Xo, 2),
-    $o = e => {
+  var $o = d(Zo, 2),
+    es = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/B8BoDxza.js`), __vite__mapDeps([362, 1, 5, 8, 21, 102, 103, 2, 11, 4, 6, 7, 9, 10, 12, 13, 19, 16, 25, 248, 117, 160, 144, 240, 145, 124, 146, 147, 148, 149, 356, 348]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/BC3q4XUR.js`), __vite__mapDeps([363, 1, 5, 8, 21, 103, 104, 2, 11, 4, 6, 7, 9, 10, 12, 13, 19, 16, 25, 249, 118, 161, 145, 241, 147, 125, 148, 149, 150, 151, 357, 349]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -4052,11 +4064,11 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(Qo, e => {
-    E(U) && ma.current && e($o)
+  y($o, e => {
+    E(U) && ha.current && e(es)
   });
-  var es = d(Qo, 2),
-    ts = e => {
+  var ts = d($o, 2),
+    ns = e => {
       var t = O(),
         n = w(t),
         r = e => {
@@ -4089,14 +4101,14 @@ function sr(r, h) {
         E(Vr) && e(r)
       }), S(e, t)
     };
-  y(es, e => {
-    E(U) && e(ts)
+  y(ts, e => {
+    E(U) && e(ns)
   });
-  var ns = d(es, 2),
-    rs = e => {
+  var rs = d(ts, 2),
+    is = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/C2cQDzJt.js`), __vite__mapDeps([363, 1, 21, 11, 102, 103, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 364, 25, 117, 148, 235, 145, 124, 146, 147, 149, 327, 110, 328, 15, 326, 236, 319, 365, 139, 366, 197, 113, 114, 198, 199, 101, 248, 104, 207, 260, 256, 219, 367]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/CShaFa8m.js`), __vite__mapDeps([364, 1, 21, 11, 103, 104, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 365, 25, 118, 150, 236, 147, 125, 148, 149, 151, 328, 111, 329, 15, 327, 237, 320, 366, 140, 367, 198, 114, 115, 199, 200, 102, 249, 105, 208, 261, 257, 220, 368]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -4104,14 +4116,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(ns, e => {
-    ga.current && e(rs)
+  y(rs, e => {
+    _a.current && e(is)
   });
-  var is = d(ns, 2),
-    as = e => {
+  var as = d(rs, 2),
+    os = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/CCB4a94D.js`), __vite__mapDeps([368, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 228, 102, 103, 248, 115, 117, 158, 250, 369, 240, 145, 124, 146, 147, 148, 149, 254, 126, 255, 176, 174, 370, 175, 177, 212, 257, 191, 371, 372]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/9HkyA86f.js`), __vite__mapDeps([369, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 229, 103, 104, 249, 116, 118, 159, 251, 370, 241, 147, 125, 148, 149, 150, 151, 255, 127, 256, 177, 175, 371, 176, 178, 213, 258, 192, 372, 373]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -4148,14 +4160,14 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(is, e => {
-    ha.current && e(as)
+  y(as, e => {
+    ga.current && e(os)
   });
-  var os = d(is, 2),
-    ss = e => {
+  var ss = d(as, 2),
+    cs = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/DjFlZSHo.js`), __vite__mapDeps([373, 1, 8, 21, 4, 5, 6, 7, 9, 2, 10, 11, 12, 13, 145, 25, 117, 102, 103, 124, 146, 147, 148, 149, 129, 290]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/MV0KXR5y.js`), __vite__mapDeps([374, 1, 8, 21, 4, 5, 6, 7, 9, 2, 10, 11, 12, 13, 147, 25, 118, 103, 104, 125, 148, 149, 150, 151, 130, 291]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
@@ -4170,37 +4182,37 @@ function sr(r, h) {
         }), S(e, n)
       }), S(e, t)
     };
-  y(os, e => {
-    I.paymentHistoryDialogOpen && e(ss)
+  y(ss, e => {
+    I.paymentHistoryDialogOpen && e(cs)
   });
-  var cs = d(os, 2),
-    ls = e => {
+  var ls = d(ss, 2),
+    us = e => {
       var t = O(),
         n = w(t);
-      v(n, () => j(() => import(`../chunks/B0PocPYF.js`), __vite__mapDeps([374, 1, 2, 21, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 25, 117, 102, 103, 279, 148, 180, 104, 250, 207, 282, 134, 122, 123, 124, 125, 107, 99, 100, 108, 164, 113, 146, 147, 254, 145, 149, 167, 292, 132, 133, 138, 106, 105, 140, 300, 15]), import.meta.url), null, (e, t) => {
+      v(n, () => j(() => import(`../chunks/CgIcCnmk.js`), __vite__mapDeps([375, 1, 2, 21, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 25, 118, 103, 104, 280, 150, 181, 105, 251, 208, 283, 135, 123, 124, 125, 126, 108, 100, 101, 109, 165, 114, 148, 149, 255, 147, 151, 168, 293, 133, 134, 139, 107, 106, 141, 301, 15]), import.meta.url), null, (e, t) => {
         var n = O(),
           r = w(n);
         _(r, () => E(t).default, (e, t) => {
           t(e, {
             get destination() {
-              return E(qi)
+              return E(Ji)
             },
             get userData() {
-              return R.data
+              return F.data
             },
             get open() {
-              return E(Ki)
+              return E(qi)
             },
             set open(e) {
-              o(Ki, e, !0)
+              o(qi, e, !0)
             }
           })
         }), S(e, n)
       }), S(e, t)
     };
-  y(cs, e => {
-    R.data && Ji.current && e(ls)
-  }), me(`innerWidth`, e => o(Qt, e, !0)), S(r, ba), ne()
+  y(ls, e => {
+    F.data && Yi.current && e(us)
+  }), me(`innerWidth`, e => o(Qt, e, !0)), S(r, xa), ne()
 }
 le([`click`]);
 export {

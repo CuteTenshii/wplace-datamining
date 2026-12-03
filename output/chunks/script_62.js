@@ -2,8 +2,8 @@ import {
   un as e
 } from "./DXDHrD2o.js";
 import {
-  V as t
-} from "./BnXnEyF8.js";
+  U as t
+} from "./C2uvvXt3.js";
 var n = 2 * Math.PI * 6378137 / 2,
   r = 85.0511287798066;
 

@@ -29,20 +29,20 @@ import {
 import "./B8UK1oE5.js";
 import {
   r as re
-} from "./DYigWpMi.js";
+} from "./DZDklVcb.js";
 import {
   t as C
 } from "./BH5PwBe6.js";
 import {
   t as w
-} from "./SY_sUpFu.js";
+} from "./DaUf80iM.js";
 import {
-  St as ie,
-  Wt as T,
-  b as ae,
-  wt as E,
-  y as D
-} from "./BnXnEyF8.js";
+  Et as T,
+  Kt as E,
+  S as ie,
+  wt as ae,
+  x as D
+} from "./C2uvvXt3.js";
 import {
   r as O
 } from "./DCEagYC0.js";
@@ -51,13 +51,13 @@ import {
 } from "./dV_hY48k.js";
 import {
   n as oe
-} from "./DX0aLhHI.js";
+} from "./_jg4vxtv.js";
 import {
   t as A
-} from "./DQMdRgiU.js";
+} from "./BFrLFQ6Q.js";
 import {
   t as j
-} from "./CqewpbYw.js";
+} from "./C4QSR__w.js";
 var M = new Set([`$$slots`, `$$events`, `$$legacy`, `value`, `fontSize`, `color`, `weight`, `mono`, `width`]),
   N = v(`<canvas></canvas>`);
 
@@ -121,15 +121,15 @@ function V(v, S) {
     W = o(0),
     G = o(void 0),
     K = o(void 0),
-    q = t(() => S.cooldownMs ?? E.cooldown),
-    de = t(() => T.theme === `dark` ? `rgba(255, 255, 255, 0.3)` : `#394e6a33`),
+    q = t(() => S.cooldownMs ?? T.cooldown),
+    de = t(() => E.theme === `dark` ? `rgba(255, 255, 255, 0.3)` : `#394e6a33`),
     J = t(() => {
-      let e = E.timeoutUntil;
-      if (!e || e.getTime() <= T.now) return;
-      let t = ae(e, T.now);
+      let e = T.timeoutUntil;
+      if (!e || e.getTime() <= E.now) return;
+      let t = ie(e, E.now);
       return {
         isBan: t,
-        countdown: t ? null : D(e, T.now)
+        countdown: t ? null : D(e, E.now)
       }
     });
 
@@ -224,8 +224,8 @@ function V(v, S) {
       p(g), i(g, () => k(N() ? w.paint() : void 0));
       var y = c(g, 2),
         x = n => {
-          let i = t(() => S.chargeMax ?? E.data.charges.max),
-            o = t(() => S.chargeMax === void 0 && E.data.charges.infinite);
+          let i = t(() => S.chargeMax ?? T.data.charges.max),
+            o = t(() => S.chargeMax === void 0 && T.data.charges.infinite);
           var l = L();
           let f;
           var m = e(l),
@@ -282,7 +282,7 @@ function V(v, S) {
                 i = s(n, 1, `paint-button-cooldown min-w-7 text-xs svelte-naszew`, null, i, {
                   "shrink-0": N()
                 }), u(a, `(${e??``})`)
-              }, [() => ie(b(q))]), h(t, n)
+              }, [() => ae(b(q))]), h(t, n)
             };
           d(v, e => {
             !b(o) && M() && S.charges < b(i) && b(q) !== void 0 && e(y)
@@ -292,7 +292,7 @@ function V(v, S) {
           })), h(n, l)
         };
       d(y, e => {
-        S.charges !== void 0 && E.data && e(x)
+        S.charges !== void 0 && T.data && e(x)
       }), p(m), r(e => {
         s(m, 1, l(N() ? `paint-button-label flex min-w-0 items-center gap-2 whitespace-nowrap max-sm:flex-col max-sm:gap-0` : `flex items-center gap-2 whitespace-nowrap`), `svelte-naszew`), s(g, 1, l(N() ? `max-w-full truncate` : void 0), `svelte-naszew`), u(v, e)
       }, [() => w.paint()]), h(n, o)

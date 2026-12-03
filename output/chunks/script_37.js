@@ -25,27 +25,27 @@ import {
 import "./B8UK1oE5.js";
 import {
   r as y
-} from "./DYigWpMi.js";
+} from "./DZDklVcb.js";
 import {
   t as b
-} from "./SY_sUpFu.js";
+} from "./DaUf80iM.js";
 import {
-  t as re,
-  wt as x
-} from "./BnXnEyF8.js";
+  Et as x,
+  t as re
+} from "./C2uvvXt3.js";
 import {
   t as S
-} from "./Oz7zaL2z.js";
+} from "./DTN_EnJ_.js";
 import {
   i as ie,
   n as ae
-} from "./BAauT2eg.js";
+} from "./CeXZFRuu.js";
 import {
   t as oe
-} from "./DNQfZryu.js";
+} from "./0VEo-URx.js";
 import {
   t as se
-} from "./9nA833ue.js";
+} from "./YgZtzp0o.js";
 var ce = [`Mod`, `Alt`, `Shift`],
   le = new Set([`Space`, `Enter`, `Tab`, `Escape`, `Backspace`, `Delete`, `Insert`, `Home`, `End`, `PageUp`, `PageDown`, `ArrowUp`, `ArrowDown`, `ArrowLeft`, `ArrowRight`, `ContextMenu`, ...Array.from({
     length: 24
@@ -921,7 +921,7 @@ var R = [{
     section: `select-area`,
     label: () => b.settings_controls_open_select_area(),
     defaults: [`C`],
-    surfaces: [`world`],
+    surfaces: [`world`, `hq`],
     visible: () => x.hasAnyPermission(S.tools.selectArea)
   }, F(`user-picker`, () => b.alliance_hq_select_area_user_picker(), `V`), F(`brush-circle`, () => b.settings_controls_circle_brush(), `B`), F(`brush-square`, () => b.settings_controls_square_brush(), `Shift+B`), F(`size-up`, () => b.overlay_editor_size_up(), `]`), F(`size-down`, () => b.overlay_editor_size_down(), `[`), F(`filters`, () => b.settings_controls_select_area_filters(), `F`), F(`select-filtered`, () => b.settings_controls_select_area_toggle_filtered(), `A`), F(`copy`, () => b.alliance_hq_select_area_copy_ids(), `Mod+C`), {
     id: `staff.reset-brush`,

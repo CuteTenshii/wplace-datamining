@@ -59,8 +59,9 @@ var _ = new WeakMap,
   A = new WeakMap,
   j = new WeakMap,
   M = new WeakMap,
-  N = new WeakSet,
-  P = class {
+  N = new WeakMap,
+  P = new WeakSet,
+  F = class {
     get alerts() {
       return c(o(_, this))
     }
@@ -103,66 +104,72 @@ var _ = new WeakMap,
     set showStoreWhilePainting(t) {
       e(o(C, this), t, !0)
     }
-    get showHotspots() {
+    get showZoomWhilePaintingOverlay() {
       return c(o(w, this))
     }
-    set showHotspots(t) {
+    set showZoomWhilePaintingOverlay(t) {
       e(o(w, this), t, !0)
     }
-    get showAllianceHqPins() {
+    get showHotspots() {
       return c(o(T, this))
     }
-    set showAllianceHqPins(t) {
+    set showHotspots(t) {
       e(o(T, this), t, !0)
     }
-    get dashboardPrivacy() {
+    get showAllianceHqPins() {
       return c(o(E, this))
     }
-    set dashboardPrivacy(t) {
+    set showAllianceHqPins(t) {
       e(o(E, this), t, !0)
     }
-    get sounds() {
+    get dashboardPrivacy() {
       return c(o(D, this))
     }
-    set sounds(t) {
+    set dashboardPrivacy(t) {
       e(o(D, this), t, !0)
     }
+    get sounds() {
+      return c(o(O, this))
+    }
+    set sounds(t) {
+      e(o(O, this), t, !0)
+    }
     constructor() {
-      t(this, N), s(this, _, r(i({
+      t(this, P), s(this, _, r(i({
         charges: !0,
         flagRefund: !0,
         events: !0,
         updates: !0,
         patchNotes: !0,
         dismissHint: !0
-      }))), s(this, v, r(100)), s(this, y, r(`none`)), s(this, b, r(100)), s(this, x, r(!1)), s(this, S, r(!1)), s(this, C, r(!0)), s(this, w, r(!0)), s(this, T, r(!0)), s(this, E, r(!1)), s(this, D, r(i(Object.fromEntries(f.map(e => [e, 50]))))), s(this, O, void 0), s(this, k, null), s(this, A, !1), s(this, j, 0), s(this, M, void 0), this.nativeCursor = !1;
-      let e = a(N, this, F).call(this);
-      e && (a(N, this, I).call(this, e), n(A, this, e.dirty === !0))
+      }))), s(this, v, r(100)), s(this, y, r(`none`)), s(this, b, r(100)), s(this, x, r(!1)), s(this, S, r(!1)), s(this, C, r(!0)), s(this, w, r(!1)), s(this, T, r(!0)), s(this, E, r(!0)), s(this, D, r(!1)), s(this, O, r(i(Object.fromEntries(f.map(e => [e, 50]))))), s(this, k, void 0), s(this, A, null), s(this, j, !1), s(this, M, 0), s(this, N, void 0), this.nativeCursor = !1;
+      let e = a(P, this, I).call(this);
+      e && (a(P, this, L).call(this, e), n(j, this, e.dirty === !0))
     }
     save() {
       var e;
-      n(j, this, (e = o(j, this), e++, e)), n(A, this, !0);
-      let t = a(N, this, R).call(this);
-      return o(k, this) !== null && (clearTimeout(o(M, this)), n(M, this, setTimeout(() => void a(N, this, z).call(this), h))), t
+      n(M, this, (e = o(M, this), e++, e)), n(j, this, !0);
+      let t = a(P, this, z).call(this);
+      return o(A, this) !== null && (clearTimeout(o(N, this)), n(N, this, setTimeout(() => void a(P, this, B).call(this), h))), t
     }
     async useAccount(e, t) {
-      if (clearTimeout(o(M, this)), n(k, this, e), n(O, this, t), e === null) return;
-      let r = a(N, this, F).call(this),
-        i = o(j, this),
+      if (clearTimeout(o(N, this)), n(A, this, e), n(k, this, t), e === null) return;
+      let r = a(P, this, I).call(this),
+        i = o(M, this),
         s;
       try {
         s = (await t.getPlayerSettings()).settings
       } catch {
         return
       }
-      o(k, this) === e && (o(j, this) !== i || (r == null ? void 0 : r.dirty) === !0 && r.userId === e ? n(A, this, !0) : s && typeof s == `object` ? (a(N, this, I).call(this, s), n(A, this, !1)) : n(A, this, r !== null), a(N, this, R).call(this), await a(N, this, z).call(this))
+      o(A, this) === e && (o(M, this) !== i || (r == null ? void 0 : r.dirty) === !0 && r.userId === e ? n(j, this, !0) : s && typeof s == `object` ? (a(P, this, L).call(this, s), n(j, this, !1)) : n(j, this, r !== null), a(P, this, z).call(this), await a(P, this, B).call(this))
     }
     start() {
-      window.addEventListener(`wplace:online`, () => void a(N, this, z).call(this)), window.addEventListener(`pagehide`, () => void a(N, this, z).call(this, !0))
+      window.addEventListener(`wplace:online`, () => void a(P, this, B).call(this)), window.addEventListener(`pagehide`, () => void a(P, this, B).call(this, !0))
     }
   };
 
-function F() {
+function I() {
   try {
     let e = JSON.parse(localStorage.getItem(p) ?? `null`);
     return e && typeof e == `object` ? e : null
@@ -171,17 +178,17 @@ function F() {
   }
 }
 
-function I(e) {
+function L(e) {
   var t, n;
   for (let t of m) {
     var r;
     typeof((r = e.alerts) == null ? void 0 : r[t]) == `boolean` && (this.alerts[t] = e.alerts[t])
   }
-  typeof((t = e.alerts) == null ? void 0 : t.patchNotes) != `boolean` && (this.alerts.patchNotes = this.alerts.updates), this.artOpacity = g(e.artOpacity, 100), l.includes(e.colorblindMode) && (this.colorblindMode = e.colorblindMode), this.colorblindStrength = g(e.colorblindStrength, 100), typeof e.oldUi == `boolean` && (this.oldUi = e.oldUi), typeof e.nativeCursor == `boolean` && (this.nativeCursor = e.nativeCursor), typeof e.showStoreWhilePainting == `boolean` && (this.showStoreWhilePainting = e.showStoreWhilePainting), typeof e.showHotspots == `boolean` && (this.showHotspots = e.showHotspots), typeof e.showAllianceHqPins == `boolean` && (this.showAllianceHqPins = e.showAllianceHqPins), typeof e.dashboardPrivacy == `boolean` && (this.dashboardPrivacy = e.dashboardPrivacy);
+  typeof((t = e.alerts) == null ? void 0 : t.patchNotes) != `boolean` && (this.alerts.patchNotes = this.alerts.updates), this.artOpacity = g(e.artOpacity, 100), l.includes(e.colorblindMode) && (this.colorblindMode = e.colorblindMode), this.colorblindStrength = g(e.colorblindStrength, 100), typeof e.oldUi == `boolean` && (this.oldUi = e.oldUi), typeof e.nativeCursor == `boolean` && (this.nativeCursor = e.nativeCursor), typeof e.showStoreWhilePainting == `boolean` && (this.showStoreWhilePainting = e.showStoreWhilePainting), typeof e.showZoomWhilePaintingOverlay == `boolean` && (this.showZoomWhilePaintingOverlay = e.showZoomWhilePaintingOverlay), typeof e.showHotspots == `boolean` && (this.showHotspots = e.showHotspots), typeof e.showAllianceHqPins == `boolean` && (this.showAllianceHqPins = e.showAllianceHqPins), typeof e.dashboardPrivacy == `boolean` && (this.dashboardPrivacy = e.dashboardPrivacy);
   for (let t of f) this.sounds[t] = g((n = e.sounds) == null ? void 0 : n[t], 50)
 }
 
-function L() {
+function R() {
   return {
     alerts: {
       ...this.alerts
@@ -192,6 +199,7 @@ function L() {
     oldUi: this.oldUi,
     nativeCursor: this.nativeCursor,
     showStoreWhilePainting: this.showStoreWhilePainting,
+    showZoomWhilePaintingOverlay: this.showZoomWhilePaintingOverlay,
     showHotspots: this.showHotspots,
     showAllianceHqPins: this.showAllianceHqPins,
     dashboardPrivacy: this.dashboardPrivacy,
@@ -201,29 +209,29 @@ function L() {
   }
 }
 
-function R() {
+function z() {
   try {
     return localStorage.setItem(p, JSON.stringify({
-      ...a(N, this, L).call(this),
-      userId: o(k, this),
-      dirty: o(A, this)
+      ...a(P, this, R).call(this),
+      userId: o(A, this),
+      dirty: o(j, this)
     })), !0
   } catch {
     return !1
   }
 }
-async function z(e = !1) {
-  clearTimeout(o(M, this));
-  let t = o(k, this);
-  if (t === null || !o(A, this) || !o(O, this)) return;
-  let r = o(j, this);
+async function B(e = !1) {
+  clearTimeout(o(N, this));
+  let t = o(A, this);
+  if (t === null || !o(j, this) || !o(k, this)) return;
+  let r = o(M, this);
   try {
-    if (await o(O, this).savePlayerSettings(a(N, this, L).call(this), e), o(k, this) !== t || o(j, this) !== r) return;
-    n(A, this, !1), a(N, this, R).call(this)
+    if (await o(k, this).savePlayerSettings(a(P, this, R).call(this), e), o(A, this) !== t || o(M, this) !== r) return;
+    n(j, this, !1), a(P, this, z).call(this)
   } catch {}
 }
-var B = new P;
-B.start();
+var V = new F;
+V.start();
 export {
-  d as i, B as n, l as r, f as t
+  d as i, V as n, l as r, f as t
 };
