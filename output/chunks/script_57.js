@@ -1,4 +1,4 @@
-const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./BgZ8Jwne.js", "./C2uvvXt3.js", "./DXDHrD2o.js", "./DgQwqhaR.js", "./a7QZC4SB.js", "./pKOrQQBa.js", "./Dh9u78hW.js", "./BDWbPbSm.js", "./DJf9i38S.js", "./CNLmQ5eR.js", "./DaUf80iM.js", "./DzedHffB.js", "./BrohplP5.js", "./-d8bC4tg.js"]))) => i.map(i => d[i]);
+const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./BDOEmWMW.js", "./zPvdDgP6.js", "./DXDHrD2o.js", "./DgQwqhaR.js", "./a7QZC4SB.js", "./pKOrQQBa.js", "./DZOeLovK.js", "./C13ie9e1.js", "./DJf9i38S.js", "./CNLmQ5eR.js", "./DaUf80iM.js", "./DzedHffB.js", "./BrohplP5.js", "./-d8bC4tg.js"]))) => i.map(i => d[i]);
 import {
   un as e
 } from "./DXDHrD2o.js";
@@ -9,13 +9,13 @@ import {
   Kt as n,
   ft as r,
   mt as i
-} from "./C2uvvXt3.js";
+} from "./zPvdDgP6.js";
 import {
   n as a,
   t as o
 } from "./-d8bC4tg.js";
 var s = i(`Haptics`, {
-    web: () => t(() => import(`./BgZ8Jwne.js`).then(e => new e.HapticsWeb), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]), import.meta.url)
+    web: () => t(() => import(`./BDOEmWMW.js`).then(e => new e.HapticsWeb), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]), import.meta.url)
   }),
   c, l = {
     success: {
