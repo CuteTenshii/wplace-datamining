@@ -14,7 +14,7 @@ import {
   s as u,
   t as d,
   u as f
-} from "./wgVNacz3.js";
+} from "./k6bY2R6G.js";
 var p = e({
   afterNavigate: () => d,
   beforeNavigate: () => s,

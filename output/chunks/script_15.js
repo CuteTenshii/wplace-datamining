@@ -2,7 +2,7 @@ import "./DXDHrD2o.js";
 import {
   g as e,
   m as t
-} from "./wgVNacz3.js";
+} from "./k6bY2R6G.js";
 var n = {
   get data() {
     return e.data
