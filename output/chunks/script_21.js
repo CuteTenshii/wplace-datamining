@@ -1,6 +1,6 @@
 import {
   t as e
-} from "./DgQwqhaR.js";
+} from "./Djv3Mttb.js";
 var t = /\{([A-Za-z_$][\w$]*)\}/g,
   n = new Map,
   r = new Proxy(Object.create(null), {

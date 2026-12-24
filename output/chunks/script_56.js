@@ -14,8 +14,8 @@ import {
 } from "./DJf9i38S.js";
 import {
   t as u
-} from "./zPvdDgP6.js";
-import "./BDaJIwF4.js";
+} from "./BnjHj_Uq.js";
+import "./Dh9dL2VK.js";
 var d = `wplace_onboarding_done`,
   f = `wplace_onboarding_experiment`,
   p = 3e3,
