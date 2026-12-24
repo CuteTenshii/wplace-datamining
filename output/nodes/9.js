@@ -1,4 +1,4 @@
-const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["../chunks/yA5LpVuz.js", "../chunks/DXDHrD2o.js", "../chunks/BHS9Z5yG.js", "../chunks/C6ruP_qv.js", "../chunks/QoKZuBxG.js", "../chunks/Djv3Mttb.js", "../chunks/BnjHj_Uq.js", "../chunks/a7QZC4SB.js", "../chunks/pKOrQQBa.js", "../chunks/D9bWbvyC.js", "../chunks/DJf9i38S.js", "../chunks/CNLmQ5eR.js", "../chunks/DzedHffB.js", "../chunks/BrohplP5.js", "../chunks/0q5B2DUQ.js", "../chunks/CjH7jzGG.js", "../chunks/DCEagYC0.js", "../chunks/DZLuR_KQ.js", "../chunks/sWJyHbtN.js", "../chunks/BGL3fwXZ.js", "../chunks/Cgd9Wz7C.js", "../chunks/B8UK1oE5.js", "../chunks/BaE5pl88.js", "../chunks/BjgVV1ld.js", "../chunks/BMouwkxj.js", "../chunks/dV_hY48k.js", "../chunks/DukY7Qc6.js", "../chunks/C8T-m6q-.js", "../chunks/DF03I5-x.js", "../chunks/C9fuSrRa.js", "../chunks/ByPCGfb_.js", "../chunks/DyblU0kC.js", "../chunks/DqUWPDze.js", "../chunks/BpgoRBcI.js", "../chunks/BB082uy_.js", "../chunks/BwXooAKc.js", "../chunks/j9LGPc4-.js", "../chunks/BHYzSWjN.js", "../chunks/Cql93TgI.js", "../chunks/DlG5EzC4.js", "../chunks/r7bU_1FO.js", "../chunks/jgKdJARC.js", "../chunks/CMvjTs6Y.js", "../chunks/BxTT-G_s.js", "../chunks/Ch5o5WW4.js", "../chunks/82fiVbZd.js", "../chunks/CKE_tCu2.js", "../chunks/hek_E4yR.js", "../chunks/B_voXB5i.js", "../chunks/CrNyoBlc.js", "../chunks/CZ2nkupL.js", "../chunks/DZ2KLHm1.js", "../chunks/9rhzW8Rk.js", "../chunks/Cuf3lwTG.js", "../chunks/CyTqST3-.js", "../chunks/CZ5Gv1Q4.js", "../chunks/CoA0GWht.js", "../chunks/Bje1NLaH.js", "../chunks/C7EiSYhE.js", "../chunks/BxFklnAj.js", "../chunks/hdUnCNqs.js", "../chunks/DQN-rfz_.js", "../chunks/DmVx-r04.js", "../chunks/R9EBekfu.js", "../chunks/Ckkf6moa.js", "../chunks/BaEqO8nD.js", "../chunks/vBL7Hp-1.js", "../chunks/wxpu9iD_.js", "../chunks/Cjagtjzp.js", "../chunks/DFbaDeM2.js", "../chunks/BUXP5qNy.js", "../chunks/C5aEo9kj.js", "../chunks/D33Eji-0.js", "../chunks/DeCKlqeF.js", "../chunks/BnpyLzzZ.js", "../chunks/BCs1hM3G.js", "../chunks/DMmUeQKJ.js", "../chunks/BNUm3fLP.js", "../chunks/Kc36eigb.js", "../chunks/0tkxuTPg.js", "../chunks/DVY_ZV9y.js", "../chunks/D8MSctIR.js", "../chunks/CoDIVBmV.js", "../chunks/DHW8sxkn.js", "../chunks/BZb4rLWf.js", "../chunks/BQfWr2KV.js", "../chunks/LprBbJcZ.js", "../chunks/BVa8Gu4h.js", "../chunks/CgwQBdeh.js", "../chunks/Cz7vT1Lh.js", "../chunks/DJdyTEiL.js", "../chunks/CwijzmuL.js", "../chunks/B22x9wbk.js", "../chunks/B4bbcFj7.js", "../chunks/C3UlAi5x.js", "../chunks/1_Lt9-0h.js", "../chunks/Cy0DyeVK.js", "../chunks/UKMl86fv.js", "../chunks/B6LaskuO.js", "../chunks/C1FPnoQV.js", "../chunks/CwCwVJ0L.js", "../chunks/Dtz7tqQe.js", "../chunks/Rm6lX5V2.js", "../chunks/CYJ30ESz.js", "../chunks/Coiy8sn4.js", "../chunks/BCTTH5UD.js", "../chunks/D6AwWscg.js", "../chunks/C1W5FJsz.js", "../chunks/Do9QPzjE.js", "../chunks/coA16a6O.js", "../chunks/8ce2STpL.js", "../chunks/OzfsWn6w.js", "../chunks/LFiCA4Q8.js", "../chunks/BOqdYZcs.js", "../chunks/ClHM4bYQ.js", "../chunks/DGZds0X_.js", "../chunks/B8bAyMTw.js", "../chunks/C3rlv7X-.js", "../chunks/xwwEkz6d.js", "../chunks/XAqjH66o.js", "../chunks/-d8bC4tg.js", "../chunks/D7YMvaAk.js", "../chunks/B7h8WR3k.js", "../chunks/BUE_38AQ.js", "../chunks/C1LMBjzZ.js", "../chunks/DxdGK6Xj.js", "../assets/ProfileAvatar.BJvbSQGv.css", "../chunks/Cie7hJlB.js", "../chunks/CJKsajaV.js", "../chunks/B10XfAYz.js", "../chunks/C97yoIpg.js", "../chunks/CAPAvq6H.js", "../chunks/C_UPbZj_.js", "../chunks/CpXaNj7H.js", "../chunks/CltEtQoV.js", "../chunks/CUnbbheJ.js", "../chunks/CbiUhudp.js", "../assets/ProfileAvatarWithLevel.C1r4yqVt.css", "../chunks/PY70sOYK.js", "../chunks/-2AY0VGf.js", "../chunks/D7jQ2wrR.js", "../chunks/Ll1i3NWI.js", "../chunks/7jbbuIDC.js", "../assets/ProfileButton.DDE_hxvr.css", "../chunks/BWzhi0_V.js", "../chunks/Cn-4_RZH.js", "../chunks/r17XzrAA.js", "../chunks/CeuHDfH0.js", "../chunks/Dk1GaNfT.js", "../chunks/C0w5mCbf.js", "../chunks/NkRs5mto.js", "../assets/Dialog.DNSr87Ge.css", "../chunks/CJLYdbbL.js", "../chunks/DsnLLcER.js", "../chunks/BA9A2rTN.js", "../chunks/AeBerItl.js", "../chunks/BcK0r1So.js", "../chunks/DGDIOKqX.js", "../chunks/Cub51IK4.js", "../chunks/CBwXbR6j.js", "../chunks/PRG18HG6.js", "../chunks/BEp5i2VD.js", "../chunks/BxKcaKQX.js", "../chunks/CLXl3fAG.js", "../chunks/D3XKaK5B.js", "../chunks/CwVC-MeM.js", "../chunks/Dq8peCbI.js", "../chunks/C8gidGZ7.js", "../chunks/BTTqEjRo.js", "../chunks/B-4r9XCr.js", "../chunks/DziTBZHf.js", "../chunks/BbWnuau8.js", "../chunks/CIw1XOCF.js", "../chunks/BUQrcHb1.js", "../chunks/DS9zYzT7.js", "../chunks/DHBCvdtj.js", "../chunks/BgJQllrb.js", "../chunks/Lfn3ZaJA.js", "../chunks/CuIJJdUZ.js", "../chunks/CweD_RgE.js", "../chunks/DGesBMsH.js", "../chunks/1N5tzdSR.js", "../chunks/BRT596Po.js", "../assets/AllianceEmblem.D0apFo1m.css", "../chunks/ThCwxNNx.js", "../chunks/Bx4iPjWn.js", "../chunks/CBY0u6mR.js", "../assets/ReportIcon.DFV4bYFa.css", "../chunks/iAXxYpGR.js", "../chunks/rT1uG1Ak.js", "../chunks/Dx18xKc6.js", "../chunks/DHniCUMy.js", "../chunks/zUoqUwJ1.js", "../chunks/CKdtsvG9.js", "../chunks/Cm-vdzot.js", "../chunks/BqXEbQ5W.js", "../assets/SelectedPixel.BY4AFl_N.css", "../chunks/CVuIderX.js", "../chunks/DhEVknSh.js", "../chunks/COAGPZrK.js", "../chunks/DDeac0Cg.js", "../chunks/C3yRBzx1.js", "../chunks/DkOpTL09.js", "../chunks/Bgf0RcOP.js", "../chunks/Dh9dL2VK.js", "../chunks/CsA4lCvY.js", "../chunks/BH5PwBe6.js", "../assets/number.DAJQRV_t.css", "../chunks/C2ZMXdqR.js", "../chunks/AjU4tQLM.js", "../chunks/DnLOLVZK.js", "../chunks/B9PklaOC.js", "../chunks/klZTfawH.js", "../chunks/CPJwA-E6.js", "../chunks/QekaCda4.js", "../assets/dist.CMIz6mFI.css", "../chunks/CeAyBZSJ.js", "../chunks/CsiBHxea.js", "../chunks/ChyvWRYt.js", "../chunks/Db0yzbxn.js", "../chunks/DCw0z7ea.js", "../chunks/CwSnGc_b.js", "../chunks/73iyu0Av.js", "../chunks/Cc1PdOKS.js", "../chunks/BNk5vco9.js", "../chunks/BfNMBltH.js", "../chunks/D70MKFm6.js", "../chunks/TwBIz_JE.js", "../chunks/CyYnArmb.js", "../chunks/BC1VrTcY.js", "../assets/MinimizedPaintPanel.CuxsFp3A.css", "../chunks/saSKW_sv.js", "../chunks/DmvR7wOx.js", "../assets/PaintPixel.BCnxfxKA.css", "../chunks/CIr6tQUO.js", "../chunks/pmOt1KLq.js", "../chunks/_j-c1TfU.js", "../chunks/Ce3p7GOX.js", "../chunks/CtfW77nR.js", "../chunks/aSJI19Bp.js", "../chunks/CiCiXHZE.js", "../chunks/Zdq8U0Xb.js", "../chunks/EY7BAP4m.js", "../chunks/CF8v_Nv-.js", "../chunks/DUsd3hyi.js", "../chunks/CsWhDISv.js", "../assets/timelapse-engine.DGPO1p94.css", "../assets/SelectAreaInfo.DL4EVZ8P.css", "../chunks/BKu4m2t2.js", "../chunks/B2EPXJBq.js", "../chunks/CFG8g8HN.js", "../chunks/C6rNQbEJ.js", "../chunks/VesOOg7r.js", "../chunks/BsQTPQJa.js", "../chunks/EfbFnhpn.js", "../chunks/CYQmx8KO.js", "../chunks/C8GT0GAm.js", "../chunks/C-iKe_az.js", "../chunks/CDs9hQFD.js", "../chunks/N7sJqwop.js", "../chunks/BnDOco2D.js", "../chunks/t7W17Ze0.js", "../chunks/IckpeVc8.js", "../chunks/Do_lei5W.js", "../chunks/7WZppSJl.js", "../assets/overlay-export.BCoWN7Ma.css", "../chunks/Ch3sG4Uc.js", "../assets/OverlayPanel.BAkup74B.css", "../chunks/DRuI4HZk.js", "../chunks/1Bw-iJxj.js", "../chunks/QPqmXuVP.js", "../chunks/lxzTkf_U.js", "../chunks/DZlYz2gK.js", "../chunks/C6K7UnIj.js", "../assets/LoginForm.DbzI4ELs.css", "../chunks/D9HE-l3K.js", "../chunks/DW1Gtul-.js", "../chunks/CgTemYMo.js", "../assets/LoginDialog.DxnBO-ZV.css", "../chunks/BwZmgpz_.js", "../chunks/9YytTt3h.js", "../chunks/BFy3Tld5.js", "../chunks/CX81WPWl.js", "../chunks/8ZQe8cHO.js", "../chunks/odXAVJfe.js", "../chunks/DQlPyw5A.js", "../chunks/BW45tqGL.js", "../chunks/zqJI1RlZ.js", "../chunks/BczaKEi8.js", "../chunks/LdQAwLBs.js", "../chunks/o1w-JtRc.js", "../chunks/B3a0Szp5.js", "../assets/BundleCard.CS9ERZ83.css", "../chunks/uLPk5zMD.js", "../chunks/UCBd2T1V.js", "../chunks/vr9FGEPJ.js", "../chunks/QkjLg6R4.js", "../chunks/CEqPIUA-.js", "../chunks/BnLBM7iY.js", "../assets/StorePriceNote.DSBOLbwD.css", "../chunks/BfbTgWiU.js", "../chunks/Bf0p72GJ.js", "../assets/StoreDialog.ew_iiSye.css", "../chunks/DHfJUOUj.js", "../chunks/Dd3sDl9K.js", "../chunks/CQBnKtgn.js", "../chunks/c1GidcZB.js", "../chunks/b5kuoklY.js", "../chunks/B0KXd-mA.js", "../assets/InfoDialog.ChTlrXfi.css", "../chunks/nh-izb4y.js", "../chunks/qsN9pDPm.js", "../chunks/CH0fFWT9.js", "../chunks/Bjf-Wwin.js", "../chunks/DS1us2Rs.js", "../chunks/CMoJFZ1H.js", "../chunks/Wlov8TuU.js", "../assets/LimitedTextArea.CcOx7Kbg.css", "../chunks/DKXe6iWB.js", "../chunks/BovTo8AR.js", "../chunks/qLf2mkwh.js", "../chunks/DHoZ1WTh.js", "../chunks/B3bZWmz8.js", "../chunks/DqxlJFcm.js", "../chunks/By5V7nR4.js", "../chunks/asZGFsD6.js", "../chunks/B1GVHhqE.js", "../chunks/xP77DdXA.js", "../chunks/Dv-3zcdP.js", "../chunks/DLL_s6LA.js", "../chunks/DKmCmBrS.js", "../chunks/Buyr-EXj.js", "../chunks/D5A-baCd.js", "../chunks/DUUdcYAE.js", "../chunks/CF8wGOiq.js", "../chunks/D_ngS4tu.js", "../chunks/dbkIOZYA.js", "../chunks/CCMTA9OO.js", "../chunks/C3ABgkDS.js", "../chunks/Ck1pNYrd.js", "../chunks/8rC6zpu9.js", "../chunks/BhwGczD7.js", "../assets/AlliancePixelBurst.O4J_SVfL.css", "../chunks/Hpy3v5AH.js", "../chunks/D7pTWHT4.js", "../assets/OverlayDetail.CTuXZZvV.css", "../chunks/D6isqwBn.js", "../chunks/CuYwBRKD.js", "../assets/OverlayBuildHud.BN6e4qm8.css", "../chunks/BIsj0woX.js", "../assets/AllianceDialog.BJh7N1ME.css", "../chunks/B7reltlc.js", "../assets/AllianceGalleryDialog.CkWt2wOR.css", "../chunks/DGrKPXTe.js", "../chunks/B7BAScFq.js", "../chunks/kWj2KCWY.js", "../chunks/B9Uz7Hvu.js", "../chunks/OSOVcQuD.js", "../chunks/Bidy_jXn.js", "../chunks/DMJCfWup.js", "../chunks/DrFfjT22.js", "../chunks/DJMUro8C.js", "../chunks/Bsu_0J3u.js", "../chunks/6ztdiwFv.js", "../chunks/DnWMd3JM.js", "../chunks/Bdy3vcy0.js", "../chunks/CEbeXtA1.js", "../chunks/_w-IoN2Y.js", "../assets/PlayerSettingsDialog.01kkP59D.css", "../chunks/BL64iWJX.js", "../chunks/Dvt1G2aQ.js", "../chunks/DnXFbNIU.js", "../chunks/DhHuCr-F.js", "../assets/FavoritesDialog.G5nJAhi9.css", "../chunks/CrkQLDhp.js", "../chunks/B_4ElqtT.js"]))) => i.map(i => d[i]);
+const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["../chunks/CdyGM9mV.js", "../chunks/B312EVl5.js", "../chunks/CT20EI8d.js", "../chunks/Ciw1Ob9X.js", "../chunks/CY4xnHE6.js", "../chunks/DXDHrD2o.js", "../chunks/a7QZC4SB.js", "../chunks/pKOrQQBa.js", "../chunks/BqKI1DOo.js", "../chunks/wgVNacz3.js", "../chunks/DJf9i38S.js", "../chunks/CNLmQ5eR.js", "../chunks/DzedHffB.js", "../chunks/BrohplP5.js", "../chunks/CQ6b2LTb.js", "../chunks/BE3sodGF.js", "../chunks/-d8bC4tg.js", "../chunks/Ch_E3y4B.js", "../chunks/DnfKhGzN.js", "../chunks/dHTFgH3h.js", "../chunks/DWsgZ0BD.js", "../chunks/BVzI_y2H.js", "../chunks/CjqOWem-.js", "../chunks/DCEagYC0.js", "../chunks/CfC1mGNM.js", "../chunks/BIzH3Tzj.js", "../chunks/BGL3fwXZ.js", "../chunks/CT7y2rCM.js", "../chunks/B8UK1oE5.js", "../chunks/BaE5pl88.js", "../chunks/BjgVV1ld.js", "../chunks/Cxt6waoq.js", "../chunks/dV_hY48k.js", "../chunks/DukY7Qc6.js", "../chunks/C8T-m6q-.js", "../chunks/DF03I5-x.js", "../chunks/C9fuSrRa.js", "../chunks/ByPCGfb_.js", "../chunks/DyblU0kC.js", "../chunks/DqUWPDze.js", "../chunks/BpgoRBcI.js", "../chunks/BB082uy_.js", "../chunks/BwXooAKc.js", "../chunks/j9LGPc4-.js", "../chunks/BHYzSWjN.js", "../chunks/Cql93TgI.js", "../chunks/DlG5EzC4.js", "../chunks/r7bU_1FO.js", "../chunks/jgKdJARC.js", "../chunks/CMvjTs6Y.js", "../chunks/BxTT-G_s.js", "../chunks/Ch5o5WW4.js", "../chunks/82fiVbZd.js", "../chunks/CKE_tCu2.js", "../chunks/hek_E4yR.js", "../chunks/B_voXB5i.js", "../chunks/CrNyoBlc.js", "../chunks/CZ2nkupL.js", "../chunks/DZ2KLHm1.js", "../chunks/9rhzW8Rk.js", "../chunks/Cuf3lwTG.js", "../chunks/CyTqST3-.js", "../chunks/CZ5Gv1Q4.js", "../chunks/CoA0GWht.js", "../chunks/Bje1NLaH.js", "../chunks/C7EiSYhE.js", "../chunks/BxFklnAj.js", "../chunks/hdUnCNqs.js", "../chunks/DQN-rfz_.js", "../chunks/DmVx-r04.js", "../chunks/R9EBekfu.js", "../chunks/Ckkf6moa.js", "../chunks/BaEqO8nD.js", "../chunks/vBL7Hp-1.js", "../chunks/wxpu9iD_.js", "../chunks/Cjagtjzp.js", "../chunks/DFbaDeM2.js", "../chunks/BUXP5qNy.js", "../chunks/C5aEo9kj.js", "../chunks/D33Eji-0.js", "../chunks/DeCKlqeF.js", "../chunks/BnpyLzzZ.js", "../chunks/BCs1hM3G.js", "../chunks/DMmUeQKJ.js", "../chunks/BNUm3fLP.js", "../chunks/Kc36eigb.js", "../chunks/0tkxuTPg.js", "../chunks/DVY_ZV9y.js", "../chunks/D8MSctIR.js", "../chunks/CoDIVBmV.js", "../chunks/DHW8sxkn.js", "../chunks/BZb4rLWf.js", "../chunks/BQfWr2KV.js", "../chunks/LprBbJcZ.js", "../chunks/BVa8Gu4h.js", "../chunks/CgwQBdeh.js", "../chunks/Cz7vT1Lh.js", "../chunks/DJdyTEiL.js", "../chunks/CwijzmuL.js", "../chunks/B22x9wbk.js", "../chunks/B4bbcFj7.js", "../chunks/C3UlAi5x.js", "../chunks/1_Lt9-0h.js", "../chunks/Cy0DyeVK.js", "../chunks/UKMl86fv.js", "../chunks/B6LaskuO.js", "../chunks/C5DIzW9b.js", "../chunks/CwCwVJ0L.js", "../chunks/Dtz7tqQe.js", "../chunks/BV6oS6z_.js", "../chunks/D78o467u.js", "../chunks/CxoUVl9t.js", "../chunks/DR65IUSM.js", "../chunks/C_EeOxgE.js", "../chunks/BZWE0jMO.js", "../chunks/DookmcvY.js", "../chunks/CtRbucKA.js", "../chunks/CnS_SDbp.js", "../chunks/LFiCA4Q8.js", "../chunks/BOqdYZcs.js", "../chunks/CsEeqJN4.js", "../chunks/D1dY4Z6i.js", "../chunks/C_gnTU2t.js", "../chunks/BZkgvv2P.js", "../chunks/DpuX8FH4.js", "../chunks/Bb0nMKec.js", "../chunks/C3QkbVCo.js", "../chunks/BUE_38AQ.js", "../chunks/C1LMBjzZ.js", "../chunks/DxdGK6Xj.js", "../assets/ProfileAvatar.BJvbSQGv.css", "../chunks/BKoFuH-B.js", "../chunks/DA8tk6BY.js", "../chunks/BU7JqiKu.js", "../chunks/B1xahFJr.js", "../chunks/D2mIMnzs.js", "../chunks/DJ_xX9CH.js", "../chunks/iNd554t5.js", "../chunks/7en81gUc.js", "../chunks/FC8zfvOU.js", "../chunks/CbiUhudp.js", "../assets/ProfileAvatarWithLevel.C1r4yqVt.css", "../chunks/mQFDg4El.js", "../chunks/GLYDFa7m.js", "../chunks/DKG2n_EO.js", "../chunks/DQmkxhgr.js", "../chunks/DyNR_dmJ.js", "../assets/ProfileButton.DDE_hxvr.css", "../chunks/DkFQ6_if.js", "../chunks/HqO030DX.js", "../chunks/CfM5WAXr.js", "../chunks/DqCU2Yy1.js", "../chunks/0kVrSGa-.js", "../chunks/C0w5mCbf.js", "../chunks/NkRs5mto.js", "../assets/Dialog.DNSr87Ge.css", "../chunks/DukR2PPo.js", "../chunks/s8H1ZtgZ.js", "../chunks/B-UR_EoV.js", "../chunks/AeBerItl.js", "../chunks/C_ZCKkym.js", "../chunks/-UNVgqej.js", "../chunks/IAMG_fX8.js", "../chunks/Fs-eSGJB.js", "../chunks/PRG18HG6.js", "../chunks/BxKcaKQX.js", "../chunks/C7pTynDD.js", "../chunks/DkhxaLmi.js", "../chunks/ZPTmIdP9.js", "../chunks/BpJulvmL.js", "../chunks/DBArYggJ.js", "../chunks/CULIjN_T.js", "../chunks/C5SJ7eTm.js", "../chunks/DEEec8dD.js", "../chunks/BbWnuau8.js", "../chunks/DtJo1_VD.js", "../chunks/CPcSc9Ks.js", "../chunks/B7D7Oipt.js", "../chunks/DHBCvdtj.js", "../chunks/BgJQllrb.js", "../chunks/Lfn3ZaJA.js", "../chunks/CuIJJdUZ.js", "../chunks/CweD_RgE.js", "../chunks/C8qL89jE.js", "../chunks/1N5tzdSR.js", "../chunks/C48zUova.js", "../assets/AllianceEmblem.D0apFo1m.css", "../chunks/DPTt36gz.js", "../chunks/Bx4iPjWn.js", "../chunks/DWtCm2Oi.js", "../assets/ReportIcon.DFV4bYFa.css", "../chunks/B_ntgrlk.js", "../chunks/DXHbNkcF.js", "../chunks/DxdwIpEQ.js", "../chunks/DtykSK1s.js", "../chunks/BLP_n-K9.js", "../chunks/B8lbUylG.js", "../chunks/CO7YlDcR.js", "../chunks/B3hjLq5F.js", "../assets/SelectedPixel.BY4AFl_N.css", "../chunks/C9NdJIoZ.js", "../chunks/B2UEeWQM.js", "../chunks/BHGN9bCh.js", "../chunks/CTd79v8a.js", "../chunks/DnSXx2UF.js", "../chunks/DkOpTL09.js", "../chunks/B6fMFKUW.js", "../chunks/BMxbrCom.js", "../chunks/CSWYlzsV.js", "../chunks/BH5PwBe6.js", "../assets/number.DAJQRV_t.css", "../chunks/BAR_JZGv.js", "../chunks/0GnMoK72.js", "../chunks/D_wZqJXe.js", "../chunks/C80-c57B.js", "../chunks/klZTfawH.js", "../chunks/C4OzEwph.js", "../chunks/QekaCda4.js", "../assets/dist.CMIz6mFI.css", "../chunks/BnD9CIyb.js", "../chunks/D85ABNXC.js", "../chunks/DfWt5aOj.js", "../chunks/Db0yzbxn.js", "../chunks/CAtoK-UY.js", "../chunks/CwSnGc_b.js", "../chunks/73iyu0Av.js", "../chunks/CrzhyFTe.js", "../chunks/CHehnl6s.js", "../chunks/B1xxITTO.js", "../chunks/D70MKFm6.js", "../chunks/TwBIz_JE.js", "../chunks/DVR7sG7K.js", "../chunks/rG3aD5bj.js", "../assets/MinimizedPaintPanel.CuxsFp3A.css", "../chunks/Cqv3yFMp.js", "../chunks/nm3fyV8E.js", "../assets/PaintPixel.BCnxfxKA.css", "../chunks/BmEXXOrJ.js", "../chunks/Cwr2K5Jw.js", "../chunks/CBVqxXrO.js", "../chunks/BBXVPJWa.js", "../chunks/Bf8mDAe6.js", "../chunks/By-6Zcqv.js", "../chunks/CiCiXHZE.js", "../chunks/CkqZwk6j.js", "../chunks/DtUSHFKQ.js", "../chunks/CX4DLHJY.js", "../chunks/CCJ2Hl3R.js", "../chunks/BgiVSBGS.js", "../assets/timelapse-engine.DGPO1p94.css", "../assets/SelectAreaInfo.DL4EVZ8P.css", "../chunks/D31EwEe2.js", "../chunks/B8yDbiWN.js", "../chunks/CYccTLsP.js", "../chunks/L7EiJJDB.js", "../chunks/xAV6poyt.js", "../chunks/L_mrGXXd.js", "../chunks/EfbFnhpn.js", "../chunks/Cy7bJUyS.js", "../chunks/BCBX_PZ8.js", "../chunks/OCahCXMd.js", "../chunks/4MU0fb1Y.js", "../chunks/4MGjZfk8.js", "../chunks/Trew22sV.js", "../chunks/COHkfVl_.js", "../chunks/Clc9Rz9j.js", "../chunks/Do_lei5W.js", "../chunks/DsxS6oZL.js", "../assets/overlay-export.BCoWN7Ma.css", "../chunks/Ch3sG4Uc.js", "../assets/OverlayPanel.BAkup74B.css", "../chunks/Cehi9bCE.js", "../chunks/1Bw-iJxj.js", "../chunks/QPqmXuVP.js", "../chunks/6v7aoOKX.js", "../chunks/DZlYz2gK.js", "../chunks/CMO3f0wW.js", "../assets/LoginForm.DbzI4ELs.css", "../chunks/D8Nrx8Oa.js", "../chunks/DW1Gtul-.js", "../chunks/CgTemYMo.js", "../assets/LoginDialog.DxnBO-ZV.css", "../chunks/CgVkbhaa.js", "../chunks/UuKC7gs6.js", "../chunks/Cohn-z0X.js", "../chunks/-jwT8lsn.js", "../chunks/C0i0NJSV.js", "../chunks/DTT1qczd.js", "../chunks/CM6tWW1u.js", "../chunks/4pGZiUdK.js", "../chunks/CiwxxFZo.js", "../chunks/IF35dt6o.js", "../chunks/nY7Oud8W.js", "../chunks/D0u9b5Va.js", "../chunks/CoN2SQvR.js", "../assets/BundleCard.CS9ERZ83.css", "../chunks/uLPk5zMD.js", "../chunks/D1yBlu77.js", "../chunks/DQ4FDnJ0.js", "../chunks/ClGMYfn4.js", "../chunks/CEqPIUA-.js", "../chunks/CdUcbEo-.js", "../assets/StorePriceNote.DSBOLbwD.css", "../chunks/wDhNzx5q.js", "../chunks/LfcDvw3R.js", "../assets/StoreDialog.ew_iiSye.css", "../chunks/BeZYhgWJ.js", "../chunks/D96ELYeg.js", "../chunks/C0ya0Iex.js", "../chunks/CN70XIjM.js", "../chunks/Dar_aZsu.js", "../chunks/DEfGFlqq.js", "../assets/InfoDialog.ChTlrXfi.css", "../chunks/OZGh0jh8.js", "../chunks/DW3QfrjO.js", "../chunks/CH0fFWT9.js", "../chunks/CNVtErAP.js", "../chunks/CmB5zfPu.js", "../chunks/DaxAdRYe.js", "../chunks/sa8rp7t4.js", "../assets/LimitedTextArea.CcOx7Kbg.css", "../chunks/DGeAgLTh.js", "../chunks/ChWwrUcN.js", "../chunks/C5XXuwp3.js", "../chunks/dSg-p9nA.js", "../chunks/zYWseTbm.js", "../chunks/iISdDLos.js", "../chunks/By5V7nR4.js", "../chunks/Bay6cUxS.js", "../chunks/C0sJKEzr.js", "../chunks/Cb_f1ZMs.js", "../chunks/CwSRmph2.js", "../chunks/DPvjG82x.js", "../chunks/CSNvz46F.js", "../chunks/Buyr-EXj.js", "../chunks/D5A-baCd.js", "../chunks/V09RTqTK.js", "../chunks/IMIRev81.js", "../chunks/Cz3Q7dMD.js", "../chunks/C0V8hK0p.js", "../chunks/Cc3ptau6.js", "../chunks/BFOcT2Po.js", "../chunks/DOpLkjRg.js", "../chunks/C14KW8b7.js", "../chunks/BhwGczD7.js", "../assets/AlliancePixelBurst.O4J_SVfL.css", "../chunks/BruUoAVp.js", "../chunks/B00nlMRm.js", "../assets/OverlayDetail.CTuXZZvV.css", "../chunks/20Ntez3-.js", "../chunks/CuYwBRKD.js", "../assets/OverlayBuildHud.BN6e4qm8.css", "../chunks/BZPtBI0b.js", "../assets/AllianceDialog.BJh7N1ME.css", "../chunks/Db2PQapw.js", "../assets/AllianceGalleryDialog.CkWt2wOR.css", "../chunks/DMWVV08H.js", "../chunks/dDMQfA2a.js", "../chunks/uB_sR2Jb.js", "../chunks/CsNbWcCZ.js", "../chunks/BGNMfXah.js", "../chunks/smsLhR3N.js", "../chunks/DE82-l9Y.js", "../chunks/DEdoR4Js.js", "../chunks/BwCtXtMm.js", "../chunks/Bsu_0J3u.js", "../chunks/CY-6VJQ_.js", "../chunks/BbxsfHa9.js", "../chunks/DkLq_T4u.js", "../chunks/BRLBR9k4.js", "../chunks/B64-SJ30.js", "../assets/PlayerSettingsDialog.01kkP59D.css", "../chunks/B1tnh-P9.js", "../chunks/BOj7PMgz.js", "../chunks/DnXFbNIU.js", "../chunks/D3kmM82k.js", "../assets/FavoritesDialog.G5nJAhi9.css", "../chunks/Bcz0A7QT.js", "../chunks/BwYDNP1M.js"]))) => i.map(i => d[i]);
 import {
   At as e,
   B as t,
@@ -24,194 +24,201 @@ import {
   _t as b,
   cn as x,
   ct as te,
-  en as ne,
-  et as S,
-  f as re,
-  gn as C,
-  gt as ie,
-  j as ae,
-  jt as w,
-  kt as oe,
-  n as se,
-  nt as T,
-  o as ce,
-  ot as le,
-  pn as ue,
-  pt as E,
-  r as de,
-  rt as fe,
-  st as D,
-  tn as pe,
-  tt as O,
-  u as me,
-  un as k,
-  wt as A,
-  xt as he,
-  yt as ge
+  en as S,
+  et as C,
+  f as ne,
+  gn as w,
+  gt as re,
+  j as ie,
+  jt as T,
+  kt as ae,
+  n as oe,
+  nt as E,
+  o as se,
+  ot as ce,
+  pn as le,
+  pt as D,
+  r as O,
+  rt as ue,
+  st as k,
+  tn as de,
+  tt as A,
+  u as fe,
+  un as j,
+  wt as M,
+  xt as pe,
+  yt as me
 } from "../chunks/DXDHrD2o.js";
 import {
-  i as _e,
-  x as ve
-} from "../chunks/BHS9Z5yG.js";
+  i as he,
+  x as ge
+} from "../chunks/wgVNacz3.js";
 import {
-  o as j
-} from "../chunks/Djv3Mttb.js";
+  o as N
+} from "../chunks/CT20EI8d.js";
 import {
-  a as ye,
-  l as be
+  a as _e,
+  l as ve
 } from "../chunks/pKOrQQBa.js";
 import "../chunks/B8UK1oE5.js";
-import "../chunks/C6ruP_qv.js";
-import {
-  t as M
-} from "../chunks/Coiy8sn4.js";
-import {
-  n as xe
-} from "../chunks/CNLmQ5eR.js";
-import {
-  r as Se
-} from "../chunks/CYJ30ESz.js";
-import {
-  t as N
-} from "../chunks/BH5PwBe6.js";
+import "../chunks/DWsgZ0BD.js";
 import {
   t as P
-} from "../chunks/QoKZuBxG.js";
+} from "../chunks/CxoUVl9t.js";
 import {
-  c as Ce,
-  l as we,
-  t as Te
+  n as ye
+} from "../chunks/CNLmQ5eR.js";
+import {
+  r as be
+} from "../chunks/D78o467u.js";
+import {
+  t as F
+} from "../chunks/BH5PwBe6.js";
+import {
+  t as I
+} from "../chunks/Ciw1Ob9X.js";
+import {
+  c as xe,
+  l as Se,
+  t as Ce
 } from "../chunks/BaE5pl88.js";
 import {
-  B as Ee,
-  Ct as De,
-  Et as F,
-  Kt as I,
-  L as Oe,
-  Lt as ke,
-  Ot as L,
-  St as Ae,
-  U as je,
-  t as R,
-  z as Me
-} from "../chunks/BnjHj_Uq.js";
+  B as we,
+  Ct as Te,
+  Et as L,
+  Kt as R,
+  L as Ee,
+  Lt as De,
+  Ot as z,
+  St as Oe,
+  U as ke,
+  t as B,
+  z as Ae
+} from "../chunks/CY4xnHE6.js";
+import "../chunks/BjgVV1ld.js";
 import {
-  t as Ne
-} from "../chunks/sWJyHbtN.js";
+  t as je
+} from "../chunks/BIzH3Tzj.js";
 import {
-  i as Pe,
-  n as Fe,
-  o as Ie,
-  r as Le,
-  s as Re,
-  t as ze
+  i as Me,
+  n as Ne,
+  o as Pe,
+  r as Fe,
+  s as Ie,
+  t as Le
 } from "../chunks/BGL3fwXZ.js";
 import {
-  r as Be
+  r as Re
 } from "../chunks/DCEagYC0.js";
 import {
-  n as Ve
-} from "../chunks/DZLuR_KQ.js";
+  n as ze
+} from "../chunks/CfC1mGNM.js";
 import {
-  t as z
+  t as V
 } from "../chunks/BOqdYZcs.js";
 import {
-  t as B
+  t as H
 } from "../chunks/dV_hY48k.js";
 import {
-  n as He,
+  n as Be,
+  t as Ve
+} from "../chunks/B2UEeWQM.js";
+import {
+  t as He
+} from "../chunks/CsEeqJN4.js";
+import {
   t as Ue
-} from "../chunks/DhEVknSh.js";
+} from "../chunks/BV6oS6z_.js";
 import {
   t as We
-} from "../chunks/ClHM4bYQ.js";
+} from "../chunks/BZkgvv2P.js";
 import {
   t as Ge
-} from "../chunks/Rm6lX5V2.js";
+} from "../chunks/DHpM8O5j.js";
 import {
-  t as Ke
-} from "../chunks/C3rlv7X-.js";
-import {
+  r as Ke,
   t as qe
-} from "../chunks/LGZgRSW7.js";
-import {
-  r as Je,
-  t as Ye
 } from "../chunks/CiCiXHZE.js";
 import {
+  t as Je
+} from "../chunks/DpuX8FH4.js";
+import {
+  t as Ye
+} from "../chunks/DnSXx2UF.js";
+import {
   t as Xe
-} from "../chunks/xwwEkz6d.js";
+} from "../chunks/Fs-eSGJB.js";
 import {
-  t as Ze
-} from "../chunks/C3yRBzx1.js";
-import {
-  t as Qe
-} from "../chunks/CBwXbR6j.js";
-import {
-  i as $e,
-  n as et,
-  r as tt
+  i as Ze,
+  n as Qe,
+  r as $e
 } from "../chunks/C0w5mCbf.js";
 import {
-  n as nt
+  n as et
 } from "../chunks/NkRs5mto.js";
 import {
-  t as rt
+  t as tt
+} from "../chunks/CQ6b2LTb.js";
+import {
+  t as nt
 } from "../chunks/CuYwBRKD.js";
 import {
-  n as it,
-  t as at
+  n as rt,
+  t as it
 } from "../chunks/Db0yzbxn.js";
 import {
-  t as ot
+  t as at
 } from "../chunks/1Bw-iJxj.js";
 import {
-  t as st
+  t as ot
 } from "../chunks/DkOpTL09.js";
 import {
-  t as ct
+  t as st
 } from "../chunks/1N5tzdSR.js";
 import {
-  i as V,
-  n as lt,
-  r as ut
-} from "../chunks/Bgf0RcOP.js";
+  i as U,
+  n as ct,
+  r as lt
+} from "../chunks/B6fMFKUW.js";
 import {
-  n as dt
-} from "../chunks/XAqjH66o.js";
+  n as ut
+} from "../chunks/BE3sodGF.js";
 import {
-  t as H
+  t as W
 } from "../chunks/QPqmXuVP.js";
 import {
-  n as ft
+  n as dt
 } from "../chunks/PRG18HG6.js";
 import {
-  o as pt
-} from "../chunks/CFG8g8HN.js";
+  o as ft
+} from "../chunks/CYccTLsP.js";
 import {
-  a as mt,
-  i as ht,
-  n as gt,
-  r as _t,
+  a as pt,
+  i as mt,
+  n as ht,
+  r as gt,
+  t as _t
+} from "../chunks/Ch_E3y4B.js";
+import {
   t as vt
-} from "../chunks/BEp5i2VD.js";
-import {
-  t as yt
 } from "../chunks/BxKcaKQX.js";
 import {
-  n as bt,
-  t as xt
-} from "../chunks/CLXl3fAG.js";
-import "../chunks/coA16a6O.js";
+  n as yt,
+  t as bt
+} from "../chunks/C7pTynDD.js";
+import "../chunks/CtRbucKA.js";
 import {
-  i as St,
-  t as Ct
-} from "../chunks/DziTBZHf.js";
+  i as xt,
+  t as St
+} from "../chunks/DEEec8dD.js";
+import {
+  a as Ct
+} from "../chunks/DnfKhGzN.js";
 import {
   i as wt,
   r as Tt,
   t as Et
-} from "../chunks/CsA4lCvY.js";
+} from "../chunks/CSWYlzsV.js";
 import {
   t as Dt
 } from "../chunks/Bsu_0J3u.js";
@@ -219,63 +226,63 @@ import {
   h as Ot,
   m as kt,
   y as At
-} from "../chunks/BFy3Tld5.js";
+} from "../chunks/Cohn-z0X.js";
 import {
   t as jt
-} from "../chunks/pmOt1KLq.js";
+} from "../chunks/Cwr2K5Jw.js";
 import {
   t as Mt
-} from "../chunks/C6rNQbEJ.js";
+} from "../chunks/L7EiJJDB.js";
 import {
   t as Nt
-} from "../chunks/_j-c1TfU.js";
+} from "../chunks/CBVqxXrO.js";
 import {
   n as Pt
-} from "../chunks/VesOOg7r.js";
+} from "../chunks/xAV6poyt.js";
 import {
   t as Ft
-} from "../chunks/BUQrcHb1.js";
+} from "../chunks/CPcSc9Ks.js";
 import {
   t as It
-} from "../chunks/qsN9pDPm.js";
+} from "../chunks/DW3QfrjO.js";
 import {
   t as Lt
-} from "../chunks/C2ZMXdqR.js";
+} from "../chunks/BAR_JZGv.js";
 import {
   t as Rt
-} from "../chunks/AjU4tQLM.js";
+} from "../chunks/0GnMoK72.js";
 import {
   a as zt,
   c as Bt,
   s as Vt
-} from "../chunks/Dvt1G2aQ.js";
+} from "../chunks/BOj7PMgz.js";
 import {
   t as Ht
-} from "../chunks/BK2XTBR9.js";
+} from "../chunks/BD032KW6.js";
 import {
   t as Ut
-} from "../chunks/8ZQe8cHO.js";
+} from "../chunks/C0i0NJSV.js";
 import {
   t as Wt
-} from "../chunks/D3XKaK5B.js";
+} from "../chunks/DkhxaLmi.js";
 import {
   t as Gt
-} from "../chunks/BsQTPQJa.js";
+} from "../chunks/L_mrGXXd.js";
 import {
   t as Kt
 } from "../chunks/C1LMBjzZ.js";
 import {
   t as qt
-} from "../chunks/DnLOLVZK.js";
-var Jt = T(`<div class="absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-md sm:-translate-x-1/2"><section class="pixel-panel rounded-t-box bg-base-100 border-base-300 sm:rounded-b-box pb-safe w-full border-t px-3 pt-3 sm:mb-3 sm:shadow-xl"><p class="font-medium"><!> </p> <p class="text-base-content/60 mt-1 text-sm"> </p> <div class="flex flex-wrap justify-end gap-2 py-3"><button type="button" class="btn btn-ghost min-h-11"> </button> <button type="button" class="btn btn-primary min-h-11"> </button></div></section></div>`);
+} from "../chunks/D_wZqJXe.js";
+var Jt = E(`<div class="absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-md sm:-translate-x-1/2"><section class="pixel-panel rounded-t-box bg-base-100 border-base-300 sm:rounded-b-box pb-safe w-full border-t px-3 pt-3 sm:mb-3 sm:shadow-xl"><p class="font-medium"><!> </p> <p class="text-base-content/60 mt-1 text-sm"> </p> <div class="flex flex-wrap justify-end gap-2 py-3"><button type="button" class="btn btn-ghost min-h-11"> </button> <button type="button" class="btn btn-primary min-h-11"> </button></div></section></div>`);
 
 function Yt(n, r) {
-  pe(r, !0);
+  de(r, !0);
   var a = Jt(),
     o = e(a),
     s = e(o),
     c = e(s);
-  Ze(c, {
+  Ye(c, {
     "aria-hidden": `true`,
     class: `mr-1 inline size-4`
   });
@@ -292,37 +299,37 @@ function Yt(n, r) {
     v = e(_, !0);
   x(_), x(p), x(o), x(a), i((e, t, n, i, a) => {
     g(o, `aria-label`, e), m(l, t), m(f, n), m(ee, i), _.disabled = !r.selected, m(v, a)
-  }, [() => P.favorite_select_position(), () => P.favorite_select_position(), () => P.favorite_select_position_hint(), () => P.cancel(), () => P.confirm()]), D(`click`, h, function(...e) {
+  }, [() => I.favorite_select_position(), () => I.favorite_select_position(), () => I.favorite_select_position_hint(), () => I.cancel(), () => I.confirm()]), k(`click`, h, function(...e) {
     var t;
     (t = r.oncancel) == null || t.apply(this, e)
-  }), D(`click`, _, function(...e) {
+  }), k(`click`, _, function(...e) {
     var t;
     (t = r.onconfirm) == null || t.apply(this, e)
-  }), t(3, o, () => Je, () => ({
+  }), t(3, o, () => Ke, () => ({
     duration: 100
-  })), S(n, a), ne()
+  })), C(n, a), S()
 }
-le([`click`]);
+ce([`click`]);
 
 function Xt(e, t) {
-  pe(t, !0);
+  de(t, !0);
   let n = l(null),
     r = l(0),
     i = ``;
-  A(() => {
-    let e = M.url.hash,
-      a = $e(e),
+  M(() => {
+    let e = P.url.hash,
+      a = Ze(e),
       s = t.signedIn;
     if (t.loading) return;
-    let c = E(r);
+    let c = D(r);
     b(() => {
-      let r = a && (tt(a) && !s ? `login` : a.panel),
+      let r = a && ($e(a) && !s ? `login` : a.panel),
         l = `${e}:${r}:${c}`;
-      i !== l && (i = l, E(n) && E(n).panel !== r && t.handlers[E(n).panel].hide(), o(n, a && r ? {
+      i !== l && (i = l, D(n) && D(n).panel !== r && t.handlers[D(n).panel].hide(), o(n, a && r ? {
         hash: e,
         panel: r
-      } : null, !0), nt.request = a && r === a.panel ? {
-        path: et(a),
+      } : null, !0), et.request = a && r === a.panel ? {
+        path: Qe(a),
         text: a.text,
         occurrence: a.occurrence,
         ...a.period ? {
@@ -336,17 +343,17 @@ function Xt(e, t) {
         } : {}
       } : null, a && r && t.handlers[r].show(a))
     })
-  }), A(() => {
-    let e = E(n);
+  }), M(() => {
+    let e = D(n);
     !e || t.handlers[e.panel].isOpen() || b(() => {
-      o(n, null), nt.request = null, M.url.hash === e.hash && _e(ve(M.url.search ? `/?${M.url.search.slice(1)}` : `/`), {
+      o(n, null), et.request = null, P.url.hash === e.hash && he(ge(P.url.search ? `/?${P.url.search.slice(1)}` : `/`), {
         replaceState: !0,
         noScroll: !0,
         keepFocus: !0,
-        state: M.state
+        state: P.state
       })
     })
-  }), de(() => {
+  }), O(() => {
     let e = e => {
       if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       let t = e.target instanceof Element ? e.target.closest(`a`) : null;
@@ -357,23 +364,23 @@ function Xt(e, t) {
       } catch {
         return
       }
-      n.origin !== M.url.origin || n.pathname !== M.url.pathname || n.search !== M.url.search || !$e(n.hash) || (e.preventDefault(), n.hash === M.url.hash ? h(r) : _e(ve(n.search ? `/?${n.search.slice(1)}${n.hash}` : `/#${n.hash.slice(1)}`), {
+      n.origin !== P.url.origin || n.pathname !== P.url.pathname || n.search !== P.url.search || !Ze(n.hash) || (e.preventDefault(), n.hash === P.url.hash ? h(r) : he(ge(n.search ? `/?${n.search.slice(1)}${n.hash}` : `/#${n.hash.slice(1)}`), {
         noScroll: !0,
         keepFocus: !0,
-        state: M.state
+        state: P.state
       }))
     };
     return document.addEventListener(`click`, e, !0), () => {
-      document.removeEventListener(`click`, e, !0), nt.request = null
+      document.removeEventListener(`click`, e, !0), et.request = null
     }
-  }), ne()
+  }), S()
 }
 var Zt = new Set([`$$slots`, `$$events`, `$$legacy`, `onclick`, `class`, `maxWidth`]),
-  Qt = T(`<button><span class="what-is-wplace-globe grid size-6 shrink-0 place-items-center sm:size-7 svelte-j5xu50"><!></span> <span class="min-w-0 truncate svelte-j5xu50"> </span></button>`);
+  Qt = E(`<button><span class="what-is-wplace-globe grid size-6 shrink-0 place-items-center sm:size-7 svelte-j5xu50"><!></span> <span class="min-w-0 truncate svelte-j5xu50"> </span></button>`);
 
 function $t(t, n) {
-  pe(n, !0);
-  let o = ce(n, Zt);
+  de(n, !0);
+  let o = se(n, Zt);
 
   function s(e) {
     var t;
@@ -395,7 +402,7 @@ function $t(t, n) {
   var c = Qt(),
     l = e => {
       var t;
-      dt(`heavy`), (t = n.onclick) == null || t.call(n, e)
+      ut(`heavy`), (t = n.onclick) == null || t.call(n, e)
     };
   r(c, () => ({
     type: `button`,
@@ -409,14 +416,14 @@ function $t(t, n) {
   }), void 0, void 0, void 0, `svelte-j5xu50`);
   var u = e(c),
     f = e(u);
-  H(f, {
+  W(f, {
     class: `size-full`
   }), x(u);
   var p = d(u, 2),
     h = e(p, !0);
-  x(p), a(p, () => e => (P.what_is_wplace(), s(e))), x(c), i(e => m(h, e), [() => P.what_is_wplace()]), S(t, c), ne()
+  x(p), a(p, () => e => (I.what_is_wplace(), s(e))), x(c), i(e => m(h, e), [() => I.what_is_wplace()]), C(t, c), S()
 }
-var en = C(yt(), 1),
+var en = w(vt(), 1),
   tn = `
 // The repeated image coordinate needs enough precision to address every annotation pixel.
 // mediump produces visible sampling artifacts on GPUs that implement it with a 10-bit mantissa.
@@ -505,17 +512,17 @@ void main() {
   sn = 16,
   cn = Float32Array.BYTES_PER_ELEMENT,
   ln = 2,
-  un = 0,
-  U = 2,
+  G = 0,
+  un = 2,
   dn = 4,
   fn = 6,
-  pn = fn * cn,
-  W = un * cn,
-  mn = U * cn,
-  hn = dn * cn,
-  G = class {
+  K = fn * cn,
+  pn = G * cn,
+  mn = un * cn,
+  q = dn * cn,
+  hn = class {
     constructor(e, t, n, r) {
-      k(this, `id`, void 0), k(this, `map`, void 0), k(this, `image`, void 0), k(this, `canvasSize`, void 0), k(this, `type`, `custom`), k(this, `renderingMode`, `2d`), k(this, `tiles`, new Map), k(this, `gl`, void 0), k(this, `program`, void 0), k(this, `imageTexture`, void 0), k(this, `translatedMatrix`, new Float32Array(16)), k(this, `positionLocation`, -1), k(this, `patchCoordinateLocation`, -1), k(this, `maskOriginLocation`, -1), k(this, `uniforms`, void 0), k(this, `opacity`, .8), k(this, `listeningForStyleChanges`, !1), k(this, `handleStyleLoad`, () => {
+      j(this, `id`, void 0), j(this, `map`, void 0), j(this, `image`, void 0), j(this, `canvasSize`, void 0), j(this, `type`, `custom`), j(this, `renderingMode`, `2d`), j(this, `tiles`, new Map), j(this, `gl`, void 0), j(this, `program`, void 0), j(this, `imageTexture`, void 0), j(this, `translatedMatrix`, new Float32Array(16)), j(this, `positionLocation`, -1), j(this, `patchCoordinateLocation`, -1), j(this, `maskOriginLocation`, -1), j(this, `uniforms`, void 0), j(this, `opacity`, .8), j(this, `listeningForStyleChanges`, !1), j(this, `handleStyleLoad`, () => {
         this.tiles.size > 0 && this.ensureAdded()
       }), this.id = e, this.map = t, this.image = n, this.canvasSize = r
     }
@@ -566,7 +573,7 @@ void main() {
         worldSize: n
       } = this.map.transform, [r, i] = this.getRasterAlignmentOffset(n);
       e.uniform1f(this.uniforms.worldSize, n), e.uniform1f(this.uniforms.canvasSize, this.canvasSize), e.uniform1f(this.uniforms.opacity, this.opacity), e.uniform1i(this.uniforms.mask, 0), e.uniform1i(this.uniforms.image, 1), e.activeTexture(e.TEXTURE1), e.bindTexture(e.TEXTURE_2D, this.imageTexture), this.positionLocation >= 0 && e.enableVertexAttribArray(this.positionLocation), this.patchCoordinateLocation >= 0 && e.enableVertexAttribArray(this.patchCoordinateLocation), this.maskOriginLocation >= 0 && e.enableVertexAttribArray(this.maskOriginLocation), e.enable(e.BLEND), e.blendFunc(e.ONE, e.ONE_MINUS_SRC_ALPHA), e.disable(e.DEPTH_TEST), e.disable(e.CULL_FACE), e.disable(e.STENCIL_TEST);
-      for (let a of this.tiles.values()) this.prepareTileVertexBuffer(e, a), a.vertexBuffer && (e.bindBuffer(e.ARRAY_BUFFER, a.vertexBuffer), this.positionLocation >= 0 && e.vertexAttribPointer(this.positionLocation, ln, e.FLOAT, !1, pn, W), this.patchCoordinateLocation >= 0 && e.vertexAttribPointer(this.patchCoordinateLocation, ln, e.FLOAT, !1, pn, mn), this.maskOriginLocation >= 0 && e.vertexAttribPointer(this.maskOriginLocation, ln, e.FLOAT, !1, pn, hn), this.translateMatrix(t, a.origin[0] * n + r, a.origin[1] * n + i), e.uniformMatrix4fv(this.uniforms.matrix, !1, this.translatedMatrix), this.prepareTileTexture(e, a), e.activeTexture(e.TEXTURE0), e.bindTexture(e.TEXTURE_2D, a.texture ?? null), e.drawArrays(e.TRIANGLES, 0, a.vertices.length / fn))
+      for (let a of this.tiles.values()) this.prepareTileVertexBuffer(e, a), a.vertexBuffer && (e.bindBuffer(e.ARRAY_BUFFER, a.vertexBuffer), this.positionLocation >= 0 && e.vertexAttribPointer(this.positionLocation, ln, e.FLOAT, !1, K, pn), this.patchCoordinateLocation >= 0 && e.vertexAttribPointer(this.patchCoordinateLocation, ln, e.FLOAT, !1, K, mn), this.maskOriginLocation >= 0 && e.vertexAttribPointer(this.maskOriginLocation, ln, e.FLOAT, !1, K, q), this.translateMatrix(t, a.origin[0] * n + r, a.origin[1] * n + i), e.uniformMatrix4fv(this.uniforms.matrix, !1, this.translatedMatrix), this.prepareTileTexture(e, a), e.activeTexture(e.TEXTURE0), e.bindTexture(e.TEXTURE_2D, a.texture ?? null), e.drawArrays(e.TRIANGLES, 0, a.vertices.length / fn))
     }
     onRemove(e, t) {
       for (let e of this.tiles.values()) e.texture && (t.deleteTexture(e.texture), e.texture = void 0), e.vertexBuffer && (t.deleteBuffer(e.vertexBuffer), e.vertexBuffer = void 0), e.dirty = !0;
@@ -675,9 +682,9 @@ function yn(e, t, n) {
 }
 var bn = class {
     constructor(e) {
-      k(this, `input`, void 0), k(this, `gm`, void 0), k(this, `markers`, new Map), k(this, `canvases`, new Map), k(this, `canvasSize`, void 0), k(this, `annotationLayer`, void 0), this.input = e, this.gm = new vt(this.input.tileSize);
-      let t = K(e.img);
-      this.canvasSize = Math.ceil(2e3 / t), this.annotationLayer = new G(`${e.id}-annotations`, e.map, e.img, this.canvasSize)
+      j(this, `input`, void 0), j(this, `gm`, void 0), j(this, `markers`, new Map), j(this, `canvases`, new Map), j(this, `canvasSize`, void 0), j(this, `annotationLayer`, void 0), this.input = e, this.gm = new _t(this.input.tileSize);
+      let t = xn(e.img);
+      this.canvasSize = Math.ceil(2e3 / t), this.annotationLayer = new hn(`${e.id}-annotations`, e.map, e.img, this.canvasSize)
     }
     place([e, t]) {
       let [n, r] = this.gm.latLonToPixelsFloor(e, t, this.input.zoom);
@@ -853,10 +860,10 @@ var bn = class {
         s = a + this.canvasSize - 1,
         c = this.gm.pixelsToLatLon(i, s + 1, this.input.zoom),
         l = this.gm.pixelsToLatLon(o + 1, a, this.input.zoom);
-      return r = new xn({
+      return r = new J({
         id: `${this.input.id}-${e}`,
         canvasSize: this.canvasSize,
-        coordinates: gt({
+        coordinates: ht({
           min: c,
           max: l
         }),
@@ -864,9 +871,9 @@ var bn = class {
       }), r.addTo(), this.canvases.set(e, r), r
     }
   },
-  xn = class {
+  J = class {
     constructor(e) {
-      k(this, `input`, void 0), k(this, `annotations`, void 0), k(this, `annotationCount`, 0), this.input = e, this.annotations = new Uint8Array(this.input.canvasSize * this.input.canvasSize)
+      j(this, `input`, void 0), j(this, `annotations`, void 0), j(this, `annotationCount`, 0), this.input = e, this.annotations = new Uint8Array(this.input.canvasSize * this.input.canvasSize)
     }
     place(e, t) {
       let n = this.getPixelIndex(e, t);
@@ -947,12 +954,12 @@ var bn = class {
     }
   };
 
-function K(e) {
+function xn(e) {
   return Math.max(e.naturalWidth, e.naturalHeight)
 }
 
 function Sn(e, t) {
-  pe(t, !0);
+  de(t, !0);
   let r = `hotspots-source`,
     i = `hotspots-layer`,
     a = `hotspots-halo`;
@@ -962,7 +969,7 @@ function Sn(e, t) {
   }
 
   function s(e, t) {
-    let n = N.current || 1,
+    let n = F.current || 1,
       r = document.createElement(`canvas`);
     r.width = e * n, r.height = e * n;
     let i = r.getContext(`2d`);
@@ -1011,9 +1018,9 @@ function Sn(e, t) {
       filter: [`has`, `point_count`],
       paint: {
         "circle-color": `#f97316`,
-        "circle-opacity": E(p),
+        "circle-opacity": D(p),
         "circle-stroke-color": `#f97316`,
-        "circle-stroke-opacity": E(m),
+        "circle-stroke-opacity": D(m),
         "circle-stroke-width": 1.5,
         "circle-radius": [`step`, [`get`, `point_count`], 0, 3, 25, 6, 30, 9, 40]
       }
@@ -1029,7 +1036,7 @@ function Sn(e, t) {
         "icon-allow-overlap": !0
       },
       paint: {
-        "icon-opacity": E(f)
+        "icon-opacity": D(f)
       }
     })
   }
@@ -1055,18 +1062,18 @@ function Sn(e, t) {
     var e;
     c(), l(), (e = t.map.getSource(r)) == null || e.setData(u(t.hotspots))
   }
-  A(() => {
+  M(() => {
     var e;
     let n = u(t.hotspots);
     (e = t.map.getSource(r)) == null || e.setData(n)
   });
   let f = n(() => +(t.zoom < t.tileZoomThreshold)),
-    p = n(() => E(f) * .12),
-    m = n(() => E(f) * .25);
-  A(() => {
-    let e = E(f),
+    p = n(() => D(f) * .12),
+    m = n(() => D(f) * .25);
+  M(() => {
+    let e = D(f),
       n = e > 0 ? `visible` : `none`;
-    t.map.getLayer(i) && (t.map.setPaintProperty(i, `icon-opacity`, e), t.map.setLayoutProperty(i, `visibility`, n)), t.map.getLayer(a) && (t.map.setPaintProperty(a, `circle-opacity`, E(p)), t.map.setPaintProperty(a, `circle-stroke-opacity`, E(m)), t.map.setLayoutProperty(a, `visibility`, n))
+    t.map.getLayer(i) && (t.map.setPaintProperty(i, `icon-opacity`, e), t.map.setLayoutProperty(i, `visibility`, n)), t.map.getLayer(a) && (t.map.setPaintProperty(a, `circle-opacity`, D(p)), t.map.setPaintProperty(a, `circle-stroke-opacity`, D(m)), t.map.setLayoutProperty(a, `visibility`, n))
   });
 
   function h(e) {
@@ -1090,8 +1097,8 @@ function Sn(e, t) {
       t.onclick(e, n)
     }
   }
-  A(() => {
-    N.current;
+  M(() => {
+    F.current;
     let e = !0;
 
     function n() {
@@ -1111,55 +1118,95 @@ function Sn(e, t) {
     return n(), document.fonts.load(`bold 12px sans-serif`, `0123456789+`).then(n, () => {}), () => {
       e = !1
     }
-  }), de(() => {
+  }), O(() => {
     d(), t.map.on(`style.load`, d), t.map.on(`click`, i, h), t.map.on(`mouseenter`, i, () => t.map.getCanvas().style.cursor = `var(--cursor-pointer)`), t.map.on(`mouseleave`, i, () => t.map.getCanvas().style.cursor = ``)
-  }), se(() => {
+  }), oe(() => {
     t.map.off(`style.load`, d), t.map.off(`click`, i, h), t.map.getLayer(a) && t.map.removeLayer(a), t.map.getLayer(i) && t.map.removeLayer(i), t.map.getSource(r) && t.map.removeSource(r);
     for (let e = 1; e <= 10; e++) t.map.hasImage(o(e)) && t.map.removeImage(o(e))
-  }), ne()
+  }), S()
 }
-var Cn = new Set([`$$slots`, `$$events`, `$$legacy`]),
-  wn = T(`<span aria-hidden="true"><span class="absolute inline-flex size-full animate-ping rounded-[var(--game-radius,9999px)] bg-red-400 opacity-75"></span> <span class="relative inline-flex size-2.5 rounded-[var(--game-radius,9999px)] bg-red-500"></span></span>`);
 
-function Tn(e, t) {
-  pe(t, !0), ce(t, Cn);
-  var n = wn();
-  i(() => u(n, 1, `flex size-2.5 ${t.class??``}`)), S(e, n), ne()
+function Cn(e, t) {
+  de(t, !0);
+  let n = l(void 0),
+    r;
+
+  function i() {
+    return r ?? (r = N(() => import(`../chunks/CdyGM9mV.js`).then(async e => (await e.mount(t.map, t.refreshPixelArt), o(n, e), e)), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]), import.meta.url).catch(e => {
+      throw r = void 0, e
+    })), r
+  }
+  async function a() {
+    try {
+      await (await i()).goHome()
+    } catch (e) {
+      console.error(`[album]`, e);
+      let t = e.message;
+      z.error(t === `event_not_started` ? I.christmas_album_not_started() : t === `event_over` ? I.christmas_album_over() : I.christmas_album_unavailable())
+    }
+  }
+  return M(() => {
+    var e;
+    return (e = D(n)) == null ? void 0 : e.setGame(t.busy, t.painting)
+  }), O(() => {
+    let e = () => {
+      Ct(t.map) && (t.map.off(`moveend`, e), i().catch(e => console.error(`[album]`, e)))
+    };
+    return t.map.on(`moveend`, e), e(), () => {
+      t.map.off(`moveend`, e), r == null || r.then(e => e.unmount())
+    }
+  }), S({
+    goHome: a
+  })
+}
+var wn = ue(`<svg class="size-5" aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges"><path fill="#171f48" d="M6 0h4v1h-4zM5 1h1v1h-1zM10 1h1v1h-1zM12 1h3v1h-3zM4 2h1v1h-1zM11 2h2v1h-2zM14 2h1v4h-1zM3 3h1v1h-1zM2 4h1v1h-1zM1 5h1v1h-1zM0 6h1v2h-1zM15 6h1v2h-1zM0 13h1v2h-1zM15 13h1v2h-1z"></path><path fill="#fffdf5" d="M6 1h4v1h-4zM5 2h1v1h-1zM10 2h1v1h-1zM4 3h1v1h-1zM11 3h1v1h-1zM3 4h1v1h-1zM12 4h1v1h-1zM2 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM14 6h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 11h1v1h-1zM13 11h1v1h-1zM2 13h3v2h-3zM11 13h3v2h-3zM1 14h1v1h-1zM5 14h6v1h-6zM14 14h1v1h-1z"></path><path fill="#91b3ce" d="M6 2h1v1h-1zM9 2h1v1h-1zM5 3h1v1h-1zM10 3h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM3 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM14 7h1v1h-1zM1 13h1v1h-1zM5 13h1v1h-1zM10 13h1v1h-1zM14 13h1v1h-1z"></path><path fill="#bd7752" d="M7 2h2v1h-2zM6 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM4 5h1v1h-1zM11 5h1v1h-1zM3 6h1v1h-1zM12 6h1v1h-1zM4 12h2v1h-2zM10 12h2v1h-2z"></path><path fill="#ef9558" d="M13 2h1v1h-1zM5 5h1v2h-1zM10 5h1v2h-1zM4 6h1v1h-1zM6 6h1v1h-1zM9 6h1v1h-1zM11 6h1v1h-1zM6 8h4v2h-4zM4 10h2v2h-2zM10 10h2v2h-2z"></path><path fill="#ef394f" d="M7 3h2v1h-2zM6 4h1v1h-1zM9 4h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM7 11h2v2h-2zM2 12h1v1h-1zM13 12h1v1h-1z"></path><path fill="#7a3f20" d="M12 3h1v1h-1zM13 4h1v1h-1zM2 7h12v1h-12zM6 10h4v1h-4zM6 11h1v3h-1zM9 11h1v3h-1z"></path><path fill="#65b65c" d="M7 4h2v2h-2z"></path><path fill="#9e2445" d="M6 5h1v1h-1zM9 5h1v1h-1zM7 6h2v1h-2zM7 13h2v1h-2z"></path><path fill="#450315" d="M1 8h1v5h-1zM3 8h1v5h-1zM12 8h1v5h-1zM14 8h1v5h-1z"></path><path fill="#ffce30" d="M4 8h2v2h-2zM10 8h2v2h-2z"></path><path fill="#000000" d="M0 15h16v1h-16z"></path></svg>`);
+
+function Tn(e) {
+  var t = wn();
+  C(e, t)
 }
 var En = new Set([`$$slots`, `$$events`, `$$legacy`]),
-  Dn = fe(`<svg><path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q146 0 255.5 91.5T872-559h-82q-19-73-68.5-130.5T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h80v120h-40L168-552q-3 18-5.5 36t-2.5 36q0 131 92 225t228 95v80Zm364-20L716-228q-21 12-45 20t-51 8q-75 0-127.5-52.5T440-380q0-75 52.5-127.5T620-560q75 0 127.5 52.5T800-380q0 27-8 51t-20 45l128 128-56 56ZM620-280q42 0 71-29t29-71q0-42-29-71t-71-29q-42 0-71 29t-29 71q0 42 29 71t71 29Z"></path></svg>`),
-  On = fe(`<svg><path d="M24 24H22V22H24V24ZM12 22H6V20H10V16H12V22ZM22 22H16V20H20V16H22V22ZM6 20H4V18H6V20ZM16 20H14V16H16V20ZM4 12H6V14H4V18H2V6H4V12ZM10 16H6V14H10V16ZM20 16H16V14H20V16ZM18 12H14V10H18V12ZM22 12H20V10H18V8H20V6H22V12ZM14 10H10V8H14V10ZM18 4H10V8H8V4H6V2H18V4ZM6 6H4V4H6V6ZM20 6H18V4H20V6Z"></path></svg>`);
+  Dn = E(`<span aria-hidden="true"><span class="absolute inline-flex size-full animate-ping rounded-[var(--game-radius,9999px)] bg-red-400 opacity-75"></span> <span class="relative inline-flex size-2.5 rounded-[var(--game-radius,9999px)] bg-red-500"></span></span>`);
 
-function kn(e, t) {
-  pe(t, !0);
-  let n = Se(),
-    i = ce(t, En);
-  var a = O(),
-    o = w(a),
+function On(e, t) {
+  de(t, !0), se(t, En);
+  var n = Dn();
+  i(() => u(n, 1, `flex size-2.5 ${t.class??``}`)), C(e, n), S()
+}
+var kn = new Set([`$$slots`, `$$events`, `$$legacy`]),
+  An = ue(`<svg><path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q146 0 255.5 91.5T872-559h-82q-19-73-68.5-130.5T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h80v120h-40L168-552q-3 18-5.5 36t-2.5 36q0 131 92 225t228 95v80Zm364-20L716-228q-21 12-45 20t-51 8q-75 0-127.5-52.5T440-380q0-75 52.5-127.5T620-560q75 0 127.5 52.5T800-380q0 27-8 51t-20 45l128 128-56 56ZM620-280q42 0 71-29t29-71q0-42-29-71t-71-29q-42 0-71 29t-29 71q0 42 29 71t71 29Z"></path></svg>`),
+  jn = ue(`<svg><path d="M24 24H22V22H24V24ZM12 22H6V20H10V16H12V22ZM22 22H16V20H20V16H22V22ZM6 20H4V18H6V20ZM16 20H14V16H16V20ZM4 12H6V14H4V18H2V6H4V12ZM10 16H6V14H10V16ZM20 16H16V14H20V16ZM18 12H14V10H18V12ZM22 12H20V10H18V8H20V6H22V12ZM14 10H10V8H14V10ZM18 4H10V8H8V4H6V2H18V4ZM6 6H4V4H6V6ZM20 6H18V4H20V6Z"></path></svg>`);
+
+function Mn(e, t) {
+  de(t, !0);
+  let n = be(),
+    i = se(t, kn);
+  var a = A(),
+    o = T(a),
     s = e => {
-      var t = Dn();
+      var t = An();
       r(t, () => ({
         xmlns: `http://www.w3.org/2000/svg`,
         viewBox: `0 -960 960 960`,
         fill: `currentColor`,
         ...i
-      })), S(e, t)
+      })), C(e, t)
     },
     c = e => {
-      var t = On();
+      var t = jn();
       r(t, () => ({
         xmlns: `http://www.w3.org/2000/svg`,
         viewBox: `0 0 24 24`,
         fill: `currentColor`,
         ...i
-      })), S(e, t)
+      })), C(e, t)
     };
   y(o, e => {
     n.standard ? e(s) : e(c, -1)
-  }), S(e, a), ne()
+  }), C(e, a), S()
 }
 
-function An(e) {
+function Nn(e) {
   let t = document.createElement(`img`);
   return t.src = e, new Promise((e, n) => {
     t.addEventListener(`load`, () => {
@@ -1170,28 +1217,28 @@ function An(e) {
   })
 }
 
-function jn(e) {
+function Pn(e) {
   let t = document.createElement(`canvas`);
   t.width = e.naturalWidth, t.height = e.naturalHeight;
   let n = t.getContext(`2d`);
   return n == null || n.drawImage(e, 0, 0), t
 }
 
-function Mn(e) {
+function Fn(e) {
   if (!e) return !1;
   let t = e instanceof Error ? e.message : String(e);
   return /webgl|webglcontextcreationerror|failed to initialize webgl/i.test(t)
 }
-var Nn = 100,
-  Pn = 15,
-  Fn = [
+var In = 100,
+  Ln = 15,
+  Rn = [
     [`move-up`, 0, -1],
     [`move-down`, 0, 1],
     [`move-left`, -1, 0],
     [`move-right`, 1, 0]
   ];
 
-function In(e) {
+function zn(e) {
   e.keyboard.disable();
   let t = e.getCanvasContainer(),
     n = n => {
@@ -1200,13 +1247,13 @@ function In(e) {
         i = e.getBearing(),
         a = 0,
         o = 0;
-      if (Ue.matches(n, `zoom-in`)) r = 1;
-      else if (Ue.matches(n, `zoom-out`)) r = -1;
-      else if (Ue.matches(n, `map.rotate-left`)) i -= Pn;
-      else if (Ue.matches(n, `map.rotate-right`)) i += Pn;
-      else if (Ue.matches(n, `map.reset-rotation`)) i = 0;
+      if (Ve.matches(n, `zoom-in`)) r = 1;
+      else if (Ve.matches(n, `zoom-out`)) r = -1;
+      else if (Ve.matches(n, `map.rotate-left`)) i -= Ln;
+      else if (Ve.matches(n, `map.rotate-right`)) i += Ln;
+      else if (Ve.matches(n, `map.reset-rotation`)) i = 0;
       else {
-        let e = Fn.find(([e]) => Ue.matches(n, e));
+        let e = Rn.find(([e]) => Ve.matches(n, e));
         if (!e) return;
         [, a, o] = e
       }
@@ -1216,7 +1263,7 @@ function In(e) {
         easing: e => e * (2 - e),
         zoom: e.getZoom() + r * (n.shiftKey ? 2 : 1),
         bearing: i,
-        offset: [-a * Nn, -o * Nn],
+        offset: [-a * In, -o * In],
         center: e.getCenter()
       }, {
         originalEvent: n
@@ -1224,120 +1271,121 @@ function In(e) {
     };
   t.addEventListener(`keydown`, n), qt(n)
 }
-var Ln = T(`<button aria-haspopup="dialog" class="btn btn-square relative shadow-md"><!> <!> <!></button>`),
-  Rn = T(`<meta name="color-scheme" content="light only"/> <!>`, 1),
-  zn = T(`<button type="button" aria-haspopup="dialog" class="btn btn-lg btn-square sm:btn-xl z-30 shadow-md"><!></button>`),
-  Bn = T(`<button type="button" aria-haspopup="dialog" class="btn btn-lg btn-square sm:btn-xl relative z-30 shadow-md"><!></button>`),
-  Vn = T(`<button class="btn btn-primary shadow-xl"> </button>`),
-  Hn = T(`<div class="absolute top-0 -left-2 -translate-x-full translate-y-1/2 select-none"><!></div>`),
-  Un = T(`<div class="relative z-50"><!> <!></div>`),
-  Wn = T(`<button aria-haspopup="dialog" class="btn btn-square shadow-md"><!></button> <button><!></button>`, 1),
-  Gn = T(`<!> <button aria-haspopup="dialog" class="btn btn-square relative shadow-md"><!></button> <button aria-haspopup="dialog" class="btn btn-square shadow-md"><!></button> <!>`, 1),
-  Kn = T(`<button><!></button> <!>`, 1),
-  qn = T(`<div class="flex flex-col items-center gap-[var(--game-control-gap,0.75rem)]"><!></div>`),
-  Jn = T(`<button aria-haspopup="dialog" class="btn btn-sm btn-circle"><!></button>`),
-  Yn = T(`<button class="btn btn-sm btn-circle"><!></button>`),
-  Xn = T(`<button><!></button>`),
-  Zn = T(`<div class="btn btn-sm btn-error w-max cursor-auto text-xs text-nowrap sm:text-base"><!> </div>`),
-  Qn = T(`<button class="btn btn-sm btn-warning w-max text-xs text-nowrap sm:text-base"> </button>`),
-  $n = T(`<button class="btn sm:btn-lg duration text-xs text-nowrap transition-opacity sm:text-base"><!> </button>`),
-  er = T(`<span></span>`),
-  tr = T(`<div class="game-floating-panel game-selected-panel absolute z-30"><div class="game-panel-surface bg-base-100 border-base-300 rounded-box w-full border pt-3 pb-1 shadow-xl"><!></div></div>`),
-  nr = T(`<div class="game-floating-panel game-paint-panel absolute z-50"><div class="paint-panel-shell game-panel-surface bg-base-100 border-base-300 rounded-box w-full border py-3 shadow-xl"><!></div></div>`),
-  rr = T(`<div class="pb-safe pointer-events-none absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-xl sm:-translate-x-1/2"><!></div>`),
-  ir = T(`<div class="absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-md sm:-translate-x-1/2"><div class="pixel-panel rounded-t-box bg-base-100 border-base-300 sm:rounded-b-box max-sm:pb-safe w-full border-t pt-2 sm:mb-3 sm:shadow-xl"><div class="px-3 pt-1 pb-2"><div class="flex items-center justify-between"><span><!> </span> <button class="btn btn-circle btn-sm"><!></button></div> <div class="mt-1 flex items-center justify-center gap-[var(--game-control-gap,1rem)]"><button class="btn btn-primary w-46"><!></button></div></div></div></div>`),
-  ar = T(`<div class="absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-md sm:-translate-x-1/2"><div class="pixel-panel rounded-t-box bg-base-100 border-base-300 sm:rounded-b-box w-full border-t pt-2 sm:mb-3 sm:shadow-xl"><div class="px-3 pt-1 pb-2"><div class="flex min-w-0 items-start justify-between gap-3"><div class="min-w-0"><p class="font-medium"><!> </p> <p class="text-base-content/55 mt-0.5 text-xs"> </p></div> <button class="btn btn-circle btn-sm shrink-0"><!></button></div> <div class="mt-2 flex items-center justify-center"><button class="btn btn-primary w-46"><!></button></div></div></div></div>`),
-  or = T(`<!> <!>   <div class="disable-pinch-zoom relative h-full overflow-hidden"><h1 class="sr-only"> </h1> <div id="map" class="h-screen w-screen cursor-default"></div> <!> <div><div><!> <!></div></div> <div><!> <div class="flex flex-col gap-1 max-sm:hidden"><button class="btn btn-sm btn-circle">+</button> <button class="btn btn-sm btn-circle">-</button></div> <!> <!> <!></div> <div><!> <!> <!> <!></div> <div><!></div> <div><!></div> <div><!></div>  <!> <!> <div class="sr-only focus-within:not-sr-only focus-within:fixed focus-within:inset-x-2 focus-within:top-2 focus-within:z-[1000000000] focus-within:flex focus-within:justify-center" data-sveltekit-preload-code="off" data-sveltekit-preload-data="off"><div class="bg-base-100 text-base-content rounded-box max-w-full px-4 py-1 shadow-lg"><!></div></div></div> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!>`, 1);
+var Bn = E(`<button aria-haspopup="dialog" class="btn btn-square relative shadow-md"><!> <!> <!></button>`),
+  Vn = E(`<meta name="color-scheme" content="light only"/> <!>`, 1),
+  Hn = E(`<button type="button" aria-haspopup="dialog" class="btn btn-lg btn-square sm:btn-xl z-30 shadow-md"><!></button>`),
+  Un = E(`<button type="button" aria-haspopup="dialog" class="btn btn-lg btn-square sm:btn-xl relative z-30 shadow-md"><!></button>`),
+  Wn = E(`<button class="btn btn-primary shadow-xl"> </button>`),
+  Gn = E(`<div class="absolute top-0 -left-2 -translate-x-full translate-y-1/2 select-none"><!></div>`),
+  Kn = E(`<div class="relative z-50"><!> <!></div>`),
+  qn = E(`<button aria-haspopup="dialog" class="btn btn-square shadow-md"><!></button> <button><!></button>`, 1),
+  Jn = E(`<!> <button aria-haspopup="dialog" class="btn btn-square relative shadow-md"><!></button> <button aria-haspopup="dialog" class="btn btn-square shadow-md"><!></button> <!>`, 1),
+  Yn = E(`<button><!></button> <!>`, 1),
+  Xn = E(`<div class="flex flex-col items-center gap-[var(--game-control-gap,0.75rem)]"><!></div>`),
+  Zn = E(`<button aria-haspopup="dialog" class="btn btn-sm btn-circle"><!></button>`),
+  Qn = E(`<button class="btn btn-sm btn-circle"><!></button>`),
+  $n = E(`<button><!></button>`),
+  er = E(`<button class="btn btn-sm btn-circle text-base"><!></button>`),
+  tr = E(`<div class="btn btn-sm btn-error w-max cursor-auto text-xs text-nowrap sm:text-base"><!> </div>`),
+  nr = E(`<button class="btn btn-sm btn-warning w-max text-xs text-nowrap sm:text-base"> </button>`),
+  rr = E(`<button class="btn sm:btn-lg duration text-xs text-nowrap transition-opacity sm:text-base"><!> </button>`),
+  ir = E(`<span></span>`),
+  ar = E(`<div class="game-floating-panel game-selected-panel absolute z-30"><div class="game-panel-surface bg-base-100 border-base-300 rounded-box w-full border pt-3 pb-1 shadow-xl"><!></div></div>`),
+  or = E(`<div class="game-floating-panel game-paint-panel absolute z-50"><div class="paint-panel-shell game-panel-surface bg-base-100 border-base-300 rounded-box w-full border py-3 shadow-xl"><!></div></div>`),
+  sr = E(`<div class="pb-safe pointer-events-none absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-xl sm:-translate-x-1/2"><!></div>`),
+  cr = E(`<div class="absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-md sm:-translate-x-1/2"><div class="pixel-panel rounded-t-box bg-base-100 border-base-300 sm:rounded-b-box max-sm:pb-safe w-full border-t pt-2 sm:mb-3 sm:shadow-xl"><div class="px-3 pt-1 pb-2"><div class="flex items-center justify-between"><span><!> </span> <button class="btn btn-circle btn-sm"><!></button></div> <div class="mt-1 flex items-center justify-center gap-[var(--game-control-gap,1rem)]"><button class="btn btn-primary w-46"><!></button></div></div></div></div>`),
+  lr = E(`<div class="absolute bottom-0 left-0 z-50 w-full sm:left-1/2 sm:max-w-md sm:-translate-x-1/2"><div class="pixel-panel rounded-t-box bg-base-100 border-base-300 sm:rounded-b-box w-full border-t pt-2 sm:mb-3 sm:shadow-xl"><div class="px-3 pt-1 pb-2"><div class="flex min-w-0 items-start justify-between gap-3"><div class="min-w-0"><p class="font-medium"><!> </p> <p class="text-base-content/55 mt-0.5 text-xs"> </p></div> <button class="btn btn-circle btn-sm shrink-0"><!></button></div> <div class="mt-2 flex items-center justify-center"><button class="btn btn-primary w-46"><!></button></div></div></div></div>`),
+  ur = E(`<!> <!>   <div class="disable-pinch-zoom relative h-full overflow-hidden"><h1 class="sr-only"> </h1> <div id="map" class="h-screen w-screen cursor-default"></div> <!> <div><div><!> <!></div></div> <div><!> <div class="flex flex-col gap-1 max-sm:hidden"><button class="btn btn-sm btn-circle">+</button> <button class="btn btn-sm btn-circle">-</button></div> <!> <!> <!> <!></div> <div><!> <!> <!> <!></div> <div><!></div> <div><!></div> <div><!></div>  <!> <!> <div class="sr-only focus-within:not-sr-only focus-within:fixed focus-within:inset-x-2 focus-within:top-2 focus-within:z-[1000000000] focus-within:flex focus-within:justify-center" data-sveltekit-preload-code="off" data-sveltekit-preload-data="off"><div class="bg-base-100 text-base-content rounded-box max-w-full px-4 py-1 shadow-lg"><!></div></div></div> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!> <!>`, 1);
 
-function sr(r, h) {
-  pe(h, !0);
+function dr(r, h) {
+  de(h, !0);
   let ee = t => {
-      var r = O(),
-        s = w(r),
+      var r = A(),
+        s = T(r),
         c = t => {
-          let r = n(() => E(Zt) ? P.store_sale_label({
-            sale: E(Zt).title
-          }) : P.store());
-          var s = Ln(),
+          let r = n(() => D(Jt) ? I.store_sale_label({
+            sale: D(Jt).title
+          }) : I.store());
+          var s = Bn(),
             c = e(s);
           Ut(c, {
             class: `size-5`
           });
           var l = d(c, 2),
             u = e => {
-              at(e, {
+              it(e, {
                 get label() {
-                  return E(Zt).label
+                  return D(Jt).label
                 },
                 class: `absolute -top-2.5 -right-3`
               })
             };
           y(l, e => {
-            E(Zt) && e(u)
+            D(Jt) && e(u)
           });
           var f = d(l, 2),
             p = e => {
               {
-                let t = n(() => E(Zt) ? `-left-1` : `-right-1`);
-                Tn(e, {
+                let t = n(() => D(Jt) ? `-left-1` : `-right-1`);
+                On(e, {
                   get class() {
-                    return `absolute -top-1 ${E(t)??``}`
+                    return `absolute -top-1 ${D(t)??``}`
                   }
                 })
               }
             };
           y(f, e => {
-            F.data.storeHasNew && e(p)
-          }), x(s), a(s, () => B(E(r), {
+            L.data.storeHasNew && e(p)
+          }), x(s), a(s, () => H(D(r), {
             placement: `left`
           })), i(e => {
-            g(s, `aria-label`, e), g(s, `aria-expanded`, E(Z))
-          }, [() => E(Zt) ? F.data.storeHasNew ? P.store_sale_new_items_label({
-            sale: E(Zt).title
-          }) : E(r) : F.data.storeHasNew ? P.store_new_items() : P.store()]), D(`click`, s, () => {
+            g(s, `aria-label`, e), g(s, `aria-expanded`, D(Z))
+          }, [() => D(Jt) ? L.data.storeHasNew ? I.store_sale_new_items_label({
+            sale: D(Jt).title
+          }) : D(r) : L.data.storeHasNew ? I.store_new_items() : I.store()]), k(`click`, s, () => {
             var e;
-            R.postTelemetry(`click_store`), o(Z, !0);
-            let t = (e = E(U)) == null ? void 0 : e.getCenter();
-            t && Re(t, E(W))
-          }), S(t, s)
+            B.postTelemetry(`click_store`), o(Z, !0);
+            let t = (e = D(G)) == null ? void 0 : e.getCenter();
+            t && Ie(t, D(K))
+          }), C(t, s)
         };
       y(s, e => {
-        F.data && e(c)
-      }), S(t, r)
+        L.data && e(c)
+      }), C(t, r)
     },
-    C = l(!1),
-    se = z(() => E(C)),
-    T = l(!1),
+    w = l(!1),
+    oe = V(() => D(w)),
+    E = l(!1),
+    se = l(void 0),
     ce = l(void 0),
-    le = l(void 0),
-    fe = l(!1),
-    k = l(``),
-    ve = `wplace_last_seen_event_notification_id`,
-    Se = n(() => Dt.filter(e => I.language === `pt` ? e.textPt : e.textEn).map(e => e.id)),
-    N = Ee,
-    et = Me,
-    tt = `map-load-status`,
-    nt = new vt(et),
-    dt = N - .4,
-    H = bt(M.url),
-    yt = H.season ?? Oe,
-    Jt = n(() => !!F.data),
-    Zt = n(() => F.data ? Ot(At.saleSummary(F.data)) : null);
-  A(() => {
-    if (!E(Jt)) return;
+    ue = l(!1),
+    j = l(``),
+    ge = `wplace_last_seen_event_notification_id`,
+    be = n(() => Dt.filter(e => R.language === `pt` ? e.textPt : e.textEn).map(e => e.id)),
+    F = we,
+    Qe = Ae,
+    $e = `map-load-status`,
+    et = new _t(Qe),
+    ut = F - .4,
+    W = yt(P.url),
+    vt = W.season ?? Ee,
+    Ct = n(() => !!L.data),
+    Jt = n(() => L.data ? Ot(At.saleSummary(L.data)) : null);
+  M(() => {
+    if (!D(Ct)) return;
     let e = !1,
       t;
-    return j(async () => {
+    return N(async () => {
       let {
         TWAServices: e
-      } = await import(`../chunks/yA5LpVuz.js`).then(e => e.i);
+      } = await import(`../chunks/dHTFgH3h.js`).then(e => e.i);
       return {
         TWAServices: e
       }
-    }, __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]), import.meta.url).then(async ({
+    }, __vite__mapDeps([19, 5, 9, 20, 3, 2, 4, 6, 7, 8, 10, 11, 12, 13, 21, 22, 23, 24, 25, 26]), import.meta.url).then(async ({
       TWAServices: e
     }) => (await e.loadMapSKUs().catch(() => void 0), kt({
-      iosShell: Ne.isIOSApp(),
+      iosShell: je.isIOSApp(),
       twa: e.isTWA()
     }))).then(n => {
       e || n !== `web` || (t = At.watch(`web`, {
@@ -1347,27 +1395,27 @@ function sr(r, h) {
       e = !0, t == null || t()
     }
   });
-  let Qt = l(0),
+  let Zt = l(0),
+    Qt = l(void 0),
     tn = l(void 0),
-    nn = l(void 0),
-    rn = l(8),
+    nn = l(8),
+    rn = l(void 0),
     an = l(void 0),
     on = l(void 0),
-    sn = l(void 0),
-    cn = l(!1),
-    ln = l(!1);
-  A(() => {
-    let e = E(an),
-      t = [E(on), E(sn)];
+    sn = l(!1),
+    cn = l(!1);
+  M(() => {
+    let e = D(rn),
+      t = [D(an), D(on)];
     if (!e) {
-      o(cn, !1), o(ln, !1);
+      o(sn, !1), o(cn, !1);
       return
     }
     let n = () => {
         let n = e.getBoundingClientRect();
         (e => {
-          var t = ue(e, 2);
-          o(cn, t[0], !0), o(ln, t[1], !0)
+          var t = le(e, 2);
+          o(sn, t[0], !0), o(cn, t[1], !0)
         })(t.map(e => {
           if (!e) return !1;
           let t = e.getBoundingClientRect();
@@ -1380,129 +1428,131 @@ function sr(r, h) {
     return window.addEventListener(`resize`, n), n(), () => {
       r.disconnect(), window.removeEventListener(`resize`, n)
     }
-  }), A(() => {
-    let e = E(tn),
-      t = E(nn);
+  }), M(() => {
+    let e = D(Qt),
+      t = D(tn);
     if (!e || !t) return;
     let n = () => {
         let n = e.getBoundingClientRect(),
           r = t.getBoundingClientRect(),
           i = n.width > 0 && n.height > 0 && r.width > 0 && r.right + 8 > n.left && r.left < n.right + 8;
-        o(rn, i ? n.height + 16 : 8, !0)
+        o(nn, i ? n.height + 16 : 8, !0)
       },
       r = new ResizeObserver(n);
     return r.observe(e), r.observe(t), window.addEventListener(`resize`, n), n(), () => {
       r.disconnect(), window.removeEventListener(`resize`, n)
     }
   });
-  let un = new Map,
-    U = l(void 0),
-    dn = l(!1),
-    fn = l(`loading`),
-    pn, W = l(14.5),
+  let ln = new Map,
+    G = l(void 0),
+    un = l(!1),
+    dn = l(`loading`),
+    fn, K = l(14.5),
+    pn = l(f([])),
     mn = l(f([])),
-    hn = l(f([])),
-    G = l(!1),
-    gn = n(() => {
+    q = l(!1),
+    hn = n(() => {
       var e;
-      return ((e = F.data) == null ? void 0 : e.id) === 401
+      return ((e = L.data) == null ? void 0 : e.id) === 401
     }),
-    _n = l(!1),
-    vn = Ve() || Ne.isIOSApp(),
-    yn = l(`select-pixel`),
-    xn = l(f(new Set)),
-    K = l(f(H.select && H.pos ? {
+    gn = l(!1),
+    _n = ze() || je.isIOSApp(),
+    vn = l(`select-pixel`),
+    yn = l(f(new Set)),
+    J = l(f(W.select && W.pos ? {
       name: `pixelSelected`,
-      latLon: [H.pos.lat, H.pos.lng]
+      latLon: [W.pos.lat, W.pos.lng]
     } : {
       name: `mainMenu`
     }));
 
-  function Cn(e) {
+  function xn(e) {
     return e.name === `paintingPixel`
   }
-  let wn = n(() => E(_n) || pt.placementSession || E(T) && Cn(E(K))),
-    En = n(() => E(C) || pt.placementSession || E(T)),
-    Dn = n(() => {
-      let e = F.charges;
-      if (!F.data || e === void 0) {
+  let wn = !!tt.PUBLIC_ALBUM_URL,
+    En = l(void 0),
+    Dn = n(() => D(gn) || ft.placementSession || D(E) && xn(D(J))),
+    kn = n(() => D(w) || ft.placementSession || D(E)),
+    An = n(() => {
+      let e = L.charges;
+      if (!L.data || e === void 0) {
         var t;
-        return (t = M.data.seo) == null ? void 0 : t.title
+        return (t = P.data.seo) == null ? void 0 : t.title
       }
-      let n = F.data.charges.infinite ? `∞` : `${Math.floor(e)} / ${F.data.charges.max}`;
-      return `${F.notificationCount?`(${F.notificationCount}) `:``}Wplace - ${n}`
+      let n = L.data.charges.infinite ? `∞` : `${Math.floor(e)} / ${L.data.charges.max}`;
+      return `${L.notificationCount?`(${L.notificationCount}) `:``}Wplace - ${n}`
     });
 
-  function On() {
-    if (Pr(), E(K).name === `pixelSelected`) {
+  function jn() {
+    if (Br(), D(J).name === `pixelSelected`) {
       var e;
-      (e = E(Y)) == null || e.clear(), o(K, {
+      (e = D(Y)) == null || e.clear(), o(J, {
         name: `mainMenu`
       }, !0);
       return
     }
-    if (E(K).name === `paintingPixel`) {
+    if (D(J).name === `paintingPixel`) {
       var t;
-      (t = E(Jr)) == null || t.clear(), o(K, {
+      (t = D(ei)) == null || t.clear(), o(J, {
         name: `mainMenu`
       }, !0)
     }
   }
 
-  function Nn() {
-    On(), o(T, !0), o(K, {
+  function In() {
+    jn(), o(E, !0), o(J, {
       name: `paintingPixel`
     }, !0)
   }
 
-  function Pn() {
-    o(T, !1), E(K).name === `paintingPixel` && (o(K, {
+  function Ln() {
+    o(E, !1), D(J).name === `paintingPixel` && (o(J, {
       name: `mainMenu`
-    }, !0), Pr())
+    }, !0), Br())
   }
 
-  function Fn() {
-    E(T) && Pn(), o(C, !1)
+  function Rn() {
+    D(E) && Ln(), o(w, !1)
   }
 
-  function sr() {
-    let e = localStorage.getItem(ve) ?? ``;
+  function dr() {
+    let e = localStorage.getItem(ge) ?? ``;
     return e ? new Set(e.split(`
 `).filter(Boolean)) : new Set
   }
 
-  function cr(e) {
-    localStorage.setItem(ve, Array.from(e).join(`
+  function fr(e) {
+    localStorage.setItem(ge, Array.from(e).join(`
 `))
   }
 
-  function lr() {
-    if (E(Se).length === 0) {
-      o(xn, new Set, !0);
+  function pr() {
+    if (D(be).length === 0) {
+      o(yn, new Set, !0);
       return
     }
-    o(xn, sr(), !0)
+    o(yn, dr(), !0)
   }
 
-  function ur(e) {
+  function mr(e) {
     if (!e) return;
-    let t = sr();
-    t.has(e) || (t.add(e), cr(t)), o(xn, t, !0)
+    let t = dr();
+    t.has(e) || (t.add(e), fr(t)), o(yn, t, !0)
   }
 
-  function dr(e) {
+  function hr(e) {
     var t;
-    (t = E(U)) == null || t.flyTo({
+    (t = D(G)) == null || t.flyTo({
       center: {
         lat: e.lat,
         lng: e.lng
       },
       zoom: e.zoom,
       duration: 1e3
-    }), Re({
+    }), Ie({
       lat: e.lat,
       lng: e.lng
-    }, e.zoom), Ie.push({
+    }, e.zoom), Pe.push({
       pos: {
         lat: e.lat,
         lng: e.lng
@@ -1511,64 +1561,64 @@ function sr(r, h) {
     })
   }
 
-  function fr() {
-    o(K, {
+  function gr() {
+    o(J, {
       name: `mainMenu`
-    }, !0), Pr(), E(T) && (o(T, !1), o(C, !1))
+    }, !0), Br(), D(E) && (o(E, !1), o(w, !1))
   }
-  A(() => {
-    E(T) && E(K).name !== `paintingPixel` && (o(T, !1), o(C, !1))
-  }), de(() => {
-    lr();
+  M(() => {
+    D(E) && D(J).name !== `paintingPixel` && (o(E, !1), o(w, !1))
+  }), O(() => {
+    pr();
     let e;
 
     function t() {
-      br || (e == null || e.abort(), e = new AbortController, o(fn, `loading`), L.dismiss(tt), Dr(e.signal).then(e => {
-        if (br) {
+      wr || (e == null || e.abort(), e = new AbortController, o(dn, `loading`), z.dismiss($e), jr(e.signal).then(e => {
+        if (wr) {
           e.remove();
           return
         }
-        o(W, e.getZoom(), !0), o(U, e), I.map = e, o(fn, `ready`), e.on(`mousemove`, r)
+        o(K, e.getZoom(), !0), o(G, e), R.map = e, o(dn, `ready`), e.on(`mousemove`, r)
       }).catch(e => {
-        xr(e) || br || (o(fn, `failed`), console.error(`Error setting up map:`, e), Mn(e) ? o(dn, !0) : Sr())
+        Tr(e) || wr || (o(dn, `failed`), console.error(`Error setting up map:`, e), Fn(e) ? o(un, !0) : Er())
       }))
     }
-    pn = t, t();
+    fn = t, t();
     let n = [0, 0];
 
     function r(e) {
-      if (E(U) && E(W) > N + 1) {
-        let [r, i] = ht(e.lngLat.lat, e.lngLat.lng), a = nt.latLonToPixels(r, i, N), o = Math.floor(a[0]), s = Math.floor(a[1]);
+      if (D(G) && D(K) > F + 1) {
+        let [r, i] = mt(e.lngLat.lat, e.lngLat.lng), a = et.latLonToPixels(r, i, F), o = Math.floor(a[0]), s = Math.floor(a[1]);
         if (n[0] !== o || n[1] !== s) {
           var t;
-          let e = nt.latLonToPixelBoundsLatLon(r, i, N),
-            a = gt(e, !0);
-          (t = E(U).getSource(J)) == null || t.setCoordinates(a), n = [o, s]
+          let e = et.latLonToPixelBoundsLatLon(r, i, F),
+            a = ht(e, !0);
+          (t = D(G).getSource(Fr)) == null || t.setCoordinates(a), n = [o, s]
         }
       }
     }
     return () => {
       var t, n;
-      br = !0, pn = void 0, e == null || e.abort(), (t = E(U)) == null || t.off(`mousemove`, r), (n = E(U)) == null || n.remove(), o(U, void 0), I.map = null, yr && clearTimeout(yr), Te().catch(e => console.warn(`[sw] message failed`, e))
+      wr = !0, fn = void 0, e == null || e.abort(), (t = D(G)) == null || t.off(`mousemove`, r), (n = D(G)) == null || n.remove(), o(G, void 0), R.map = null, Cr && clearTimeout(Cr), Ce().catch(e => console.warn(`[sw] message failed`, e))
     }
-  }), Be(() => [I.theme], () => {
-    E(U) && pr(E(U), I.theme)
+  }), Re(() => [R.theme], () => {
+    D(G) && _r(D(G), R.theme)
   });
 
-  function pr(e, t) {
-    e.setStyle(mr(t), {
-      transformStyle: (e, n) => (hr = t, e ? _r(e, n) : n)
+  function _r(e, t) {
+    e.setStyle(vr(t), {
+      transformStyle: (e, n) => (yr = t, e ? xr(e, n) : n)
     })
   }
 
-  function mr(e) {
-    return `${be}/styles/${e===`custom-winter`?`liberty`:`fiord`}`
+  function vr(e) {
+    return `${ve}/styles/${e===`custom-winter`?`liberty`:`fiord`}`
   }
-  let hr, gr = new Set;
+  let yr, br = new Set;
 
-  function _r(e, t) {
-    let n = new Set(Object.entries(e.sources).filter(([e, t]) => !gr.has(e) && t.type !== `canvas`).map(([e]) => e));
-    gr = new Set(Object.keys(t.sources));
+  function xr(e, t) {
+    let n = new Set(Object.entries(e.sources).filter(([e, t]) => !br.has(e) && t.type !== `canvas`).map(([e]) => e));
+    br = new Set(Object.keys(t.sources));
     let r = {
       ...t.sources
     };
@@ -1580,30 +1630,30 @@ function sr(r, h) {
     }
   }
 
-  function vr(e) {
-    gr.size || (gr = new Set(Object.keys(e.getStyle().sources))), hr === `custom-winter` && (e.setLayoutProperty(`poi_transit`, `visibility`, `none`), e.setLayoutProperty(`poi_r20`, `visibility`, `none`), e.setLayoutProperty(`poi_r7`, `visibility`, `none`), e.setLayoutProperty(`poi_r1`, `visibility`, `none`), e.setLayoutProperty(`building`, `visibility`, `none`), e.setLayoutProperty(`building-3d`, `visibility`, `none`), e.setLayoutProperty(`landuse_pitch`, `visibility`, `none`), e.setLayoutProperty(`landuse_hospital`, `visibility`, `none`), e.setLayoutProperty(`landuse_school`, `visibility`, `none`), e.setLayoutProperty(`landuse_residential`, `visibility`, `none`), e.setLayoutProperty(`waterway_tunnel`, `visibility`, `none`), e.setFilter(`water`, [`all`, [`!=`, `brunnel`, `tunnel`],
+  function Sr(e) {
+    br.size || (br = new Set(Object.keys(e.getStyle().sources))), yr === `custom-winter` && (e.setLayoutProperty(`poi_transit`, `visibility`, `none`), e.setLayoutProperty(`poi_r20`, `visibility`, `none`), e.setLayoutProperty(`poi_r7`, `visibility`, `none`), e.setLayoutProperty(`poi_r1`, `visibility`, `none`), e.setLayoutProperty(`building`, `visibility`, `none`), e.setLayoutProperty(`building-3d`, `visibility`, `none`), e.setLayoutProperty(`landuse_pitch`, `visibility`, `none`), e.setLayoutProperty(`landuse_hospital`, `visibility`, `none`), e.setLayoutProperty(`landuse_school`, `visibility`, `none`), e.setLayoutProperty(`landuse_residential`, `visibility`, `none`), e.setLayoutProperty(`waterway_tunnel`, `visibility`, `none`), e.setFilter(`water`, [`all`, [`!=`, `brunnel`, `tunnel`],
       [`!=`, `class`, `swimming_pool`]
-    ])), hr === `dark` && (e.moveLayer(`water`, `waterway`), e.moveLayer(`boundary_country_z0-4`, `water`), e.moveLayer(`boundary_country_z5-`, `water`), e.moveLayer(`boundary_state`, `water`)), kr(e), Nr(), Ir(e), hr !== I.theme && pr(e, I.theme)
+    ])), yr === `dark` && (e.moveLayer(`water`, `waterway`), e.moveLayer(`boundary_country_z0-4`, `water`), e.moveLayer(`boundary_country_z5-`, `water`), e.moveLayer(`boundary_state`, `water`)), Pr(e), zr(), Hr(e), yr !== R.theme && _r(e, R.theme)
   }
-  let yr, br = !1;
+  let Cr, wr = !1;
 
-  function xr(e) {
+  function Tr(e) {
     return e instanceof DOMException && e.name === `AbortError`
   }
 
-  function Sr() {
-    L.error(P.map_load_failed(), {
-      id: tt,
+  function Er() {
+    z.error(I.map_load_failed(), {
+      id: $e,
       duration: 8e3,
-      action: pn ? {
-        label: P.try_again(),
-        onClick: () => pn == null ? void 0 : pn()
+      action: fn ? {
+        label: I.try_again(),
+        onClick: () => fn == null ? void 0 : fn()
       } : void 0
     })
   }
 
-  function Cr(e) {
-    return F.loading ? new Promise(t => {
+  function Dr(e) {
+    return L.loading ? new Promise(t => {
       let n, r = !1,
         i = () => {
           r || (r = !0, clearTimeout(a), e.removeEventListener(`abort`, i), queueMicrotask(() => n == null ? void 0 : n()), t())
@@ -1611,26 +1661,26 @@ function sr(r, h) {
         a = setTimeout(i, 3e3);
       e.addEventListener(`abort`, i, {
         once: !0
-      }), n = he(() => {
-        A(() => {
-          F.loading || i()
+      }), n = pe(() => {
+        M(() => {
+          L.loading || i()
         })
       })
     }) : Promise.resolve()
   }
-  async function wr(e) {
-    return V.done || !V.introduces || H.pos || H.zoom !== void 0 || $e(M.url.hash) ? !1 : (await Cr(e), !V.done && !F.data)
+  async function Or(e) {
+    return U.done || !U.introduces || W.pos || W.zoom !== void 0 || Ze(P.url.hash) ? !1 : (await Dr(e), !U.done && !L.data)
   }
 
-  function Tr(e, t) {
+  function kr(e, t) {
     let n = setTimeout(() => {
-      e.off(`movestart`, r), !br && (e.flyTo({
+      e.off(`movestart`, r), !wr && (e.flyTo({
         center: t,
         zoom: t.zoom,
         speed: .9,
         curve: 1.6
-      }), V.opensAfterIntroTrip && e.once(`moveend`, () => setTimeout(Er, lt)))
-    }, ut);
+      }), U.opensAfterIntroTrip && e.once(`moveend`, () => setTimeout(Ar, ct)))
+    }, lt);
 
     function r(t) {
       t.originalEvent && (clearTimeout(n), e.off(`movestart`, r))
@@ -1638,32 +1688,32 @@ function sr(r, h) {
     e.on(`movestart`, r)
   }
 
-  function Er() {
-    br || !E(zi) || V.autoOpened || E(K).name !== `mainMenu` || E(ba) || (Bi(), o(Ri, !0))
+  function Ar() {
+    wr || !D(Gi) || U.autoOpened || D(J).name !== `mainMenu` || D(Ea) || (Ki(), o(Wi, !0))
   }
-  async function Dr(e) {
+  async function jr(e) {
     let t, n;
-    if (H.pos) n = {
-      ...H.pos,
-      zoom: E(W)
+    if (W.pos) n = {
+      ...W.pos,
+      zoom: D(K)
     };
-    else if (await wr(e)) {
-      t = Fe();
+    else if (await Or(e)) {
+      t = Ne();
       let e = document.getElementById(`map`),
         r = Math.max(0, Math.log2(((e == null ? void 0 : e.clientWidth) ?? 512) / 512));
       n = {
         ...t,
         zoom: r
       }
-    } else n = await Le();
-    H.zoom !== void 0 && (n.zoom = H.zoom), Pe(n) || (n = {
+    } else n = await Fe();
+    W.zoom !== void 0 && (n.zoom = W.zoom), Me(n) || (n = {
       zoom: n.zoom,
-      ...ze.tokyo
+      ...Le.tokyo
     });
     let r = await new Promise((t, r) => {
-      hr = I.theme;
+      yr = R.theme;
       let i = new en.default.Map({
-        style: mr(hr),
+        style: vr(yr),
         center: n,
         zoom: n.zoom,
         container: `map`,
@@ -1673,7 +1723,7 @@ function sr(r, h) {
         maxPitch: 0,
         attributionControl: !1
       });
-      i.touchZoomRotate.disableRotation(), In(i);
+      i.touchZoomRotate.disableRotation(), zn(i);
       let a = !1,
         o;
 
@@ -1696,51 +1746,51 @@ function sr(r, h) {
         once: !0
       }), o = setTimeout(() => {
         c(Error(`Map style load timed out`))
-      }, 2e4), i.on(`style.load`, () => vr(i)), i.once(`style.load`, () => {
+      }, 2e4), i.on(`style.load`, () => Sr(i)), i.once(`style.load`, () => {
         a || (a = !0, s(), t(i))
       })
     });
-    if (br) return r;
-    let i = je.refreshIntervalMs;
+    if (wr) return r;
+    let i = ke.refreshIntervalMs;
 
     function a() {
-      if (br) return;
-      let e = E(W) > N + 1.5 ? i : 2.5 * i;
+      if (wr) return;
+      let e = D(K) > F + 1.5 ? i : 2.5 * i;
       try {
-        document.visibilityState === `visible` && Or(r)
+        r.isMoving() ? e = 500 : document.visibilityState === `visible` && Nr(r)
       } finally {
-        br || (yr = setTimeout(a, e))
+        wr || (Cr = setTimeout(a, e))
       }
     }
-    yr = setTimeout(a, i), t && Tr(r, t), r.on(`load`, () => {
+    Cr = setTimeout(a, i), t && kr(r, t), r.on(`load`, () => {
       requestAnimationFrame(() => r.resize())
     }), r.on(`load`, () => {
-      H.discordLinked && (L.success(P.discord_link_success()), M.url.searchParams.delete(`discord-linked`), _e(M.url.toString())), H.twitchMigration && (L.success(P.twich_migration_success()), M.url.searchParams.delete(`twitch-migration`), _e(M.url.toString())), H.error === `captcha` && (L.error(P.invalid_captcha(), {
+      W.discordLinked && (z.success(I.discord_link_success()), P.url.searchParams.delete(`discord-linked`), he(P.url.toString())), W.twitchMigration && (z.success(I.twich_migration_success()), P.url.searchParams.delete(`twitch-migration`), he(P.url.toString())), W.error === `captcha` && (z.error(I.invalid_captcha(), {
         duration: 5e3
-      }), o(X, !0), M.url.searchParams.delete(`error`), _e(M.url.toString()));
-      let e = H.error;
-      e && e !== `captcha` && e !== `unknown` && (L.error({
-        "login-denied": () => P.login_error_denied(),
-        "login-expired": () => P.login_error_expired(),
-        "login-failed": () => P.login_error_failed(),
-        "login-suspended": () => P.account_suspended_message(),
-        "login-email": () => P.login_error_email(),
-        "login-email-unverified": () => P.login_error_email_unverified(),
+      }), o(X, !0), P.url.searchParams.delete(`error`), he(P.url.toString()));
+      let e = W.error;
+      e && e !== `captcha` && e !== `unknown` && (z.error({
+        "login-denied": () => I.login_error_denied(),
+        "login-expired": () => I.login_error_expired(),
+        "login-failed": () => I.login_error_failed(),
+        "login-suspended": () => I.account_suspended_message(),
+        "login-email": () => I.login_error_email(),
+        "login-email-unverified": () => I.login_error_email_unverified(),
         "login-email-domain": () => {
-          let e = H.errorDomain;
-          return e ? P.login_error_email_domain({
+          let e = W.errorDomain;
+          return e ? I.login_error_email_domain({
             domain: e
-          }) : P.login_error_email()
+          }) : I.login_error_email()
         }
       } [e](), {
         duration: 8e3
-      }), (e === `login-expired` || e === `login-failed`) && o(X, !0), M.url.searchParams.delete(`error`), M.url.searchParams.delete(`domain`), _e(M.url.toString())), H.store && (I.dropletsDialogOpen = !0, M.url.searchParams.delete(`store`), _e(M.url.toString()))
+      }), (e === `login-expired` || e === `login-failed`) && o(X, !0), P.url.searchParams.delete(`error`), P.url.searchParams.delete(`domain`), he(P.url.toString())), W.store && (R.dropletsDialogOpen = !0, P.url.searchParams.delete(`store`), he(P.url.toString()))
     });
-    let s = E(W);
+    let s = D(K);
     r.on(`zoom`, () => {
-      o(W, r.getZoom(), !0);
-      let e = Tt(E(W), 1);
-      e != s && (E(Kr) && E(Kr).setOpacity(qr(s)), s = e)
+      o(K, r.getZoom(), !0);
+      let e = Tt(D(K), 1);
+      e != s && (D(Qr) && D(Qr).setOpacity($r(s)), s = e)
     });
     let c = `default`;
     return r.on(`dragstart`, () => {
@@ -1749,113 +1799,114 @@ function sr(r, h) {
     }), r.on(`dragend`, () => {
       r.getCanvas().style.cursor = c
     }), r.on(`mouseout`, () => {
-      Pr()
+      Br()
     }), r.on(`click`, async e => {
-      if (E(K).name === `mainMenu` && E(zi) && V.opensOnMapClick && !V.autoOpened) {
-        Bi();
+      if (D(J).name === `mainMenu` && D(Gi) && U.opensOnMapClick && !U.autoOpened) {
+        Ki();
         return
       }
-      if ((E(K).name === `mainMenu` || E(K).name === `pixelSelected`) && r.getLayer(`hotspots-layer`) && r.queryRenderedFeatures(e.point, {
+      if ((D(J).name === `mainMenu` || D(J).name === `pixelSelected`) && r.getLayer(`hotspots-layer`) && r.queryRenderedFeatures(e.point, {
           layers: [`hotspots-layer`]
         }).length) return;
       let t = e.lngLat.lat,
         n = e.lngLat.lng,
         i = [t, n];
-      if (E(En) || E(K).name === `paintingPixel` || E(K).name === `selectArea`) return;
-      if (E(K).name === `selectFavoritePosition`) {
+      if (D(kn) || D(J).name === `paintingPixel` || D(J).name === `selectArea`) return;
+      if (D(J).name === `selectFavoritePosition`) {
         var a;
-        E(K).position = [t, mt(n)], (a = E(Y)) == null || a.clearAndPlace(E(K).position);
+        D(J).position = [t, pt(n)], (a = D(Y)) == null || a.clearAndPlace(D(J).position);
         return
       }
-      if (E(K).name === `selectHq`) {
+      if (D(J).name === `selectHq`) {
         var s;
-        E(K).hq = i, (s = E(Y)) == null || s.clearAndPlace(i);
+        D(J).hq = i, (s = D(Y)) == null || s.clearAndPlace(i);
         return
       }
-      if (E(K).name === `selectOverlayStart`) {
+      if (D(J).name === `selectOverlayStart`) {
         var c;
-        E(K).start = i, (c = E(Y)) == null || c.clearAndPlace(i);
+        D(J).start = i, (c = D(Y)) == null || c.clearAndPlace(i);
         return
       }
       let l = r.getZoom();
-      if (l < dt) {
-        L.info(P.you_need_zoom_in());
+      if (l < ut) {
+        z.info(I.you_need_zoom_in());
         return
       }
-      Re({
+      Ie({
         lat: t,
         lng: n
-      }, l), o(K, {
+      }, l), o(J, {
         name: `pixelSelected`,
         latLon: i
       }, !0)
     }), r
   }
-  let q = `pixel-art-layer`;
+  let Mr = `pixel-art-layer`;
 
-  function Or(e) {
-    un.clear(), e.style && (e.getSource(q) && e.refreshTiles(q), kr(e))
+  function Nr(e) {
+    ln.clear(), e.style && (e.getSource(Mr) && e.refreshTiles(Mr), Pr(e))
   }
 
-  function kr(e) {
-    e.getSource(q) || e.addSource(q, {
+  function Pr(e) {
+    e.getSource(Mr) || e.addSource(Mr, {
       type: `raster`,
-      tiles: [`${ye}/s${Oe}/tiles/{x}/{y}.png`],
-      minzoom: N,
-      maxzoom: N,
+      tiles: [`${_e}/s${Ee}/tiles/{x}/{y}.png`],
+      minzoom: F,
+      maxzoom: F,
       tileSize: window.innerWidth > 640 ? 550 : 400
-    }), e.getLayer(q) || e.addLayer({
-      id: q,
+    }), e.getLayer(Mr) || e.addLayer({
+      id: Mr,
       type: `raster`,
-      source: q,
+      source: Mr,
       paint: {
         "raster-resampling": `nearest`,
-        "raster-opacity": E(Hr)
+        "raster-opacity": D(Jr)
       }
     })
   }
-  let J = `pixel-hover`,
-    Ar = 1e-5,
-    jr = [
+  let Fr = `pixel-hover`,
+    Ir = 1e-5,
+    Lr = [
       [0, 0],
-      [Ar, 0],
-      [Ar, -1e-5],
+      [Ir, 0],
+      [Ir, -1e-5],
       [0, -1e-5]
     ],
-    Mr = .4;
-  async function Nr() {
+    Rr = .4;
+  async function zr() {
     var e, t;
-    if (!((e = E(U)) != null && e.getSource(J))) {
+    if (!((e = D(G)) != null && e.getSource(Fr))) {
       var n;
-      let e = jn(await An(it));
-      (n = E(U)) == null || n.addSource(J, {
+      let e = Pn(await Nn(rt));
+      (n = D(G)) == null || n.addSource(Fr, {
         type: `canvas`,
         canvas: e,
-        coordinates: jr
+        animate: !1,
+        coordinates: Lr
       })
     }
-    if (!((t = E(U)) != null && t.getLayer(J))) {
+    if (!((t = D(G)) != null && t.getLayer(Fr))) {
       var r;
-      (r = E(U)) == null || r.addLayer({
-        id: J,
+      (r = D(G)) == null || r.addLayer({
+        id: Fr,
         type: `raster`,
-        source: J,
+        source: Fr,
         paint: {
           "raster-resampling": `nearest`,
-          "raster-opacity": Mr
+          "raster-opacity": Rr
         }
       })
     }
   }
 
-  function Pr() {
+  function Br() {
     var e;
-    (e = E(U)) == null || (e = e.getSource(J)) == null || e.setCoordinates(jr)
+    (e = D(G)) == null || (e = e.getSource(Fr)) == null || e.setCoordinates(Lr)
   }
-  let Fr = `ticket-area-highlight`;
+  let Vr = `ticket-area-highlight`;
 
-  function Ir(e) {
-    let t = H.area;
+  function Hr(e) {
+    let t = W.area;
     if (!t) return;
     let n = {
       type: `Feature`,
@@ -1873,90 +1924,90 @@ function sr(r, h) {
         ]
       }
     };
-    e.getSource(Fr) || e.addSource(Fr, {
+    e.getSource(Vr) || e.addSource(Vr, {
       type: `geojson`,
       data: n
-    }), e.getLayer(`${Fr}-fill`) || e.addLayer({
-      id: `${Fr}-fill`,
+    }), e.getLayer(`${Vr}-fill`) || e.addLayer({
+      id: `${Vr}-fill`,
       type: `fill`,
-      source: Fr,
+      source: Vr,
       paint: {
         "fill-color": `#ff3b30`,
         "fill-opacity": .1
       }
-    }), e.getLayer(`${Fr}-line`) || e.addLayer({
-      id: `${Fr}-line`,
+    }), e.getLayer(`${Vr}-line`) || e.addLayer({
+      id: `${Vr}-line`,
       type: `line`,
-      source: Fr,
+      source: Vr,
       paint: {
         "line-color": `#ff3b30`,
         "line-width": 3
       }
     })
   }
-  let Lr = n(() => xe.artOpacity / 100),
-    Rr = n(() => E(Lr) === 1);
-  de(() => {
-    H.opaque === !1 && (xe.artOpacity = 50)
+  let Ur = n(() => ye.artOpacity / 100),
+    Wr = n(() => D(Ur) === 1);
+  O(() => {
+    W.opaque === !1 && (ye.artOpacity = 50)
   });
-  let zr = l(!0),
-    Br = n(() => F.data ? !F.data.hideAllianceHqPins : xe.showAllianceHqPins),
-    Vr = n(() => xe.showHotspots),
-    Hr = n(() => E(zr) ? E(Lr) : 0);
-  A(() => {
+  let Gr = l(!0),
+    Kr = n(() => L.data ? !L.data.hideAllianceHqPins : ye.showAllianceHqPins),
+    qr = n(() => ye.showHotspots),
+    Jr = n(() => D(Gr) ? D(Ur) : 0);
+  M(() => {
     var e;
-    (e = E(U)) != null && e.getLayer(q) && E(U).setPaintProperty(q, `raster-opacity`, E(Hr))
+    (e = D(G)) != null && e.getLayer(Mr) && D(G).setPaintProperty(Mr, `raster-opacity`, D(Jr))
   });
-  let Ur = l(void 0),
-    Wr = l(void 0),
-    Gr = l(void 0);
-  de(() => (navigator.permissions.query({
+  let Yr = l(void 0),
+    Xr = l(void 0),
+    Zr = l(void 0);
+  O(() => (navigator.permissions.query({
     name: `geolocation`
   }).then(e => {
-    e.state === `granted` && o(Gr, navigator.geolocation.watchPosition(e => {
-      o(Ur, e)
+    e.state === `granted` && o(Zr, navigator.geolocation.watchPosition(e => {
+      o(Yr, e)
     }, e => {
-      o(Wr, e)
+      o(Xr, e)
     }, {
       enableHighAccuracy: !1,
       maximumAge: 1e3,
       timeout: 6e3
     }), !0)
   }), () => {
-    E(Gr) && navigator.geolocation.clearWatch(E(Gr))
+    D(Zr) && navigator.geolocation.clearWatch(D(Zr))
   }));
-  let Kr = l(void 0);
-  Be(() => [E(Ur), E(U)], () => {
-    if (E(Ur) && E(U)) {
+  let Qr = l(void 0);
+  Re(() => [D(Yr), D(G)], () => {
+    if (D(Yr) && D(G)) {
       var e;
       let t = {
-          lat: E(Ur).coords.latitude,
-          lng: E(Ur).coords.longitude
+          lat: D(Yr).coords.latitude,
+          lng: D(Yr).coords.longitude
         },
-        n = qr(E(W));
-      if (!E(Kr)) {
+        n = $r(D(K));
+      if (!D(Qr)) {
         let e = document.createElement(`div`);
-        e.classList.add(`maplibregl-user-location-dot`), e.classList.add(`cursor-auto`), o(Kr, new en.default.Marker({
+        e.classList.add(`maplibregl-user-location-dot`), e.classList.add(`cursor-auto`), o(Qr, new en.default.Marker({
           element: e,
           opacity: n
-        }).setLngLat(t).addTo(E(U)))
-      }(e = E(Kr)) == null || (e = e.setLngLat(t)) == null || e.setOpacity(n)
+        }).setLngLat(t).addTo(D(G)))
+      }(e = D(Qr)) == null || (e = e.setLngLat(t)) == null || e.setOpacity(n)
     }
   });
 
-  function qr(e) {
-    return e < N ? `1.0` : Et((e - N) * .2, .5, 1).toFixed(2)
+  function $r(e) {
+    return e < F ? `1.0` : Et((e - F) * .2, .5, 1).toFixed(2)
   }
   let Y = l(void 0);
-  A(() => {
-    if (E(U)) {
+  M(() => {
+    if (D(G)) {
       var e;
-      (e = b(() => E(Y))) == null || e.clear(), An(ot).then(e => {
+      (e = b(() => D(Y))) == null || e.clear(), Nn(at).then(e => {
         o(Y, new bn({
           id: `select-crosshair`,
-          map: E(U),
-          tileSize: et,
-          zoom: N,
+          map: D(G),
+          tileSize: Qe,
+          zoom: F,
           img: e,
           markerFn: () => {
             let e = new en.default.Marker({
@@ -1968,41 +2019,41 @@ function sr(r, h) {
       })
     }
   });
-  let Jr = l(void 0);
-  A(() => {
-    if (E(U)) {
+  let ei = l(void 0);
+  M(() => {
+    if (D(G)) {
       var e;
-      (e = b(() => E(Jr))) == null || e.clear(), An(ot).then(e => {
-        o(Jr, new bn({
+      (e = b(() => D(ei))) == null || e.clear(), Nn(at).then(e => {
+        o(ei, new bn({
           id: `paint-crosshair`,
-          map: E(U),
-          tileSize: et,
-          zoom: N,
+          map: D(G),
+          tileSize: Qe,
+          zoom: F,
           img: e
         }))
       })
     }
   });
-  let Yr = l(!1),
-    Xr = l(f(M.url)),
-    Zr = l(f({
+  let ti = l(!1),
+    ni = l(f(P.url)),
+    ri = l(f({
       cityId: 0,
       countryId: 1,
       id: 0,
       name: `None`,
       number: 1
     })),
-    Qr = l([]),
-    $r = n(() => E(W) < dt ? `1.0` : E(W) < dt + 2 ? `0.5` : `0.3`),
-    ei = n(() => E(zr) && E(Br) && E(W) >= dt && !Cn(E(K))),
-    ti = n(() => E(W) < N + 5 ? `1.0` : `0.7`);
-  A(() => {
+    ii = l([]),
+    ai = n(() => D(K) < ut ? `1.0` : D(K) < ut + 2 ? `0.5` : `0.3`),
+    oi = n(() => D(Gr) && D(Kr) && D(K) >= ut && !xn(D(J))),
+    si = n(() => D(K) < F + 5 ? `1.0` : `0.7`);
+  M(() => {
     var e;
-    let t = (((e = F.data) == null ? void 0 : e.favoriteLocations) ?? []).filter(e => {
+    let t = (((e = L.data) == null ? void 0 : e.favoriteLocations) ?? []).filter(e => {
       var t;
-      return !e.hidden && !((t = F.data) != null && (t = t.favoriteFolders) != null && t.some(t => t.id === e.folderId && t.hidden))
+      return !e.hidden && !((t = L.data) != null && (t = t.favoriteFolders) != null && t.some(t => t.id === e.folderId && t.hidden))
     });
-    if (E(U)) {
+    if (D(G)) {
       let e = t.map(e => {
         let t = document.createElement(`button`);
         t.type = `button`, t.setAttribute(`aria-label`, Bt(e)), t.className = `cursor-pointer z-10 flex size-7 items-center justify-center rounded-md border border-base-content/30 p-1 shadow-sm [&>svg]:size-full focus-visible:outline-2 focus-visible:outline-primary`, t.style.backgroundColor = e.backgroundColor === 0 ? `transparent` : zt(e.backgroundColor, 1), e.backgroundColor === 0 && (t.style.borderColor = `transparent`, t.style.boxShadow = `none`), t.style.color = zt(e.iconColor, 9), t.innerHTML = Vt(e.icon, e.iconFilled);
@@ -2011,16 +2062,16 @@ function sr(r, h) {
           lng: e.longitude
         };
         return t.addEventListener(`click`, t => {
-          t.stopPropagation(), ni([e.latitude, e.longitude], e.zoom)
+          t.stopPropagation(), ci([e.latitude, e.longitude], e.zoom)
         }), {
           marker: new en.default.Marker({
             element: t,
-            opacity: E($r)
-          }).setLngLat(n).addTo(E(U)),
-          removeTooltip: B(Bt(e))(t)
+            opacity: D(ai)
+          }).setLngLat(n).addTo(D(G)),
+          removeTooltip: H(Bt(e))(t)
         }
       });
-      return o(Qr, e.map(({
+      return o(ii, e.map(({
         marker: e
       }) => e)), () => {
         for (let {
@@ -2032,31 +2083,31 @@ function sr(r, h) {
     }
   });
 
-  function ni(e, t) {
+  function ci(e, t) {
     var n;
-    if (E(K).name === `selectFavoritePosition`) {
+    if (D(J).name === `selectFavoritePosition`) {
       var r;
-      E(K).position = e, (r = E(Y)) == null || r.clearAndPlace(e);
+      D(J).position = e, (r = D(Y)) == null || r.clearAndPlace(e);
       return
     }
     let i = {
       lat: e[0],
       lng: e[1]
     };
-    (n = E(U)) == null || n.flyTo({
+    (n = D(G)) == null || n.flyTo({
       center: i,
-      zoom: t ?? Math.max(E(W), 15)
-    }), Re(i, t ?? Math.max(E(W), 15)), o(K, {
+      zoom: t ?? Math.max(D(K), 15)
+    }), Ie(i, t ?? Math.max(D(K), 15)), o(J, {
       name: `pixelSelected`,
       latLon: [i.lat, i.lng]
     }, !0)
   }
-  A(() => {
-    let e = E(K).name === `paintingPixel`;
-    for (let t of E(Qr)) e ? t.addClassName(`hidden`) : (t.removeClassName(`hidden`), t.setOpacity(E($r)))
+  M(() => {
+    let e = D(J).name === `paintingPixel`;
+    for (let t of D(ii)) e ? t.addClassName(`hidden`) : (t.removeClassName(`hidden`), t.setOpacity(D(ai)))
   });
 
-  function ri(e) {
+  function li(e) {
     let t = document.createElement(`button`);
     t.type = `button`, t.classList.add(`alliance-hq-pin`, `z-10`), t.dataset.own = String(e.isOwn), t.innerHTML = `
 		<span class="alliance-hq-pin__plate" aria-hidden="true">
@@ -2066,7 +2117,7 @@ function sr(r, h) {
 		<span class="alliance-hq-pin__body" aria-hidden="true">
 			<span class="alliance-hq-pin__tile"></span>
 			<span class="alliance-hq-pin__stem"><i></i><i></i><i></i></span>
-		</span>`, t.setAttribute(`aria-label`, e.accessibleLabel), t.querySelector(`.alliance-hq-pin__name`).textContent = e.name, t.querySelector(`.alliance-hq-pin__kind`).textContent = P.alliances_hq();
+		</span>`, t.setAttribute(`aria-label`, e.accessibleLabel), t.querySelector(`.alliance-hq-pin__name`).textContent = e.name, t.querySelector(`.alliance-hq-pin__kind`).textContent = I.alliances_hq();
     let n = t.querySelector(`.alliance-hq-pin__tile`),
       r = () => {
         n.classList.remove(`alliance-hq-pin__tile--painted`);
@@ -2076,7 +2127,7 @@ function sr(r, h) {
     if (e.pictureVersionId) {
       n.classList.add(`alliance-hq-pin__tile--painted`);
       let t = document.createElement(`img`);
-      t.src = ct(`/alliances/${e.allianceId}/assets/picture?v=${e.pictureVersionId}`), t.alt = ``, t.draggable = !1, t.decoding = `async`, t.loading = `lazy`, t.addEventListener(`error`, r, {
+      t.src = st(`/alliances/${e.allianceId}/assets/picture?v=${e.pictureVersionId}`), t.alt = ``, t.draggable = !1, t.decoding = `async`, t.loading = `lazy`, t.addEventListener(`error`, r, {
         once: !0
       }), n.appendChild(t)
     } else r();
@@ -2084,10 +2135,10 @@ function sr(r, h) {
       t.stopPropagation(), e.onactivate()
     }), t
   }
-  let ii = 0,
-    ai;
+  let ui = 0,
+    di;
 
-  function oi(e, t) {
+  function fi(e, t) {
     let n = e.getBounds(),
       r = (n.getNorth() - n.getSouth()) * t,
       i = n.getEast() - n.getWest(),
@@ -2097,54 +2148,54 @@ function sr(r, h) {
         minLng: -180,
         maxLng: 180
       };
-    return i * (1 + 2 * t) < 360 && (a.minLng = mt(n.getWest() - i * t), a.maxLng = mt(n.getEast() + i * t)), a
+    return i * (1 + 2 * t) < 360 && (a.minLng = pt(n.getWest() - i * t), a.maxLng = pt(n.getEast() + i * t)), a
   }
 
-  function si(e, t) {
+  function pi(e, t) {
     return e.minLng <= e.maxLng ? t >= e.minLng && t <= e.maxLng : t >= e.minLng || t <= e.maxLng
   }
 
-  function ci(e) {
+  function mi(e) {
     let t = e.maxLng - e.minLng;
     return t >= 0 ? t : t + 360
   }
 
-  function li(e, t) {
-    return t.minLat >= e.minLat && t.maxLat <= e.maxLat && ci(t) <= ci(e) && si(e, t.minLng) && si(e, t.maxLng)
+  function hi(e, t) {
+    return t.minLat >= e.minLat && t.maxLat <= e.maxLat && mi(t) <= mi(e) && pi(e, t.minLng) && pi(e, t.maxLng)
   }
 
-  function ui() {
-    let e = E(U);
-    if (!e || !E(ei)) return;
-    let t = oi(e, 0);
-    if (ai && Date.now() - ai.at < 6e4 && li(ai.viewport, t)) return;
-    let n = oi(e, .5),
-      r = ++ii;
-    R.getPublicAllianceHeadquartersPins(n).then(e => {
-      r === ii && (ai = {
+  function gi() {
+    let e = D(G);
+    if (!e || !D(oi)) return;
+    let t = fi(e, 0);
+    if (di && Date.now() - di.at < 6e4 && hi(di.viewport, t)) return;
+    let n = fi(e, .5),
+      r = ++ui;
+    B.getPublicAllianceHeadquartersPins(n).then(e => {
+      r === ui && (di = {
         at: Date.now(),
         viewport: n
-      }, o(hn, e, !0))
+      }, o(mn, e, !0))
     }).catch(() => {})
   }
-  A(() => {
-    let e = E(U);
+  M(() => {
+    let e = D(G);
     if (!e) return;
-    let t = () => ui();
+    let t = () => gi();
     return e.on(`moveend`, t), () => {
       e.off(`moveend`, t)
     }
-  }), A(() => {
-    ui()
+  }), M(() => {
+    gi()
   });
-  let di = l(new Map);
-  A(() => {
+  let _i = l(new Map);
+  M(() => {
     var e;
-    let t = E(U),
-      n = (e = F.data) == null ? void 0 : e.allianceId,
-      r = E(hn).filter(e => e.allianceId !== n);
+    let t = D(G),
+      n = (e = L.data) == null ? void 0 : e.allianceId,
+      r = D(mn).filter(e => e.allianceId !== n);
     if (!t) return;
-    let i = new Map(b(() => E(di))),
+    let i = new Map(b(() => D(_i))),
       a = new Map;
     for (let e of r) {
       let n = i.get(e.allianceId);
@@ -2158,19 +2209,19 @@ function sr(r, h) {
         }), i.delete(e.allianceId);
         continue
       }
-      let r = ri({
-          accessibleLabel: `${e.allianceName} - ${P.headquarters()}`,
+      let r = li({
+          accessibleLabel: `${e.allianceName} - ${I.headquarters()}`,
           name: e.allianceName,
           allianceId: e.allianceId,
           avatarSeed: e.avatarSeed,
           pictureVersionId: e.pictureVersionId,
           isOwn: !1,
-          onactivate: () => ya(e.allianceId)
+          onactivate: () => Ta(e.allianceId)
         }),
         o = new en.default.Marker({
           element: r,
           anchor: `bottom`,
-          opacity: b(() => E(ti))
+          opacity: b(() => D(si))
         }).setLngLat({
           lat: e.latitude,
           lng: e.longitude
@@ -2181,114 +2232,114 @@ function sr(r, h) {
       })
     }
     for (let e of i.values()) e.marker.remove();
-    o(di, a)
-  }), A(() => {
+    o(_i, a)
+  }), M(() => {
     for (let {
         marker: e
       }
-      of E(di).values()) E(ei) ? (e.removeClassName(`hidden`), e.setOpacity(E(ti))) : e.addClassName(`hidden`)
+      of D(_i).values()) D(oi) ? (e.removeClassName(`hidden`), e.setOpacity(D(si))) : e.addClassName(`hidden`)
   });
-  let fi = l(void 0);
-  A(() => {
+  let vi = l(void 0);
+  M(() => {
     var e, t;
-    let n = st.hq,
-      r = st.emblem;
-    if (!E(U) || ((e = b(() => E(fi))) == null || e.remove(), o(fi, void 0), !n)) return;
-    let i = ri({
-      accessibleLabel: r ? `${r.name} - ${P.headquarters()}` : P.headquarters(),
-      name: (r == null ? void 0 : r.name) ?? P.headquarters(),
-      allianceId: (r == null ? void 0 : r.allianceId) ?? ((t = F.data) == null ? void 0 : t.allianceId) ?? 0,
+    let n = ot.hq,
+      r = ot.emblem;
+    if (!D(G) || ((e = b(() => D(vi))) == null || e.remove(), o(vi, void 0), !n)) return;
+    let i = li({
+      accessibleLabel: r ? `${r.name} - ${I.headquarters()}` : I.headquarters(),
+      name: (r == null ? void 0 : r.name) ?? I.headquarters(),
+      allianceId: (r == null ? void 0 : r.allianceId) ?? ((t = L.data) == null ? void 0 : t.allianceId) ?? 0,
       avatarSeed: r == null ? void 0 : r.avatarSeed,
       pictureVersionId: r == null ? void 0 : r.pictureVersionId,
       isOwn: !0,
       onactivate: () => {
-        st.openHeadquarters = !0, o(Q, !0)
+        ot.openHeadquarters = !0, o(Q, !0)
       }
     });
-    o(fi, new en.default.Marker({
+    o(vi, new en.default.Marker({
       element: i,
       anchor: `bottom`,
-      opacity: E(ti)
+      opacity: D(si)
     }).setLngLat({
       lat: n.latitude,
       lng: n.longitude
-    }).addTo(E(U)))
-  }), A(() => {
-    E(fi) && (E(ei) ? (E(fi).removeClassName(`hidden`), E(fi).setOpacity(E(ti))) : E(fi).addClassName(`hidden`))
+    }).addTo(D(G)))
+  }), M(() => {
+    D(vi) && (D(oi) ? (D(vi).removeClassName(`hidden`), D(vi).setOpacity(D(si))) : D(vi).addClassName(`hidden`))
   });
-  let pi = !1;
-  A(() => {
+  let yi = !1;
+  M(() => {
     var e;
-    !((e = F.data) != null && e.allianceId) || pi || (pi = !0, R.getAlliance().then(e => {
-      st.hq = e == null ? void 0 : e.hq, st.hasHeadquarters = !!(e != null && e.headquarters), st.emblem = e && {
+    !((e = L.data) != null && e.allianceId) || yi || (yi = !0, B.getAlliance().then(e => {
+      ot.hq = e == null ? void 0 : e.hq, ot.hasHeadquarters = !!(e != null && e.headquarters), ot.emblem = e && {
         allianceId: e.id,
         name: e.name,
         avatarSeed: e.avatarSeed,
         pictureVersionId: e.pictureVersionId
       }
     }).catch(() => {
-      pi = !1
+      yi = !1
     }))
   });
-  let mi = Number.MAX_VALUE;
-  A(() => {
-    if (F.charges !== void 0 && F.data) {
-      let e = F.data.charges.max,
-        t = F.charges;
-      mi < e && t >= e && xe.alerts.charges && ke.notification1.play(), mi = F.charges
+  let bi = Number.MAX_VALUE;
+  M(() => {
+    if (L.charges !== void 0 && L.data) {
+      let e = L.data.charges.max,
+        t = L.charges;
+      bi < e && t >= e && ye.alerts.charges && De.notification1.play(), bi = L.charges
     }
   });
-  let hi = l(!1),
-    gi = Date.now();
-  de(() => {
+  let xi = l(!1),
+    Si = Date.now();
+  O(() => {
     let e = () => {
-      if (!document.hidden && (R.online || R.checkConnection(), Date.now() - gi > 30 * De.minute)) {
-        if (vn) {
+      if (!document.hidden && (B.online || B.checkConnection(), Date.now() - Si > 30 * Te.minute)) {
+        if (_n) {
           var e;
-          let t = (e = E(U)) == null ? void 0 : e.getCenter();
-          t && Re(t, E(W)), window.location.replace(M.url.origin)
-        } else F.refresh();
-        gi = Date.now()
+          let t = (e = D(G)) == null ? void 0 : e.getCenter();
+          t && Ie(t, D(K)), window.location.replace(P.url.origin)
+        } else L.refresh();
+        Si = Date.now()
       }
     };
     return document.addEventListener(`visibilitychange`, e), () => document.removeEventListener(`visibilitychange`, e)
-  }), de(() => {
-    let e = Ce(async () => {
-      o(mn, await R.getMapHotspots(), !0)
+  }), O(() => {
+    let e = xe(async () => {
+      o(pn, await B.getMapHotspots(), !0)
     }, {
-      interval: 15 * De.minute,
+      interval: 15 * Te.minute,
       immediate: !0
     });
     return () => {
       e()
     }
-  }), de(() => {
+  }), O(() => {
     function e() {
-      R.online = !0
+      B.online = !0
     }
     window.addEventListener(`online`, e);
 
     function t() {
-      R.checkConnection()
+      B.checkConnection()
     }
     return window.addEventListener(`offline`, t), () => {
       window.removeEventListener(`online`, e), window.removeEventListener(`offline`, t)
     }
-  }), A(() => {
-    if (!R.online) {
+  }), M(() => {
+    if (!B.online) {
       let e = setInterval(() => {
-        R.checkConnection().then(e => {
-          e && !F.data && !F.loading && F.refresh()
+        B.checkConnection().then(e => {
+          e && !L.data && !L.loading && L.refresh()
         })
       }, 5e3);
       return () => {
         clearInterval(e)
       }
     }
-  }), de(() => {
+  }), O(() => {
     if (!navigator.serviceWorker) {
       setTimeout(() => {
-        console.log(`Setting up service worker message listener`, navigator.serviceWorker), L.warning(P.sw_not_supported(), {
+        console.log(`Setting up service worker message listener`, navigator.serviceWorker), z.warning(I.sw_not_supported(), {
           duration: 5e3
         })
       });
@@ -2296,49 +2347,49 @@ function sr(r, h) {
     }
 
     function e(e) {
-      e.data.type && E(U) && Or(E(U))
+      e.data.type && D(G) && Nr(D(G))
     }
     return navigator.serviceWorker.addEventListener(`message`, e), () => {
       navigator.serviceWorker.removeEventListener(`message`, e)
     }
   });
-  let _i = l(!1),
-    vi = l(`report-user`),
-    yi = l(void 0),
-    bi = l(void 0),
-    xi = l(void 0),
-    Si = l(void 0),
-    Ci = l(0),
-    wi = l(void 0);
-  A(() => {
-    E(_i) || (o(wi, void 0), o(bi, void 0), o(yi, void 0), o(xi, void 0), o(Si, void 0))
+  let Ci = l(!1),
+    wi = l(`report-user`),
+    Ti = l(void 0),
+    Ei = l(void 0),
+    Di = l(void 0),
+    Oi = l(void 0),
+    ki = l(0),
+    Ai = l(void 0);
+  M(() => {
+    D(Ci) || (o(Ai, void 0), o(Ei, void 0), o(Ti, void 0), o(Di, void 0), o(Oi, void 0))
   });
 
-  function Ti() {
-    o(K, {
+  function ji() {
+    o(J, {
       name: `mainMenu`
-    }, !0), Pr()
+    }, !0), Br()
   }
-  async function Ei(e) {
-    if (!(E(ba) || I.playerSettingsOpen)) {
-      if (E(K).name === `selectFavoritePosition`) {
-        e instanceof KeyboardEvent && e.code === `Escape` && (e.preventDefault(), Ii());
+  async function Mi(e) {
+    if (!(D(Ea) || R.playerSettingsOpen)) {
+      if (D(J).name === `selectFavoritePosition`) {
+        e instanceof KeyboardEvent && e.code === `Escape` && (e.preventDefault(), Hi());
         return
       }
-      e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || Ue.matches(e, `map.select-area`) && !He(e) && F.hasAnyPermission(We.tools.selectArea) && E(K).name !== `paintingPixel` && (Ti(), await ie(), o(K, {
+      e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || Ve.matches(e, `map.select-area`) && !Be(e) && L.hasAnyPermission(He.tools.selectArea) && D(J).name !== `paintingPixel` && (ji(), await re(), o(J, {
         name: `selectArea`
       }, !0))
     }
   }
-  A(() => qt(Ei));
-  let Di = l(!1),
-    Oi = l(void 0),
-    ki = l(!1),
-    Ai = l(!1);
-  de(() => {
+  M(() => qt(Mi));
+  let Ni = l(!1),
+    Pi = l(void 0),
+    Fi = l(!1),
+    Ii = l(!1);
+  O(() => {
     var e;
     let t = () => {
-        o(Ai, !0)
+        o(Ii, !0)
       },
       n = e => {
         var n;
@@ -2349,214 +2400,214 @@ function sr(r, h) {
       return (e = navigator.serviceWorker) == null ? void 0 : e.removeEventListener(`message`, n)
     }
   });
-  let ji = l(!1),
-    Mi = l(!1),
-    Ni = l(void 0),
-    Pi = l(void 0);
+  let Li = l(!1),
+    Ri = l(!1),
+    zi = l(void 0),
+    Bi = l(void 0);
 
-  function Fi() {
+  function Vi() {
     var e;
-    if (!E(U) || !F.data) return Promise.resolve(void 0);
-    let t = F.data.id;
-    return Fn(), On(), (e = E(Y)) == null || e.clear(), o(_n, !1), o(K, {
+    if (!D(G) || !L.data) return Promise.resolve(void 0);
+    let t = L.data.id;
+    return Rn(), jn(), (e = D(Y)) == null || e.clear(), o(gn, !1), o(J, {
       name: `selectFavoritePosition`
     }, !0), new Promise(e => {
-      o(Pi, {
+      o(Bi, {
         accountId: t,
         resolve: e
       }, !0)
     })
   }
 
-  function Ii(e) {
-    let t = E(Pi);
-    if (o(Pi, void 0), E(K).name === `selectFavoritePosition`) {
+  function Hi(e) {
+    let t = D(Bi);
+    if (o(Bi, void 0), D(J).name === `selectFavoritePosition`) {
       var n;
-      (n = E(Y)) == null || n.clear(), o(K, {
+      (n = D(Y)) == null || n.clear(), o(J, {
         name: `mainMenu`
       }, !0)
     }
     t == null || t.resolve(e ? {
       latitude: e[0],
-      longitude: mt(e[1])
+      longitude: pt(e[1])
     } : void 0)
   }
-  A(() => {
+  M(() => {
     var e;
-    E(Pi) && (!E(Mi) || ((e = F.data) == null ? void 0 : e.id) !== E(Pi).accountId || E(K).name !== `selectFavoritePosition`) && b(() => Ii())
+    D(Bi) && (!D(Ri) || ((e = L.data) == null ? void 0 : e.id) !== D(Bi).accountId || D(J).name !== `selectFavoritePosition`) && b(() => Hi())
   });
   let X = l(!1),
-    Li = l(`login`),
-    Ri = l(!1),
-    zi = n(() => !V.done && !F.loading && !F.data);
+    Ui = l(`login`),
+    Wi = l(!1),
+    Gi = n(() => !U.done && !L.loading && !L.data);
 
-  function Bi() {
-    V.autoOpened = !0, o(Li, `onboarding`), o(X, !0), E(U) && E(W) >= dt && Re(E(U).getCenter(), E(W))
+  function Ki() {
+    U.autoOpened = !0, o(Ui, `onboarding`), o(X, !0), D(G) && D(K) >= ut && Ie(D(G).getCenter(), D(K))
   }
-  Be(() => E(X), e => {
-    e || (o(Li, `login`), o(Ri, !1))
-  }), A(() => {
-    F.data && V.complete()
-  }), A(() => {
-    E(zi) && V.expose()
+  Re(() => D(X), e => {
+    e || (o(Ui, `login`), o(Wi, !1))
+  }), M(() => {
+    L.data && U.complete()
+  }), M(() => {
+    D(Gi) && U.expose()
   });
   let Z = l(!1);
-  A(() => {
-    I.storeDialogOpen && (o(Z, !0), I.storeDialogOpen = !1)
+  M(() => {
+    R.storeDialogOpen && (o(Z, !0), R.storeDialogOpen = !1)
   });
-  let Vi = !1;
-  A(() => {
-    !E(Z) && Vi && (o(Xi, void 0), window.dispatchEvent(new CustomEvent(`wplace:store-closed`))), Vi = E(Z)
+  let qi = !1;
+  M(() => {
+    !D(Z) && qi && (o(na, void 0), window.dispatchEvent(new CustomEvent(`wplace:store-closed`))), qi = D(Z)
   });
-  let Hi = l(!1),
-    Ui = l(!1),
-    Q = l(!!H.alliance),
+  let Ji = l(!1),
+    Yi = l(!1),
+    Q = l(!!W.alliance),
     $ = l(!1),
-    Wi = l(void 0),
-    Gi = l(!1),
-    Ki = l(!1),
-    qi = l(!1),
-    Ji = l(void 0),
-    Yi = z(() => E(qi)),
     Xi = l(void 0),
-    Zi = {
+    Zi = l(!1),
+    Qi = l(!1),
+    $i = l(!1),
+    ea = l(void 0),
+    ta = V(() => D($i)),
+    na = l(void 0),
+    ra = {
       settings: {
         show: e => {
-          e.panel === `settings` && (I.playerSettingsTab = e.section ?? `interface`), I.playerSettingsOpen = !0
+          e.panel === `settings` && (R.playerSettingsTab = e.section ?? `interface`), R.playerSettingsOpen = !0
         },
         hide: () => {
-          I.playerSettingsOpen = !1
+          R.playerSettingsOpen = !1
         },
-        isOpen: () => I.playerSettingsOpen
+        isOpen: () => R.playerSettingsOpen
       },
       store: {
         show: e => {
-          e.panel === `store` && o(Xi, e, !0), o(Z, !0)
+          e.panel === `store` && o(na, e, !0), o(Z, !0)
         },
         hide: () => {
           o(Z, !1)
         },
-        isOpen: () => E(Z)
+        isOpen: () => D(Z)
       },
       profile: {
         show: e => {
-          e.panel === `profile` && o(Ji, e, !0), o(qi, !0)
+          e.panel === `profile` && o(ea, e, !0), o($i, !0)
         },
         hide: () => {
-          o(qi, !1)
+          o($i, !1)
         },
-        isOpen: () => E(qi)
+        isOpen: () => D($i)
       },
       info: {
         show: () => {
-          o(Ui, !0)
+          o(Yi, !0)
         },
         hide: () => {
-          o(Ui, !1)
+          o(Yi, !1)
         },
-        isOpen: () => E(Ui)
+        isOpen: () => D(Yi)
       },
       search: {
         show: () => {
-          o(ji, !0)
+          o(Li, !0)
         },
         hide: () => {
-          o(ji, !1)
+          o(Li, !1)
         },
-        isOpen: () => E(ji)
+        isOpen: () => D(Li)
       },
       favorites: {
         show: () => {
-          o(Mi, !0)
+          o(Ri, !0)
         },
         hide: () => {
-          o(Mi, !1)
+          o(Ri, !1)
         },
-        isOpen: () => E(Mi)
+        isOpen: () => D(Ri)
       },
       leaderboard: {
         show: () => {
-          o(Hi, !0)
+          o(Ji, !0)
         },
         hide: () => {
-          o(Hi, !1)
+          o(Ji, !1)
         },
-        isOpen: () => E(Hi)
+        isOpen: () => D(Ji)
       },
       alliances: {
-        show: () => va(),
+        show: () => wa(),
         hide: () => {
           o(Q, !1), o($, !1)
         },
-        isOpen: () => E(Q) || E($)
+        isOpen: () => D(Q) || D($)
       },
       "alliance-gallery": {
         show: e => {
           let t = Number(e.target);
           if (e.section === `headquarters` && Number.isSafeInteger(t) && t > 0) {
-            ya(t, !0);
+            Ta(t, !0);
             return
           }
-          o(Wi, void 0), o($, !0)
+          o(Xi, void 0), o($, !0)
         },
         hide: () => {
           o($, !1)
         },
-        isOpen: () => E($)
+        isOpen: () => D($)
       },
       overlays: {
         show: () => {
-          o(C, !0)
+          o(w, !0)
         },
         hide: () => {
-          o(C, !1)
+          o(w, !1)
         },
-        isOpen: () => E(C)
+        isOpen: () => D(w)
       },
       notifications: {
         show: () => {
-          o(Ai, !0)
+          o(Ii, !0)
         },
         hide: () => {
-          o(Ai, !1)
+          o(Ii, !1)
         },
-        isOpen: () => E(Ai)
+        isOpen: () => D(Ii)
       },
       "payment-history": {
         show: () => {
-          I.paymentHistoryDialogOpen = !0
+          R.paymentHistoryDialogOpen = !0
         },
         hide: () => {
-          I.paymentHistoryDialogOpen = !1
+          R.paymentHistoryDialogOpen = !1
         },
-        isOpen: () => I.paymentHistoryDialogOpen
+        isOpen: () => R.paymentHistoryDialogOpen
       },
       droplets: {
         show: () => {
-          I.dropletsDialogOpen = !0
+          R.dropletsDialogOpen = !0
         },
         hide: () => {
-          I.dropletsDialogOpen = !1
+          R.dropletsDialogOpen = !1
         },
-        isOpen: () => I.dropletsDialogOpen
+        isOpen: () => R.dropletsDialogOpen
       },
       prism: {
         show: () => {
-          I.prismDialogOpen = !0
+          R.prismDialogOpen = !0
         },
         hide: () => {
-          I.prismDialogOpen = !1
+          R.prismDialogOpen = !1
         },
-        isOpen: () => I.prismDialogOpen
+        isOpen: () => R.prismDialogOpen
       },
       events: {
         show: () => {
-          o(fe, !0)
+          o(ue, !0)
         },
         hide: () => {
-          o(fe, !1)
+          o(ue, !1)
         },
-        isOpen: () => E(fe)
+        isOpen: () => D(ue)
       },
       login: {
         show: () => {
@@ -2565,222 +2616,222 @@ function sr(r, h) {
         hide: () => {
           o(X, !1)
         },
-        isOpen: () => E(X)
+        isOpen: () => D(X)
       }
     },
-    Qi = z(() => E(X)),
-    $i = z(() => E(Z)),
-    ea = z(() => !!F.data && !F.data.rulesRead),
-    ta = z(() => {
+    ia = V(() => D(X)),
+    aa = V(() => D(Z)),
+    oa = V(() => !!L.data && !L.data.rulesRead),
+    sa = V(() => {
       var e;
-      return !!((e = F.data) != null && e.accountConflict) || I.accountConflictDialogOpen
+      return !!((e = L.data) != null && e.accountConflict) || R.accountConflictDialogOpen
     }),
-    na = z(() => E(Ui)),
-    ra = z(() => E(Hi)),
-    ia = z(() => E(Ki)),
-    aa = l(!1),
-    oa = l(!1),
-    sa = z(() => I.dropletsDialogOpen || E(aa)),
-    ca = z(() => I.prismDialogOpen || E(oa)),
-    la = z(() => E(Q)),
-    ua = z(() => E($)),
-    da = z(() => E(Yr)),
-    fa = z(() => E(Di)),
-    pa = z(() => E(Ai)),
-    ma = z(() => E(fe)),
-    ha = z(() => E(ji)),
-    ga = z(() => E(Mi)),
-    _a = z(() => I.playerSettingsOpen);
+    ca = V(() => D(Yi)),
+    la = V(() => D(Ji)),
+    ua = V(() => D(Qi)),
+    da = l(!1),
+    fa = l(!1),
+    pa = V(() => R.dropletsDialogOpen || D(da)),
+    ma = V(() => R.prismDialogOpen || D(fa)),
+    ha = V(() => D(Q)),
+    ga = V(() => D($)),
+    _a = V(() => D(ti)),
+    va = V(() => D(Ni)),
+    ya = V(() => D(Ii)),
+    ba = V(() => D(ue)),
+    xa = V(() => D(Li)),
+    Sa = V(() => D(Ri)),
+    Ca = V(() => R.playerSettingsOpen);
 
-  function va() {
+  function wa() {
     var e;
-    o(le, void 0), (e = F.data) != null && e.allianceId ? o(Q, !0) : (o(Wi, void 0), o($, !0))
+    o(ce, void 0), (e = L.data) != null && e.allianceId ? o(Q, !0) : (o(Xi, void 0), o($, !0))
   }
 
-  function ya(e, t = !1) {
-    o(Wi, e, !0), o(Gi, t, !0), o($, !0)
+  function Ta(e, t = !1) {
+    o(Xi, e, !0), o(Zi, t, !0), o($, !0)
   }
-  let ba = n(() => we.open || E(qi) || E(Di) || E(Ai) || E(ji) || E(Mi) && !E(Pi) || E(X) || E(Z) || E(Hi) || E(Ui) || E(Q) || E($) || E(Ki));
-  var xa = or();
-  te(`keydown`, oe, Ei), c(`nco2ly`, e => {
-    var t = Rn(),
-      n = d(w(t), 2),
+  let Ea = n(() => Se.open || D($i) || D(Ni) || D(Ii) || D(Li) || D(Ri) && !D(Bi) || D(X) || D(Z) || D(Ji) || D(Yi) || D(Q) || D($) || D(Qi));
+  var Da = ur();
+  te(`keydown`, ae, Mi), c(`nco2ly`, e => {
+    var t = Vn(),
+      n = d(T(t), 2),
       r = e => {
-        ge(() => {
-          p.title = E(Dn) ?? ``
+        me(() => {
+          p.title = D(An) ?? ``
         })
       };
     y(n, e => {
-      E(Dn) && e(r)
-    }), S(e, t)
+      D(An) && e(r)
+    }), C(e, t)
   });
-  var Sa = w(xa);
+  var Oa = T(Da);
   {
-    let e = n(() => !!F.data);
-    Xt(Sa, {
+    let e = n(() => !!L.data);
+    Xt(Oa, {
       get handlers() {
-        return Zi
+        return ra
       },
       get signedIn() {
-        return E(e)
+        return D(e)
       },
       get loading() {
-        return F.loading
+        return L.loading
       }
     })
   }
-  var Ca = d(Sa, 2),
-    wa = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/Cgd9Wz7C.js`), __vite__mapDeps([20, 1, 21, 11, 4, 5, 22, 6, 7, 8, 9, 2, 10, 12, 13, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+  var ka = d(Oa, 2),
+    Aa = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/CT7y2rCM.js`), __vite__mapDeps([27, 5, 28, 11, 3, 2, 29, 4, 6, 7, 8, 9, 10, 12, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {})
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
-  y(Ca, e => {
-    E(fn) === `ready` && !F.loading && !E(zi) && e(wa)
+  y(ka, e => {
+    D(dn) === `ready` && !L.loading && !D(Gi) && e(Aa)
   });
-  var Ta = d(Ca, 2);
+  var ja = d(ka, 2);
   {
     let r = t => {
-        var n = zn(),
+        var n = Hn(),
           r = e(n);
         Nt(r, {
           class: `size-5`
-        }), x(n), a(n, () => B(P.settings())), i(e => {
-          g(n, `aria-label`, e), g(n, `aria-expanded`, I.playerSettingsOpen)
-        }, [() => P.settings()]), D(`click`, n, () => {
-          I.playerSettingsOpen = !0
-        }), S(t, n)
+        }), x(n), a(n, () => H(I.settings())), i(e => {
+          g(n, `aria-label`, e), g(n, `aria-expanded`, R.playerSettingsOpen)
+        }, [() => I.settings()]), k(`click`, n, () => {
+          R.playerSettingsOpen = !0
+        }), C(t, n)
       },
       c = t => {
-        var n = Bn(),
+        var n = Un(),
           r = e(n);
-        Qe(r, {
+        Xe(r, {
           "aria-hidden": `true`,
           filled: !0,
           class: `size-6 shrink-0 text-yellow-500`
-        }), x(n), a(n, () => B(P.favorite_places())), i(e => {
-          g(n, `aria-label`, e), g(n, `aria-expanded`, E(Mi))
-        }, [() => P.favorite_places()]), D(`click`, n, () => o(Mi, !0)), S(t, n)
+        }), x(n), a(n, () => H(I.favorite_places())), i(e => {
+          g(n, `aria-label`, e), g(n, `aria-expanded`, D(Ri))
+        }, [() => I.favorite_places()]), k(`click`, n, () => o(Ri, !0)), C(t, n)
       };
-    var Ea = e(Ta),
-      Da = e(Ea, !0);
-    x(Ea);
-    var Oa = d(Ea, 4),
-      ka = e => {
-        var t = O(),
-          n = w(t);
-        v(n, () => j(() => import(`../chunks/C1FPnoQV.js`), __vite__mapDeps([99, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 100, 101, 102, 103, 104, 105, 106, 107]), import.meta.url), null, (e, t) => {
-          var n = O(),
-            r = w(n);
-          _(r, () => E(t).default, (e, t) => {
-            t(e, {})
-          }), S(e, n)
-        }), S(e, t)
-      };
-    y(Oa, e => {
-      E(dn) && e(ka)
-    });
-    var Aa = d(Oa, 2);
-    let l;
-    var ja = e(Aa);
-    let f;
     var Ma = e(ja),
-      Na = t => {
-        var n = Vn(),
+      Na = e(Ma, !0);
+    x(Ma);
+    var Pa = d(Ma, 4),
+      Fa = e => {
+        var t = A(),
+          n = T(t);
+        v(n, () => N(() => import(`../chunks/C5DIzW9b.js`), __vite__mapDeps([106, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 107, 108, 109, 110, 111, 112, 113, 114]), import.meta.url), null, (e, t) => {
+          var n = A(),
+            r = T(n);
+          _(r, () => D(t).default, (e, t) => {
+            t(e, {})
+          }), C(e, n)
+        }), C(e, t)
+      };
+    y(Pa, e => {
+      D(un) && e(Fa)
+    });
+    var Ia = d(Pa, 2);
+    let l;
+    var La = e(Ia);
+    let f;
+    var Ra = e(La),
+      za = t => {
+        var n = Wn(),
           r = e(n, !0);
-        x(n), i(e => m(r, e), [() => P.log_in()]), D(`click`, n, () => {
-          if (o(X, !0), E(U)) {
+        x(n), i(e => m(r, e), [() => I.log_in()]), k(`click`, n, () => {
+          if (o(X, !0), D(G)) {
             var e;
-            Re((e = E(U)) == null ? void 0 : e.getCenter(), E(W))
+            Ie((e = D(G)) == null ? void 0 : e.getCenter(), D(K))
           }
-        }), S(t, n)
+        }), C(t, n)
       },
-      Pa = n => {
-        var r = Un(),
+      Ba = n => {
+        var r = Kn(),
           i = e(r),
           a = t => {
-            var n = Hn(),
+            var n = Gn(),
               r = e(n);
-            v(r, () => j(() => import(`../chunks/Do9QPzjE.js`).then(e => e.n), __vite__mapDeps([108, 1, 21, 100, 101, 109, 4, 5]), import.meta.url), null, (e, t) => {
-              var n = O(),
-                r = w(n);
-              _(r, () => E(t).default, (e, t) => {
+            v(r, () => N(() => import(`../chunks/DookmcvY.js`).then(e => e.n), __vite__mapDeps([115, 5, 28, 107, 108, 116, 3, 2]), import.meta.url), null, (e, t) => {
+              var n = A(),
+                r = T(n);
+              _(r, () => D(t).default, (e, t) => {
                 t(e, {
                   get role() {
-                    return F.data.role
+                    return L.data.role
                   }
                 })
-              }), S(e, n)
-            }), x(n), S(t, n)
+              }), C(e, n)
+            }), x(n), C(t, n)
           };
         y(i, e => {
           var t;
-          (t = F.data) != null && t.role && F.data.role !== `user` && e(a)
+          (t = L.data) != null && t.role && L.data.role !== `user` && e(a)
         });
         var s = d(i, 2);
-        v(s, () => j(() => import(`../chunks/8ce2STpL.js`), __vite__mapDeps([110, 1, 5, 111, 21, 104, 2, 103, 11, 4, 112, 22, 6, 7, 8, 9, 10, 12, 13, 18, 14, 15, 17, 19, 16, 113, 25, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 139, 107, 140, 141, 142, 143]), import.meta.url), null, (e, t) => {
-          var n = O(),
-            r = w(n);
-          _(r, () => E(t).default, (e, t) => {
+        v(s, () => N(() => import(`../chunks/CnS_SDbp.js`), __vite__mapDeps([117, 5, 2, 1, 28, 111, 9, 110, 11, 3, 118, 29, 4, 6, 7, 8, 10, 12, 13, 25, 21, 22, 24, 26, 23, 119, 32, 120, 121, 122, 123, 124, 15, 16, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 143, 114, 144, 145, 146, 147]), import.meta.url), null, (e, t) => {
+          var n = A(),
+            r = T(n);
+          _(r, () => D(t).default, (e, t) => {
             t(e, {
               get user() {
-                return F
+                return L
               },
               onlogout: () => {
-                o(K, {
+                o(J, {
                   name: `mainMenu`
                 }, !0)
               },
               onnotificationclick: () => {
-                o(Ai, !0)
+                o(Ii, !0)
               },
               ontogglepixelarts: e => {
-                o(zr, e, !0)
+                o(Gr, e, !0)
               }
             })
-          }), S(e, n)
-        }), x(r), t(3, r, () => Ye, () => ({
+          }), C(e, n)
+        }), x(r), t(3, r, () => qe, () => ({
           duration: 150
-        })), S(n, r)
+        })), C(n, r)
       };
-    y(Ma, e => {
-      !F.loading && !F.data ? e(Na) : F.data && E(U) && E(K).name !== `paintingPixel` && e(Pa, 1)
+    y(Ra, e => {
+      !L.loading && !L.data ? e(za) : L.data && D(G) && D(J).name !== `paintingPixel` && e(Ba, 1)
     });
-    var Fa = d(Ma, 2),
-      Ia = n => {
-        var r = qn(),
+    var Va = d(Ra, 2),
+      Ha = n => {
+        var r = Xn(),
           c = e(r),
           l = t => {
-            var n = Gn(),
-              r = w(n);
+            var n = Jn(),
+              r = T(n);
             ee(r);
             var s = d(r, 2),
               c = e(s);
             It(c, {
               class: `size-5`
-            }), x(s), a(s, () => B(P.leaderboard(), {
+            }), x(s), a(s, () => H(I.leaderboard(), {
               placement: `left`
             }));
             var l = d(s, 2);
-            kn(e(l), {
+            Mn(e(l), {
               class: `size-5`
-            }), x(l), a(l, () => B(P.search(), {
+            }), x(l), a(l, () => H(I.search(), {
               placement: `left`
             }));
             var f = d(l, 2),
               p = t => {
-                var n = Wn(),
-                  r = w(n),
+                var n = qn(),
+                  r = T(n),
                   s = e(r);
-                St(s, {
+                xt(s, {
                   class: `size-5`
-                }), x(r), a(r, () => B(P.alliance(), {
+                }), x(r), a(r, () => H(I.alliance(), {
                   placement: `left`
                 }));
                 var c = d(r, 2);
@@ -2788,31 +2839,31 @@ function sr(r, h) {
                 var f = e(c);
                 Ft(f, {
                   class: `size-5`
-                }), x(c), a(c, () => B(`Overlays`, {
+                }), x(c), a(c, () => H(`Overlays`, {
                   placement: `left`
                 })), i(() => {
-                  g(r, `aria-expanded`, E(Q)), l = u(c, 1, `btn btn-square shadow-md`, null, l, {
-                    "btn-primary": E(C)
-                  }), g(c, `aria-pressed`, E(C))
-                }), D(`click`, r, () => {
-                  R.postTelemetry(`click_alliance`), va()
-                }), D(`click`, c, () => {
-                  R.postTelemetry(`click_overlays`), E(C) || On(), o(C, !E(C))
-                }), S(t, n)
+                  g(r, `aria-expanded`, D(Q)), l = u(c, 1, `btn btn-square shadow-md`, null, l, {
+                    "btn-primary": D(w)
+                  }), g(c, `aria-pressed`, D(w))
+                }), k(`click`, r, () => {
+                  B.postTelemetry(`click_alliance`), wa()
+                }), k(`click`, c, () => {
+                  B.postTelemetry(`click_overlays`), D(w) || jn(), o(w, !D(w))
+                }), C(t, n)
               };
             y(f, e => {
-              F.data && e(p)
+              L.data && e(p)
             }), i(() => {
-              g(s, `aria-expanded`, E(Hi)), g(l, `aria-expanded`, E(ji))
-            }), D(`click`, s, () => {
-              R.postTelemetry(`click_leaderboard`), o(Hi, !0)
-            }), D(`click`, l, () => {
-              R.postTelemetry(`click_search`), o(ji, !0)
-            }), S(t, n)
+              g(s, `aria-expanded`, D(Ji)), g(l, `aria-expanded`, D(Li))
+            }), k(`click`, s, () => {
+              B.postTelemetry(`click_leaderboard`), o(Ji, !0)
+            }), k(`click`, l, () => {
+              B.postTelemetry(`click_search`), o(Li, !0)
+            }), C(t, n)
           },
           f = t => {
-            var n = Kn(),
-              r = w(n);
+            var n = Yn(),
+              r = T(n);
             let c;
             var l = e(r),
               f = e => {
@@ -2826,363 +2877,376 @@ function sr(r, h) {
                 })
               };
             y(l, e => {
-              E(G) ? e(f) : e(p, -1)
-            }), x(r), a(r, () => B(E(G) ? P.unlock() : P.lock(), {
+              D(q) ? e(f) : e(p, -1)
+            }), x(r), a(r, () => H(D(q) ? I.unlock() : I.lock(), {
               placement: `left`
-            })), s(r, e => rt == null ? void 0 : rt(e));
+            })), s(r, e => nt == null ? void 0 : nt(e));
             var m = d(r, 2),
               h = e => {
                 ee(e)
               };
             y(m, e => {
-              xe.showStoreWhilePainting && e(h)
+              ye.showStoreWhilePainting && e(h)
             }), i(() => {
               c = u(r, 1, `btn btn-square not-touchscreen:hidden shadow-md`, null, c, {
-                "btn-primary": E(G)
-              }), g(r, `aria-pressed`, E(G))
-            }), D(`click`, r, () => {
-              o(G, !E(G)), E(G) ? ke.plop.play() : ke.smallPlop.play()
-            }), S(t, n)
+                "btn-primary": D(q)
+              }), g(r, `aria-pressed`, D(q))
+            }), k(`click`, r, () => {
+              o(q, !D(q)), D(q) ? De.plop.play() : De.smallPlop.play()
+            }), C(t, n)
           };
         y(c, e => {
-          E(K).name === `paintingPixel` ? e(f, -1) : e(l)
-        }), x(r), t(3, r, () => Ye, () => ({
+          D(J).name === `paintingPixel` ? e(f, -1) : e(l)
+        }), x(r), t(3, r, () => qe, () => ({
           duration: 150
-        })), S(n, r)
+        })), C(n, r)
       };
-    y(Fa, e => {
-      E(U) && e(Ia)
-    }), x(ja), x(Aa);
-    var La = d(Aa, 2);
+    y(Va, e => {
+      D(G) && e(Ha)
+    }), x(La), x(Ia);
+    var Ua = d(Ia, 2);
     let p, h;
-    var Ra = e(La),
-      za = t => {
-        var n = Jn(),
+    var Wa = e(Ua),
+      Ga = t => {
+        var n = Zn(),
           r = e(n);
         Pt(r, {
           class: `size-3.5`
-        }), x(n), a(n, () => B(P.info(), {
+        }), x(n), a(n, () => H(I.info(), {
           placement: `right`
-        })), i(() => g(n, `aria-expanded`, E(Ui))), D(`click`, n, () => {
-          R.postTelemetry(`click_info`), o(Ui, !0)
-        }), S(t, n)
+        })), i(() => g(n, `aria-expanded`, D(Yi))), k(`click`, n, () => {
+          B.postTelemetry(`click_info`), o(Yi, !0)
+        }), C(t, n)
       };
-    y(Ra, e => {
-      E(K).name !== `paintingPixel` && e(za)
+    y(Wa, e => {
+      D(J).name !== `paintingPixel` && e(Ga)
     });
-    var Ba = d(Ra, 2),
-      Va = e(Ba);
-    a(Va, () => B(P.zoom_in(), {
+    var Ka = d(Wa, 2),
+      qa = e(Ka);
+    a(qa, () => H(I.zoom_in(), {
       placement: `right`
     }));
-    var Ha = d(Va, 2);
-    a(Ha, () => B(P.zoom_out(), {
+    var Ja = d(qa, 2);
+    a(Ja, () => H(I.zoom_out(), {
       placement: `right`
-    })), x(Ba);
-    var Ua = d(Ba, 2),
-      Wa = t => {
-        var n = Yn(),
+    })), x(Ka);
+    var Ya = d(Ka, 2),
+      Xa = t => {
+        var n = Qn(),
           r = e(n);
         jt(r, {
           class: `size-4`
-        }), x(n), a(n, () => B(`Select Area`, {
+        }), x(n), a(n, () => H(`Select Area`, {
           placement: `right`,
-          shortcut: Ue.label(`map.select-area`)
-        })), i(() => g(n, `aria-pressed`, E(K).name === `selectArea`)), D(`click`, n, () => {
-          o(K, {
+          shortcut: Ve.label(`map.select-area`)
+        })), i(() => g(n, `aria-pressed`, D(J).name === `selectArea`)), k(`click`, n, () => {
+          o(J, {
             name: `selectArea`
           }, !0)
-        }), S(t, n)
+        }), C(t, n)
       },
-      Ga = n(() => E(K).name !== `paintingPixel` && F.hasAnyPermission(We.tools.selectArea));
-    y(Ua, e => {
-      E(Ga) && e(Wa)
+      Za = n(() => D(J).name !== `paintingPixel` && L.hasAnyPermission(He.tools.selectArea));
+    y(Ya, e => {
+      D(Za) && e(Xa)
     });
-    var Ka = d(Ua, 2),
-      qa = t => {
-        var n = Yn(),
+    var Qa = d(Ya, 2),
+      $a = t => {
+        var n = Qn(),
           r = e(n);
-        Ke(r, {
+        We(r, {
           class: `size-4`,
           onclick: () => {
-            o(_n, !E(_n))
+            o(gn, !D(gn))
           }
-        }), x(n), a(n, () => B(P.hide_ui(), {
+        }), x(n), a(n, () => H(I.hide_ui(), {
           placement: `right`
-        })), S(t, n)
+        })), C(t, n)
       };
-    y(Ka, e => {
-      E(gn) && e(qa)
+    y(Qa, e => {
+      D(hn) && e($a)
     });
-    var Ja = d(Ka, 2),
-      Ya = t => {
-        var n = Xn();
+    var eo = d(Qa, 2),
+      to = t => {
+        var n = $n();
         let r;
         var o = e(n);
-        Ge(o, {
+        Ue(o, {
           class: `size-3`
-        }), x(n), a(n, () => B(P.refresh(), {
+        }), x(n), a(n, () => H(I.refresh(), {
           placement: `right`
         })), i(() => r = u(n, 1, `btn btn-sm btn-circle`, null, r, {
-          hidden: !vn
-        })), D(`click`, n, () => {
-          window.location.replace(M.url.origin)
-        }), S(t, n)
+          hidden: !_n
+        })), k(`click`, n, () => {
+          window.location.replace(P.url.origin)
+        }), C(t, n)
       };
-    y(Ja, e => {
-      E(K).name !== `paintingPixel` && e(Ya)
-    }), x(La), re(La, e => o(nn, e), () => E(nn));
-    var Xa = d(La, 2);
+    y(eo, e => {
+      D(J).name !== `paintingPixel` && e(to)
+    });
+    var no = d(eo, 2),
+      ro = t => {
+        var n = er();
+        Tn(e(n), {}), x(n), a(n, () => H(I.christmas_album_title(), {
+          placement: `right`
+        })), i(e => g(n, `aria-label`, e), [() => I.christmas_album_title()]), k(`click`, n, () => {
+          var e;
+          L.data ? (e = D(En)) == null || e.goHome() : o(X, !0)
+        }), C(t, n)
+      };
+    y(no, e => {
+      wn && D(J).name === `mainMenu` && e(ro)
+    }), x(Ua), ne(Ua, e => o(tn, e), () => D(tn));
+    var io = d(Ua, 2);
     let b;
-    var Za = e(Xa),
-      Qa = e => {
-        var t = O(),
-          n = w(t);
-        v(n, () => j(() => import(`../chunks/BWzhi0_V.js`).then(e => e.n), __vite__mapDeps([144, 1, 21, 104, 2, 4, 5, 112, 6, 7, 8, 9, 10, 11, 12, 13, 19, 25, 118, 103, 105, 145, 146, 147, 125, 148, 149, 150, 151, 152, 153, 154, 155, 156, 23]), import.meta.url), null, (e, t) => {
-          var n = O(),
-            r = w(n);
-          _(r, () => E(t).default, (e, t) => {
+    var ao = e(io),
+      oo = e => {
+        var t = A(),
+          n = T(t);
+        v(n, () => N(() => import(`../chunks/DkFQ6_if.js`).then(e => e.n), __vite__mapDeps([148, 5, 28, 111, 9, 3, 2, 118, 4, 6, 7, 8, 10, 11, 12, 13, 26, 32, 124, 110, 112, 149, 150, 151, 129, 152, 153, 154, 155, 156, 157, 158, 159, 160, 30]), import.meta.url), null, (e, t) => {
+          var n = A(),
+            r = T(n);
+          _(r, () => D(t).default, (e, t) => {
             t(e, {
               get userData() {
-                return F.data
+                return L.data
               },
               get map() {
-                return E(U)
+                return D(G)
               },
               onappeal: e => {
-                o(Oi, e, !0), o(Di, !0)
+                o(Pi, e, !0), o(Ni, !0)
               },
               get open() {
-                return E(ki)
+                return D(Fi)
               },
               set open(e) {
-                o(ki, e, !0)
+                o(Fi, e, !0)
               }
             })
-          }), S(e, n)
-        }), S(e, t)
+          }), C(e, n)
+        }), C(e, t)
       },
-      $a = n(() => F.data && F.timeoutUntil && F.timeoutUntil.getTime() > Date.now());
-    y(Za, e => {
-      E($a) && e(Qa)
+      so = n(() => L.data && L.timeoutUntil && L.timeoutUntil.getTime() > Date.now());
+    y(ao, e => {
+      D(so) && e(oo)
     });
-    var eo = d(Za, 2),
-      to = n => {
-        var r = Zn(),
+    var co = d(ao, 2),
+      lo = n => {
+        var r = tr(),
           a = e(r);
-        qe(a, {
+        Ge(a, {
           class: `size-5`
         });
         var o = d(a);
-        x(r), i(e => m(o, ` ${e??``}`), [() => P.offline()]), t(1, r, () => Ye, () => ({
+        x(r), i(e => m(o, ` ${e??``}`), [() => I.offline()]), t(1, r, () => qe, () => ({
           duration: 1e3
-        })), t(2, r, () => Ye), S(n, r)
+        })), t(2, r, () => qe), C(n, r)
       };
-    y(eo, e => {
-      R.online || e(to)
+    y(co, e => {
+      B.online || e(lo)
     });
-    var no = d(eo, 2),
-      ro = n => {
-        var r = Qn(),
+    var uo = d(co, 2),
+      fo = n => {
+        var r = nr(),
           a = e(r, !0);
-        x(r), i(e => m(a, e), [() => P.duplicate_account_banner()]), D(`click`, r, () => I.accountConflictDialogOpen = !0), t(1, r, () => Ye, () => ({
+        x(r), i(e => m(a, e), [() => I.duplicate_account_banner()]), k(`click`, r, () => R.accountConflictDialogOpen = !0), t(1, r, () => qe, () => ({
           duration: 300
-        })), t(2, r, () => Ye), S(n, r)
+        })), t(2, r, () => qe), C(n, r)
       };
-    y(no, e => {
+    y(uo, e => {
       var t;
-      (t = F.data) != null && t.accountConflict && !I.accountConflictDialogOpen && e(ro)
+      (t = L.data) != null && t.accountConflict && !R.accountConflictDialogOpen && e(fo)
     });
-    var io = d(no, 2),
-      ao = n => {
-        var r = $n(),
+    var po = d(uo, 2),
+      mo = n => {
+        var r = rr(),
           a = e(r);
         Ht(a, {
           class: `size-5`
         });
         var o = d(a);
-        x(r), i(e => m(o, ` ${e??``}`), [() => P.zoom_in_to_see_the_pixels()]), D(`click`, r, () => {
+        x(r), i(e => m(o, ` ${e??``}`), [() => I.zoom_in_to_see_the_pixels()]), k(`click`, r, () => {
           var e;
-          (e = E(U)) == null || e.flyTo({
-            center: E(U).getCenter(),
-            zoom: N
+          (e = D(G)) == null || e.flyTo({
+            center: D(G).getCenter(),
+            zoom: F
           })
-        }), t(3, r, () => Ye, () => ({
+        }), t(3, r, () => qe, () => ({
           duration: 300
-        })), S(n, r)
+        })), C(n, r)
       };
-    y(io, e => {
-      E(W) < dt && e(ao)
-    }), x(Xa), re(Xa, e => o(tn, e), () => E(tn));
-    var oo = d(Xa, 2);
+    y(po, e => {
+      D(K) < ut && e(mo)
+    }), x(io), ne(io, e => o(Qt, e), () => D(Qt));
+    var ho = d(io, 2);
     let te;
-    r(e(oo)), x(oo), re(oo, e => o(on, e), () => E(on));
-    var so = d(oo, 2);
-    let ne;
-    var co = e(so),
-      lo = e => {
+    r(e(ho)), x(ho), ne(ho, e => o(an, e), () => D(an));
+    var go = d(ho, 2);
+    let S;
+    var _o = e(go),
+      vo = e => {
         {
-          let t = n(() => E(Qt) - 96 - 32);
+          let t = n(() => D(Zt) - 96 - 32);
           $t(e, {
             class: `z-30`,
             get maxWidth() {
-              return E(t)
+              return D(t)
             },
-            onclick: Bi
+            onclick: Ki
           })
         }
       },
-      uo = e => {
+      yo = e => {
         {
-          let t = n(() => E(Qt) - 96 - 32);
+          let t = n(() => D(Zt) - 96 - 32);
           wt(e, {
             class: `z-30`,
             get maxWidth() {
-              return E(t)
+              return D(t)
             },
             onclick: async () => {
-              if (R.postTelemetry(`click_paint`), !F.data) o(X, !0), E(U) && Re(E(U).getCenter(), E(W));
-              else if (!E(U)) E(fn) === `failed` ? Sr() : L.info(P.map_still_loading(), {
-                id: tt
+              if (B.postTelemetry(`click_paint`), !L.data) o(X, !0), D(G) && Ie(D(G).getCenter(), D(K));
+              else if (!D(G)) D(dn) === `failed` ? Er() : z.info(I.map_still_loading(), {
+                id: $e
               });
-              else if (F.charges !== void 0 && F.charges < 1) {
+              else if (L.charges !== void 0 && L.charges < 1) {
                 let {
                   default: e
-                } = await j(async () => {
+                } = await N(async () => {
                   let {
                     default: e
-                  } = await import(`../chunks/DGDIOKqX.js`);
+                  } = await import(`../chunks/-UNVgqej.js`);
                   return {
                     default: e
                   }
-                }, __vite__mapDeps([157, 1, 21, 6, 5, 7, 8, 9, 2, 10, 11, 4, 12, 13, 23]), import.meta.url);
-                L.warning(e, {
+                }, __vite__mapDeps([161, 5, 28, 4, 2, 6, 7, 8, 9, 10, 11, 3, 12, 13, 30]), import.meta.url);
+                z.warning(e, {
                   icon: Wt
                 })
               } else {
-                if (F.timeoutUntil) {
-                  o(ki, !0);
+                if (L.timeoutUntil) {
+                  o(Fi, !0);
                   return
                 }
-                ke.smallDropplet.play(), await Ae.loadPawtect(), o(K, {
+                De.smallDropplet.play(), await Oe.loadPawtect(), o(J, {
                   name: `paintingPixel`
                 }, !0)
               }
             },
             get disabled() {
-              return F.loading
+              return L.loading
             },
             get loading() {
-              return F.loading
+              return L.loading
             },
             get charges() {
-              return F.charges
+              return L.charges
             }
           })
         }
       },
-      fo = e => {
-        var t = er();
-        S(e, t)
+      bo = e => {
+        var t = ir();
+        C(e, t)
       };
-    y(co, e => {
-      E(K).name === `mainMenu` && E(zi) && V.introduces ? e(lo) : E(K).name === `mainMenu` ? e(uo, 1) : e(fo, -1)
-    }), x(so);
-    var po = d(so, 2);
-    let ie;
-    c(e(po)), x(po), re(po, e => o(sn, e), () => E(sn));
-    var mo = d(po, 2),
-      ho = r => {
-        var s = O(),
-          c = w(s),
+    y(_o, e => {
+      D(J).name === `mainMenu` && D(Gi) && U.introduces ? e(vo) : D(J).name === `mainMenu` ? e(yo, 1) : e(bo, -1)
+    }), x(go);
+    var xo = d(go, 2);
+    let re;
+    c(e(xo)), x(xo), ne(xo, e => o(on, e), () => D(on));
+    var So = d(xo, 2),
+      Co = r => {
+        var s = A(),
+          c = T(s),
           l = n => {
-            var r = tr(),
+            var r = ar(),
               i = e(r),
               a = e(i);
-            v(a, () => j(() => import(`../chunks/Cub51IK4.js`), __vite__mapDeps([158, 1, 21, 104, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 25, 114, 118, 103, 159, 160, 161, 162, 163, 19, 109, 121, 164, 134, 135, 145, 123, 124, 125, 126, 108, 100, 101, 165, 166, 167, 168, 169, 170, 171, 172, 173, 122, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 133, 192, 193, 194, 147, 148, 149, 150, 151, 139, 107, 195, 141, 196]), import.meta.url), null, (e, t) => {
-              var n = O(),
-                r = w(n);
-              _(r, () => E(t).default, (e, t) => {
+            v(a, () => N(() => import(`../chunks/IAMG_fX8.js`), __vite__mapDeps([162, 5, 28, 111, 9, 3, 2, 4, 6, 7, 8, 10, 11, 12, 13, 23, 32, 120, 124, 110, 163, 164, 17, 165, 166, 26, 116, 125, 167, 138, 139, 149, 127, 128, 129, 130, 115, 107, 108, 168, 169, 170, 171, 172, 173, 174, 175, 176, 126, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 137, 195, 196, 197, 151, 152, 153, 154, 155, 143, 114, 198, 145, 199]), import.meta.url), null, (e, t) => {
+              var n = A(),
+                r = T(n);
+              _(r, () => D(t).default, (e, t) => {
                 t(e, {
                   get latLon() {
-                    return E(K).latLon
+                    return D(J).latLon
                   },
                   get map() {
-                    return E(U)
+                    return D(G)
                   },
                   get crosshair() {
-                    return E(Y)
+                    return D(Y)
                   },
                   get pixelInfoCache() {
-                    return un
+                    return ln
                   },
                   get season() {
-                    return yt
+                    return vt
                   },
                   get tileSize() {
-                    return et
+                    return Qe
                   },
                   get pixelArtZoom() {
-                    return N
+                    return F
                   },
                   get zoom() {
-                    return E(W)
+                    return D(K)
                   },
                   get opaquePixelArt() {
-                    return E(Rr)
+                    return D(Wr)
                   },
-                  onclose: () => o(K, {
+                  onclose: () => o(J, {
                     name: `mainMenu`
                   }, !0),
-                  onclickalliance: ya,
+                  onclickalliance: Ta,
                   oneditfavorite: e => {
-                    o(Ni, e, !0), o(Mi, !0)
+                    o(zi, e, !0), o(Ri, !0)
                   },
                   onclickshare: e => {
-                    o(Xr, e, !0), o(Yr, !0)
+                    o(ni, e, !0), o(ti, !0)
                   },
                   onclickpaint: async ([e, t]) => {
                     var n, r;
-                    if (R.postTelemetry(`click_paint_selected_pixel`), !F.data) {
+                    if (B.postTelemetry(`click_paint_selected_pixel`), !L.data) {
                       o(X, !0);
                       return
                     }
-                    if (F.timeoutUntil) {
-                      o(ki, !0);
+                    if (L.timeoutUntil) {
+                      o(Fi, !0);
                       return
                     }
-                    if (F.charges !== void 0 && F.charges < 1) {
-                      L.warning(P.you_dont_have_charges_to_paint());
+                    if (L.charges !== void 0 && L.charges < 1) {
+                      z.warning(I.you_dont_have_charges_to_paint());
                       return
                     }
-                    await Ae.loadPawtect();
-                    let i = _t(nt.latLonToPixelBoundsLatLon(e, t, N));
-                    (n = E(U)) == null || n.flyTo({
+                    await Oe.loadPawtect();
+                    let i = gt(et.latLonToPixelBoundsLatLon(e, t, F));
+                    (n = D(G)) == null || n.flyTo({
                       center: {
                         lat: i[0],
                         lon: i[1]
                       }
-                    }), o(K, {
+                    }), o(J, {
                       name: `paintingPixel`,
                       clickedLatLon: [e, t]
-                    }, !0), (r = E(Y)) == null || r.clear()
+                    }, !0), (r = D(Y)) == null || r.clear()
                   },
                   onclickregion: e => {
-                    o(Zr, e, !0), o(Ki, !0)
+                    o(ri, e, !0), o(Qi, !0)
                   },
                   onclickmodaction: (e, t, n, r) => {
-                    let i = E(U);
-                    i == null || i.setZoom(Math.max(E(W), N + 3.5));
-                    let a = nt.latLonToPixelBoundsLatLon(n[0], n[1], N);
+                    let i = D(G);
+                    i == null || i.setZoom(Math.max(D(K), F + 3.5));
+                    let a = et.latLonToPixelBoundsLatLon(n[0], n[1], F);
                     if (i == null || i.setCenter({
                         lat: a.min[0],
                         lng: (a.max[1] + a.min[1]) / 2
                       }), !(e != null && e.paintedBy)) {
-                      L.error(P.report_failed());
+                      z.error(I.report_failed());
                       return
                     }
                     let s = e.paintedBy;
-                    o(yi, t, !0), o(bi, [{
+                    o(Ti, t, !0), o(Ei, [{
                       id: s.id,
                       name: s.name,
                       picture: s.picture,
@@ -3191,104 +3255,104 @@ function sr(r, h) {
                       allianceName: s.allianceName ?? void 0,
                       timedOut: s.timedOut,
                       banned: s.banned
-                    }], !0), o(xi, n, !0), o(Ci, (i == null ? void 0 : i.getZoom()) ?? 0, !0), o(Si, r === `report-user` && i ? ft(i, {
+                    }], !0), o(Di, n, !0), o(ki, (i == null ? void 0 : i.getZoom()) ?? 0, !0), o(Oi, r === `report-user` && i ? dt(i, {
                       maxHeight: 1080,
                       maxWidth: 1080
-                    }) : void 0, !0), o(vi, r, !0), o(wi, void 0), o(_i, !0), o(yn, `select-pixel`)
+                    }) : void 0, !0), o(wi, r, !0), o(Ai, void 0), o(Ci, !0), o(vn, `select-pixel`)
                   }
                 })
-              }), S(e, n)
-            }), x(i), x(r), t(3, i, () => Je, () => ({
+              }), C(e, n)
+            }), x(i), x(r), t(3, i, () => Ke, () => ({
               duration: 100
-            })), S(n, r)
+            })), C(n, r)
           },
           u = r => {
-            var a = nr(),
+            var a = or(),
               s = e(a),
               c = e(s);
-            v(c, () => j(() => import(`../chunks/CVuIderX.js`), __vite__mapDeps([197, 1, 2, 8, 21, 3, 11, 4, 5, 22, 6, 7, 9, 10, 12, 13, 19, 16, 25, 198, 103, 104, 114, 115, 199, 200, 116, 117, 118, 201, 202, 203, 204, 119, 120, 161, 205, 206, 121, 105, 207, 208, 209, 210, 135, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233]), import.meta.url), null, (e, t) => {
-              var r = O(),
-                i = w(r),
-                a = () => E(Lr) === 1,
+            v(c, () => N(() => import(`../chunks/C9NdJIoZ.js`), __vite__mapDeps([200, 5, 9, 7, 28, 20, 11, 3, 2, 29, 4, 6, 8, 10, 12, 13, 26, 23, 32, 201, 110, 111, 120, 121, 202, 203, 122, 123, 124, 204, 205, 206, 207, 15, 16, 17, 208, 209, 125, 112, 210, 211, 212, 213, 139, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236]), import.meta.url), null, (e, t) => {
+              var r = A(),
+                i = T(r),
+                a = () => D(Ur) === 1,
                 s = e => {
-                  xe.artOpacity = e ? 100 : 50, xe.save()
+                  ye.artOpacity = e ? 100 : 50, ye.save()
                 };
               {
-                let e = n(() => !E(T)),
-                  r = n(() => E(T) ? Gt : void 0);
-                _(i, () => E(t).default, (t, n) => {
+                let e = n(() => !D(E)),
+                  r = n(() => D(E) ? Gt : void 0);
+                _(i, () => D(t).default, (t, n) => {
                   n(t, {
                     get map() {
-                      return E(U)
+                      return D(G)
                     },
                     get clickedLatLon() {
-                      return E(K).clickedLatLon
+                      return D(J).clickedLatLon
                     },
                     get tileSize() {
-                      return et
+                      return Qe
                     },
                     get tileZoom() {
-                      return N
+                      return F
                     },
                     get season() {
-                      return yt
+                      return vt
                     },
                     get crosshair() {
-                      return E(Jr)
+                      return D(ei)
                     },
                     get closeAfterPaint() {
-                      return E(e)
+                      return D(e)
                     },
-                    pixelArtSourceId: q,
-                    refreshPixelArt: () => E(U) && Or(E(U)),
-                    hidePixelHover: Pr,
+                    pixelArtSourceId: Mr,
+                    refreshPixelArt: () => D(G) && Nr(D(G)),
+                    hidePixelHover: Br,
                     get opaquePixelArt() {
                       return a()
                     },
                     set opaquePixelArt(e) {
                       s(e)
                     },
-                    hoverLayerId: J,
+                    hoverLayerId: Fr,
                     get previewBeforeLayerId() {
-                      return E(r)
+                      return D(r)
                     },
-                    onclose: fr,
+                    onclose: gr,
                     get screenLocked() {
-                      return E(G)
+                      return D(q)
                     },
                     set screenLocked(e) {
-                      o(G, e, !0)
+                      o(q, e, !0)
                     }
                   })
                 })
               }
-              S(e, r)
-            }), x(s), x(a), re(a, e => o(an, e), () => E(an)), i(() => g(a, `data-template-build-paint-panel`, E(T) ? `` : void 0)), t(3, s, () => Je, () => ({
+              C(e, r)
+            }), x(s), x(a), ne(a, e => o(rn, e), () => D(rn)), i(() => g(a, `data-template-build-paint-panel`, D(E) ? `` : void 0)), t(3, s, () => Ke, () => ({
               duration: 100
-            })), S(r, a)
+            })), C(r, a)
           },
           f = t => {
-            var n = rr(),
+            var n = sr(),
               r = e(n);
-            v(r, () => j(() => import(`../chunks/CIr6tQUO.js`), __vite__mapDeps([234, 1, 2, 8, 21, 103, 104, 11, 4, 5, 22, 6, 7, 9, 10, 12, 13, 25, 198, 114, 115, 199, 200, 118, 160, 161, 235, 236, 210, 135, 129, 188, 237, 238, 208, 134, 147, 125, 148, 149, 150, 151, 239, 240, 109, 105, 164, 123, 124, 126, 108, 100, 101, 165, 241, 166, 167, 213, 242, 243, 244, 245, 246, 222, 247]), import.meta.url), null, (e, t) => {
-              var n = O(),
-                r = w(n);
-              _(r, () => E(t).default, (e, t) => {
+            v(r, () => N(() => import(`../chunks/BmEXXOrJ.js`), __vite__mapDeps([237, 5, 9, 7, 28, 110, 111, 11, 3, 2, 29, 4, 6, 8, 10, 12, 13, 32, 201, 120, 121, 202, 203, 124, 164, 17, 238, 239, 213, 139, 133, 191, 240, 241, 211, 138, 151, 129, 152, 153, 154, 155, 242, 243, 116, 112, 167, 127, 128, 130, 115, 107, 108, 168, 244, 169, 170, 216, 245, 246, 247, 248, 249, 225, 250]), import.meta.url), null, (e, t) => {
+              var n = A(),
+                r = T(n);
+              _(r, () => D(t).default, (e, t) => {
                 t(e, {
                   get map() {
-                    return E(U)
+                    return D(G)
                   },
                   get tileSize() {
-                    return et
+                    return Qe
                   },
                   get pixelArtZoom() {
-                    return Ee
+                    return we
                   },
                   get season() {
-                    return yt
+                    return vt
                   },
                   get crosshair() {
-                    return E(Jr)
+                    return D(ei)
                   },
                   onmodaction: e => {
                     var t;
@@ -3301,90 +3365,90 @@ function sr(r, h) {
                       onSuccess: c
                     } = e;
                     if (!n || n.length === 0) {
-                      L.error(P.report_failed());
+                      z.error(I.report_failed());
                       return
                     }
-                    o(yi, r, !0), o(bi, n, !0), o(xi, i, !0), o(Ci, a ?? ((t = E(U)) == null ? void 0 : t.getZoom()) ?? 0, !0), o(Si, void 0), o(vi, s, !0), o(wi, {
+                    o(Ti, r, !0), o(Ei, n, !0), o(Di, i, !0), o(ki, a ?? ((t = D(G)) == null ? void 0 : t.getZoom()) ?? 0, !0), o(Oi, void 0), o(wi, s, !0), o(Ai, {
                       onSuccess: c
-                    }, !0), o(_i, !0), o(yn, `select-area`)
+                    }, !0), o(Ci, !0), o(vn, `select-area`)
                   },
-                  onclose: Ti
+                  onclose: ji
                 })
-              }), S(e, n)
-            }), x(n), S(t, n)
+              }), C(e, n)
+            }), x(n), C(t, n)
           },
           p = n => {
-            var r = ir(),
+            var r = cr(),
               s = e(r),
               c = e(s),
               l = e(c),
               u = e(l),
               f = e(u);
-            Ze(f, {
+            Ye(f, {
               class: `inline size-4`
             });
             var p = d(f);
             x(u);
             var h = d(u, 2),
               ee = e(h);
-            Xe(ee, {
+            Je(ee, {
               class: `size-4`
-            }), x(h), a(h, () => B(P.close())), x(l);
+            }), x(h), a(h, () => H(I.close())), x(l);
             var _ = d(l, 2),
               v = e(_),
               y = e(v);
             Mt(y, {
               class: `size-6`
             }), x(v), x(_), x(c), x(s), x(r), i((e, t) => {
-              m(p, ` ${e??``}`), g(h, `aria-label`, t), v.disabled = E(K).hq === void 0 || E(hi)
-            }, [() => P.select_headquarters(), () => P.close()]), D(`click`, h, () => {
-              o(K, {
+              m(p, ` ${e??``}`), g(h, `aria-label`, t), v.disabled = D(J).hq === void 0 || D(xi)
+            }, [() => I.select_headquarters(), () => I.close()]), k(`click`, h, () => {
+              o(J, {
                 name: `mainMenu`
               }, !0)
-            }), D(`click`, v, async () => {
-              if (E(K).name === `selectHq`) {
-                let t = E(K).hq;
+            }), k(`click`, v, async () => {
+              if (D(J).name === `selectHq`) {
+                let t = D(J).hq;
                 if (t) try {
                   var e;
-                  o(hi, !0), E(K).purpose === `unlock` ? (await R.unlockAllianceHeadquarters({
+                  o(xi, !0), D(J).purpose === `unlock` ? (await B.unlockAllianceHeadquarters({
                     latitude: t[0],
                     longitude: t[1]
-                  }), L.success(P.alliance_hq_unlocked_successfully())) : await R.updateAllianceHeadquarters(t[0], t[1]), (e = E(Y)) == null || e.clear(), st.shouldReload = !0, st.openHeadquarters = !0, o(Q, !0), o(K, {
+                  }), z.success(I.alliance_hq_unlocked_successfully())) : await B.updateAllianceHeadquarters(t[0], t[1]), (e = D(Y)) == null || e.clear(), ot.shouldReload = !0, ot.openHeadquarters = !0, o(Q, !0), o(J, {
                     name: `mainMenu`
                   }, !0)
                 } catch (e) {
-                  L.error(e.message)
+                  z.error(e.message)
                 } finally {
-                  o(hi, !1)
+                  o(xi, !1)
                 }
               }
-            }), t(3, s, () => Je, () => ({
+            }), t(3, s, () => Ke, () => ({
               duration: 100
-            })), S(n, r)
+            })), C(n, r)
           },
           h = e => {
             {
-              let t = n(() => E(K).position !== void 0);
+              let t = n(() => D(J).position !== void 0);
               Yt(e, {
                 get selected() {
-                  return E(t)
+                  return D(t)
                 },
-                oncancel: () => Ii(),
+                oncancel: () => Hi(),
                 onconfirm: () => {
-                  E(K).name === `selectFavoritePosition` && E(K).position && Ii(E(K).position)
+                  D(J).name === `selectFavoritePosition` && D(J).position && Hi(D(J).position)
                 }
               })
             }
           },
           ee = n => {
-            var r = ar(),
+            var r = lr(),
               s = e(r),
               c = e(s),
               l = e(c),
               u = e(l),
               f = e(u),
               p = e(f);
-            Ze(p, {
+            Ye(p, {
               class: `inline size-4`
             });
             var h = d(p);
@@ -3394,157 +3458,157 @@ function sr(r, h) {
             x(ee), x(u);
             var v = d(u, 2),
               y = e(v);
-            Xe(y, {
+            Je(y, {
               class: `size-4`
-            }), x(v), a(v, () => B(P.cancel())), x(l);
+            }), x(v), a(v, () => H(I.cancel())), x(l);
             var b = d(l, 2),
               te = e(b),
-              ne = e(te);
-            Mt(ne, {
+              S = e(te);
+            Mt(S, {
               class: `size-6`
             }), x(te), x(b), x(c), x(s), x(r), i((e, t, n) => {
-              m(h, ` ${e??``}`), m(_, t), g(v, `aria-label`, n), te.disabled = E(K).start === void 0
-            }, [() => P.alliance_template_main_start_title(), () => P.alliance_template_main_start_hint(), () => P.cancel()]), D(`click`, v, () => {
+              m(h, ` ${e??``}`), m(_, t), g(v, `aria-label`, n), te.disabled = D(J).start === void 0
+            }, [() => I.alliance_template_main_start_title(), () => I.alliance_template_main_start_hint(), () => I.cancel()]), k(`click`, v, () => {
               var e;
-              (e = E(Y)) == null || e.clear(), o(K, {
+              (e = D(Y)) == null || e.clear(), o(J, {
                 name: `mainMenu`
               }, !0)
-            }), D(`click`, te, () => {
+            }), k(`click`, te, () => {
               var e;
-              if (E(K).name !== `selectOverlayStart` || !E(K).start) return;
-              let [t, n] = E(K).start, [r, i] = nt.latLonToPixels(t, n, N);
-              o(ce, {
-                ...E(K).request,
+              if (D(J).name !== `selectOverlayStart` || !D(J).start) return;
+              let [t, n] = D(J).start, [r, i] = et.latLonToPixels(t, n, F);
+              o(se, {
+                ...D(J).request,
                 startX: Math.round(r),
                 startY: Math.round(i)
-              }, !0), (e = E(Y)) == null || e.clear(), o(C, !0), o(K, {
+              }, !0), (e = D(Y)) == null || e.clear(), o(w, !0), o(J, {
                 name: `mainMenu`
               }, !0)
-            }), t(3, s, () => Je, () => ({
+            }), t(3, s, () => Ke, () => ({
               duration: 100
-            })), S(n, r)
+            })), C(n, r)
           };
         y(c, e => {
-          E(K).name === `pixelSelected` && E(Y) ? e(l) : E(K).name === `paintingPixel` && E(Jr) ? e(u, 1) : E(K).name === `selectArea` ? e(f, 2) : E(K).name === `selectHq` ? e(p, 3) : E(K).name === `selectFavoritePosition` ? e(h, 4) : E(K).name === `selectOverlayStart` && e(ee, 5)
-        }), S(r, s)
+          D(J).name === `pixelSelected` && D(Y) ? e(l) : D(J).name === `paintingPixel` && D(ei) ? e(u, 1) : D(J).name === `selectArea` ? e(f, 2) : D(J).name === `selectHq` ? e(p, 3) : D(J).name === `selectFavoritePosition` ? e(h, 4) : D(J).name === `selectOverlayStart` && e(ee, 5)
+        }), C(r, s)
       };
-    y(mo, e => {
-      E(U) && e(ho)
+    y(So, e => {
+      D(G) && e(Co)
     });
-    var go = d(mo, 2),
-      _o = e => {
-        var t = O(),
-          r = w(t);
-        v(r, () => j(() => import(`../chunks/BKu4m2t2.js`), __vite__mapDeps([248, 1, 5, 8, 21, 4, 22, 6, 7, 9, 2, 10, 11, 12, 13, 25, 198, 103, 104, 114, 115, 199, 200, 102, 249, 118, 181, 250, 161, 162, 121, 105, 251, 252, 173, 226, 227, 253, 254, 210, 135, 145, 147, 125, 148, 149, 150, 151, 255, 127, 256, 257, 220, 213, 258, 216, 245, 259, 208, 209, 241, 168, 260, 261, 211, 262, 217, 225, 224, 263, 264, 265, 223, 266, 267]), import.meta.url), null, (e, t) => {
-          var r = O(),
-            i = w(r);
+    var wo = d(So, 2),
+      To = e => {
+        var t = A(),
+          r = T(t);
+        v(r, () => N(() => import(`../chunks/D31EwEe2.js`), __vite__mapDeps([251, 5, 2, 7, 28, 3, 29, 4, 6, 8, 9, 10, 11, 12, 13, 32, 201, 110, 111, 120, 121, 202, 203, 109, 252, 124, 184, 253, 17, 165, 125, 112, 254, 255, 176, 229, 230, 256, 257, 213, 139, 149, 151, 129, 152, 153, 154, 155, 258, 131, 259, 260, 223, 216, 261, 219, 248, 262, 14, 211, 212, 244, 171, 263, 264, 214, 265, 220, 228, 227, 266, 267, 268, 226, 269, 270]), import.meta.url), null, (e, t) => {
+          var r = A(),
+            i = T(r);
           {
-            let e = n(() => xe.showStoreWhilePainting ? ee : void 0);
-            _(i, () => E(t).default, (t, n) => {
+            let e = n(() => ye.showStoreWhilePainting ? ee : void 0);
+            _(i, () => D(t).default, (t, n) => {
               n(t, {
                 get open() {
-                  return E(C)
+                  return D(w)
                 },
                 get map() {
-                  return E(U)
+                  return D(G)
                 },
                 get season() {
-                  return yt
+                  return vt
                 },
                 get tileSize() {
-                  return et
+                  return Qe
                 },
                 get tileZoom() {
-                  return N
+                  return F
                 },
-                hoverLayerId: J,
-                pixelArtSourceId: q,
+                hoverLayerId: Fr,
+                pixelArtSourceId: Mr,
                 get placementRequest() {
-                  return E(ce)
+                  return D(se)
                 },
-                onplacementrequestconsumed: () => o(ce, void 0),
+                onplacementrequestconsumed: () => o(se, void 0),
                 onallianceeditor: e => {
-                  o(ce, void 0), o(le, e, !0), o(C, !1), o(Q, !0)
+                  o(se, void 0), o(ce, e, !0), o(w, !1), o(Q, !0)
                 },
-                refreshPixelArt: () => E(U) && Or(E(U)),
+                refreshPixelArt: () => D(G) && Nr(D(G)),
                 get storeButton() {
-                  return E(e)
+                  return D(e)
                 },
                 get zoomButtons() {
-                  return xe.showZoomWhilePaintingOverlay
+                  return ye.showZoomWhilePaintingOverlay
                 },
-                onopenbuild: Nn,
-                onstopbuild: Pn,
-                onclose: Fn,
+                onopenbuild: In,
+                onstopbuild: Ln,
+                onclose: Rn,
                 get screenLocked() {
-                  return E(G)
+                  return D(q)
                 },
                 set screenLocked(e) {
-                  o(G, e, !0)
+                  o(q, e, !0)
                 }
               })
             })
           }
-          S(e, r)
-        }), S(e, t)
+          C(e, r)
+        }), C(e, t)
       };
-    y(go, e => {
-      se.current && E(U) && e(_o)
+    y(wo, e => {
+      oe.current && D(G) && e(To)
     });
-    var vo = d(go, 2),
-      yo = e(vo),
-      bo = e(yo);
-    Ct(bo, {}), x(yo), x(vo), x(Ta), i(e => {
-      m(Da, e), l = u(Aa, 1, `top-safe-2 right-safe-2 absolute z-40`, null, l, {
-        hidden: E(wn)
-      }), f = u(ja, 1, `flex flex-col gap-[var(--game-control-gap,1rem)]`, null, f, {
-        "items-end": !F.data,
-        "items-center": F.data
-      }), p = u(La, 1, `top-safe-2 left-safe-2 absolute z-30 flex flex-col gap-[var(--game-control-gap,0.75rem)]`, null, p, {
-        hidden: E(wn)
-      }), h = ae(La, ``, h, {
-        top: `calc(env(safe-area-inset-top, 0px) + ${E(rn)}px)`
-      }), b = u(Xa, 1, `top-safe-2 absolute left-1/2 z-30 flex -translate-x-1/2 flex-col items-center justify-center gap-2`, null, b, {
-        hidden: E(wn)
-      }), te = u(oo, 1, `bottom-safe-min-3 left-safe-3 absolute z-30`, null, te, {
-        hidden: E(wn),
-        invisible: E(cn)
-      }), ne = u(so, 1, `bottom-safe-min-3 absolute left-1/2 z-30 -translate-x-1/2`, null, ne, {
-        hidden: E(wn)
-      }), ie = u(po, 1, `right-safe-3 bottom-safe-min-3 absolute z-30`, null, ie, {
-        hidden: E(wn),
-        invisible: E(ln)
+    var Eo = d(wo, 2),
+      Do = e(Eo),
+      Oo = e(Do);
+    St(Oo, {}), x(Do), x(Eo), x(ja), i(e => {
+      m(Na, e), l = u(Ia, 1, `top-safe-2 right-safe-2 absolute z-40`, null, l, {
+        hidden: D(Dn)
+      }), f = u(La, 1, `flex flex-col gap-[var(--game-control-gap,1rem)]`, null, f, {
+        "items-end": !L.data,
+        "items-center": L.data
+      }), p = u(Ua, 1, `top-safe-2 left-safe-2 absolute z-30 flex flex-col gap-[var(--game-control-gap,0.75rem)]`, null, p, {
+        hidden: D(Dn)
+      }), h = ie(Ua, ``, h, {
+        top: `calc(env(safe-area-inset-top, 0px) + ${D(nn)}px)`
+      }), b = u(io, 1, `top-safe-2 absolute left-1/2 z-30 flex -translate-x-1/2 flex-col items-center justify-center gap-2`, null, b, {
+        hidden: D(Dn)
+      }), te = u(ho, 1, `bottom-safe-min-3 left-safe-3 absolute z-30`, null, te, {
+        hidden: D(Dn),
+        invisible: D(sn)
+      }), S = u(go, 1, `bottom-safe-min-3 absolute left-1/2 z-30 -translate-x-1/2`, null, S, {
+        hidden: D(Dn)
+      }), re = u(xo, 1, `right-safe-3 bottom-safe-min-3 absolute z-30`, null, re, {
+        hidden: D(Dn),
+        invisible: D(cn)
       })
-    }, [() => P.seo_home_title()]), D(`click`, Va, () => {
+    }, [() => I.seo_home_title()]), k(`click`, qa, () => {
       var e;
-      (e = E(U)) == null || e.zoomIn()
-    }), D(`click`, Ha, () => {
+      (e = D(G)) == null || e.zoomIn()
+    }), k(`click`, Ja, () => {
       var e;
-      (e = E(U)) == null || e.zoomOut()
+      (e = D(G)) == null || e.zoomOut()
     })
   }
-  var xo = d(Ta, 2),
-    So = e => {
-      var t = O(),
-        r = w(t);
-      v(r, () => j(() => import(`../chunks/DRuI4HZk.js`).then(e => e.n), __vite__mapDeps([268, 1, 2, 171, 21, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 113, 25, 240, 118, 103, 104, 269, 203, 204, 270, 121, 164, 146, 241, 148, 149, 150, 271, 272, 237, 273, 23, 18, 14, 15, 105, 274, 275, 138, 276, 277, 278]), import.meta.url), null, (e, t) => {
-        var r = O(),
-          i = w(r);
+  var ko = d(ja, 2),
+    Ao = e => {
+      var t = A(),
+        r = T(t);
+      v(r, () => N(() => import(`../chunks/Cehi9bCE.js`).then(e => e.n), __vite__mapDeps([271, 5, 9, 174, 28, 3, 2, 4, 6, 7, 8, 10, 11, 12, 13, 23, 119, 32, 243, 124, 110, 111, 272, 206, 207, 273, 125, 167, 150, 244, 152, 153, 154, 274, 275, 240, 276, 30, 25, 21, 22, 112, 277, 278, 142, 279, 280, 281]), import.meta.url), null, (e, t) => {
+        var r = A(),
+          i = T(r);
         {
-          let e = n(() => $e(M.url.hash) ? M.url.href : void 0);
-          _(i, () => E(t).default, (t, n) => {
+          let e = n(() => Ze(P.url.hash) ? P.url.href : void 0);
+          _(i, () => D(t).default, (t, n) => {
             n(t, {
               get initialView() {
-                return E(Li)
+                return D(Ui)
               },
               get guardOutsideClose() {
-                return E(Ri)
+                return D(Wi)
               },
               get redirect() {
-                return E(e)
+                return D(e)
               },
               get open() {
-                return E(X)
+                return D(X)
               },
               set open(e) {
                 o(X, e, !0)
@@ -3552,290 +3616,290 @@ function sr(r, h) {
             })
           })
         }
-        S(e, r)
-      }), S(e, t)
+        C(e, r)
+      }), C(e, t)
     };
-  y(xo, e => {
-    Qi.current && e(So)
+  y(ko, e => {
+    ia.current && e(Ao)
   });
-  var Co = d(xo, 2),
-    wo = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/BwZmgpz_.js`), __vite__mapDeps([279, 1, 2, 5, 21, 3, 103, 104, 11, 4, 6, 7, 8, 9, 10, 12, 13, 18, 14, 15, 17, 19, 16, 25, 199, 249, 240, 118, 280, 150, 105, 281, 282, 111, 109, 122, 174, 283, 123, 124, 125, 126, 241, 147, 148, 149, 151, 284, 271, 185, 285, 128, 220, 186, 212, 286, 287, 288, 251, 213, 289, 290, 164, 291, 214, 215, 292, 293, 0, 218, 219, 294, 204, 101, 229, 295, 296, 175, 297, 177, 298, 133, 134, 114, 135, 299, 244, 300, 301, 302]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+  var jo = d(ko, 2),
+    Mo = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/CgVkbhaa.js`), __vite__mapDeps([282, 5, 9, 2, 28, 20, 110, 111, 11, 3, 4, 6, 7, 8, 10, 12, 13, 25, 21, 22, 24, 26, 23, 32, 202, 252, 243, 124, 283, 154, 112, 284, 285, 1, 116, 126, 177, 286, 127, 128, 129, 130, 244, 151, 152, 153, 155, 287, 274, 188, 288, 132, 223, 189, 215, 289, 290, 291, 254, 216, 292, 293, 167, 294, 217, 218, 295, 296, 19, 221, 222, 297, 207, 108, 232, 298, 299, 178, 300, 180, 301, 137, 138, 120, 139, 302, 247, 303, 304, 305]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
             get destination() {
-              return E(Xi)
+              return D(na)
             },
             get open() {
-              return E(Z)
+              return D(Z)
             },
             set open(e) {
               o(Z, e, !0)
             }
           })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
-  y(Co, e => {
-    $i.current && e(wo)
+  y(jo, e => {
+    aa.current && e(Mo)
   });
-  var To = d(Co, 2),
-    Eo = e => {
-      var t = O(),
-        r = w(t);
-      v(r, () => j(() => import(`../chunks/DHfJUOUj.js`), __vite__mapDeps([303, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 100, 101, 304, 105, 103, 104, 174, 260, 305, 200, 116, 117, 150, 251]), import.meta.url), null, (e, t) => {
-        var r = O(),
-          i = w(r);
+  var No = d(jo, 2),
+    Po = e => {
+      var t = A(),
+        r = T(t);
+      v(r, () => N(() => import(`../chunks/BeZYhgWJ.js`), __vite__mapDeps([306, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 107, 108, 307, 112, 110, 111, 177, 263, 308, 203, 122, 123, 154, 254]), import.meta.url), null, (e, t) => {
+        var r = A(),
+          i = T(r);
         {
           let e = n(() => {
             var e;
-            return !!F.data && !((e = F.data) != null && e.rulesRead)
+            return !!L.data && !((e = L.data) != null && e.rulesRead)
           });
-          _(i, () => E(t).default, (t, n) => {
+          _(i, () => D(t).default, (t, n) => {
             n(t, {
               get open() {
-                return E(e)
+                return D(e)
               }
             })
           })
         }
-        S(e, r)
-      }), S(e, t)
-    };
-  y(To, e => {
-    ea.current && e(Eo)
-  });
-  var Do = d(To, 2),
-    Oo = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/c1GidcZB.js`), __vite__mapDeps([306, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 251, 103, 104, 123, 124, 125, 126, 147, 118, 148, 149, 150, 151, 255, 212, 286, 307]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {})
-        }), S(e, n)
-      }), S(e, t)
-    };
-  y(Do, e => {
-    ta.current && e(Oo)
-  });
-  var ko = d(Do, 2),
-    Ao = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/B0KXd-mA.js`), __vite__mapDeps([308, 1, 2, 171, 21, 103, 104, 11, 4, 5, 6, 7, 8, 9, 10, 12, 13, 23, 113, 25, 100, 101, 118, 201, 150, 170, 172, 173, 122, 174, 209, 147, 125, 148, 149, 151, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 305, 200, 116, 117, 251, 106, 107, 304, 105, 260, 309]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {
-            get open() {
-              return E(Ui)
-            },
-            set open(e) {
-              o(Ui, e, !0)
-            }
-          })
-        }), S(e, n)
-      }), S(e, t)
-    };
-  y(ko, e => {
-    na.current && e(Ao)
-  });
-  var jo = d(ko, 2),
-    Mo = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/nh-izb4y.js`), __vite__mapDeps([310, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 118, 103, 104, 149, 150, 181, 170, 171, 172, 173, 122, 174, 311, 135, 182, 124, 183, 145, 165, 114, 147, 125, 148, 151, 175, 176, 177, 178, 296, 249, 297, 298, 169, 179, 180, 121, 184, 185, 186, 187, 188, 133, 134, 312, 277, 139, 107, 313, 314, 123, 126, 315, 316, 317]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {
-            onvisitclick: e => {
-              var t;
-              (t = E(U)) == null || t.flyTo({
-                center: e,
-                zoom: Ee + 1
-              }), Re(e, E(W)), Ie.push({
-                pos: e,
-                zoom: E(W)
-              }), o(Hi, !1)
-            },
-            onclickalliance: ya,
-            get open() {
-              return E(Hi)
-            },
-            set open(e) {
-              o(Hi, e, !0)
-            }
-          })
-        }), S(e, n)
-      }), S(e, t)
-    };
-  y(jo, e => {
-    ra.current && e(Mo)
-  });
-  var No = d(jo, 2),
-    Po = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/DKXe6iWB.js`), __vite__mapDeps([318, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 113, 25, 118, 103, 104, 181, 170, 171, 172, 173, 122, 174, 135, 182, 124, 183, 165, 114, 169, 175, 176, 177, 178, 179, 180, 121, 184, 185, 186, 187, 133, 134, 312, 277, 139, 107, 313, 314, 123, 125, 126, 315, 147, 148, 149, 150, 151, 316, 317]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {
-            get region() {
-              return E(Zr)
-            },
-            onclickalliance: ya,
-            get open() {
-              return E(Ki)
-            },
-            set open(e) {
-              o(Ki, e, !0)
-            }
-          })
-        }), S(e, n)
-      }), S(e, t)
+        C(e, r)
+      }), C(e, t)
     };
   y(No, e => {
-    ia.current && e(Po)
+    oa.current && e(Po)
   });
   var Fo = d(No, 2),
     Io = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/BovTo8AR.js`).then(e => e.n), __vite__mapDeps([319, 1, 2, 111, 5, 21, 4, 6, 7, 8, 9, 10, 11, 12, 13, 18, 14, 15, 25, 102, 103, 104, 118, 281, 282, 109, 122, 174, 241, 147, 125, 148, 149, 150, 151, 212, 286, 290, 164, 291, 216, 217, 0, 3, 16, 17, 19, 218, 219, 220, 320, 294, 204, 101, 229, 105, 251, 123, 124, 126, 271, 295, 296, 249, 175, 297, 177, 298, 133, 134, 114, 135, 299, 321, 283, 186]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {
-            get open() {
-              return I.dropletsDialogOpen
-            },
-            set open(e) {
-              I.dropletsDialogOpen = e
-            },
-            get paymentDialogOpen() {
-              return E(aa)
-            },
-            set paymentDialogOpen(e) {
-              o(aa, e, !0)
-            }
-          })
-        }), S(e, n)
-      }), S(e, t)
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/CN70XIjM.js`), __vite__mapDeps([309, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 32, 254, 110, 111, 127, 128, 129, 130, 151, 124, 152, 153, 154, 155, 258, 215, 289, 310]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {})
+        }), C(e, n)
+      }), C(e, t)
     };
   y(Fo, e => {
     sa.current && e(Io)
   });
   var Lo = d(Fo, 2),
     Ro = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/B3bZWmz8.js`), __vite__mapDeps([322, 1, 2, 111, 5, 21, 4, 6, 7, 8, 9, 10, 11, 12, 13, 18, 14, 15, 25, 281, 282, 109, 122, 103, 104, 241, 147, 118, 125, 148, 149, 150, 151, 286, 290, 164, 291, 0, 3, 16, 17, 19, 320, 294, 204, 101, 229, 105, 251, 174, 123, 124, 126, 271, 295, 296, 249, 175, 297, 177, 298, 133, 134, 114, 135, 299, 321, 283, 186, 300, 219, 220]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/DEfGFlqq.js`), __vite__mapDeps([311, 5, 9, 174, 28, 110, 111, 11, 3, 2, 4, 6, 7, 8, 10, 12, 13, 30, 119, 32, 107, 108, 124, 204, 154, 173, 175, 176, 126, 177, 212, 151, 129, 152, 153, 155, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 308, 203, 122, 123, 254, 113, 114, 307, 112, 263, 312]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
             get open() {
-              return I.prismDialogOpen
+              return D(Yi)
             },
             set open(e) {
-              I.prismDialogOpen = e
-            },
-            get paymentDialogOpen() {
-              return E(oa)
-            },
-            set paymentDialogOpen(e) {
-              o(oa, e, !0)
+              o(Yi, e, !0)
             }
           })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
   y(Lo, e => {
     ca.current && e(Ro)
   });
   var zo = d(Lo, 2),
     Bo = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/DqxlJFcm.js`), __vite__mapDeps([323, 1, 2, 5, 21, 3, 104, 103, 11, 4, 6, 7, 8, 9, 10, 12, 13, 16, 25, 198, 114, 115, 199, 200, 102, 249, 116, 117, 240, 118, 150, 202, 181, 250, 109, 170, 171, 172, 173, 122, 174, 205, 206, 119, 120, 121, 105, 207, 235, 251, 236, 311, 208, 209, 164, 227, 210, 134, 135, 182, 124, 183, 145, 123, 125, 126, 108, 100, 101, 165, 241, 166, 147, 148, 149, 151, 255, 316, 317, 324, 127, 167, 325, 168, 326, 327, 328, 111, 329, 15, 330, 331, 332, 98, 185, 333, 256, 107, 295, 130, 169, 175, 176, 177, 178, 179, 180, 184, 186, 187, 188, 189, 260, 261, 220, 211, 212, 287, 213, 262, 132, 334, 216, 217, 191, 335, 133, 276, 277, 336, 312, 337, 129, 338, 113, 339, 315, 239, 242, 243, 244, 245, 246, 222, 139, 313, 314, 259, 252, 226, 257, 225, 224, 263, 264, 265, 228, 229, 230, 232, 195, 141, 340, 22, 23, 159, 269, 254, 285, 275, 341, 301, 342, 343, 344, 192, 345, 346, 347, 348, 142, 349, 350]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/OZGh0jh8.js`), __vite__mapDeps([313, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 32, 124, 110, 111, 153, 154, 184, 173, 174, 175, 176, 126, 177, 314, 139, 185, 128, 186, 149, 168, 120, 151, 129, 152, 155, 178, 179, 180, 181, 299, 252, 300, 301, 172, 182, 183, 125, 187, 188, 189, 190, 191, 137, 138, 315, 280, 143, 114, 316, 317, 127, 130, 318, 319, 320]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {
+            onvisitclick: e => {
+              var t;
+              (t = D(G)) == null || t.flyTo({
+                center: e,
+                zoom: we + 1
+              }), Ie(e, D(K)), Pe.push({
+                pos: e,
+                zoom: D(K)
+              }), o(Ji, !1)
+            },
+            onclickalliance: Ta,
+            get open() {
+              return D(Ji)
+            },
+            set open(e) {
+              o(Ji, e, !0)
+            }
+          })
+        }), C(e, n)
+      }), C(e, t)
+    };
+  y(zo, e => {
+    la.current && e(Bo)
+  });
+  var Vo = d(zo, 2),
+    Ho = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/DGeAgLTh.js`), __vite__mapDeps([321, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 119, 32, 124, 110, 111, 184, 173, 174, 175, 176, 126, 177, 139, 185, 128, 186, 168, 120, 172, 178, 179, 180, 181, 182, 183, 125, 187, 188, 189, 190, 137, 138, 315, 280, 143, 114, 316, 317, 127, 129, 130, 318, 151, 152, 153, 154, 155, 319, 320]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {
+            get region() {
+              return D(ri)
+            },
+            onclickalliance: Ta,
+            get open() {
+              return D(Qi)
+            },
+            set open(e) {
+              o(Qi, e, !0)
+            }
+          })
+        }), C(e, n)
+      }), C(e, t)
+    };
+  y(Vo, e => {
+    ua.current && e(Ho)
+  });
+  var Uo = d(Vo, 2),
+    Wo = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/ChWwrUcN.js`).then(e => e.n), __vite__mapDeps([322, 5, 9, 1, 2, 28, 3, 4, 6, 7, 8, 10, 11, 12, 13, 25, 21, 22, 32, 109, 110, 111, 124, 284, 285, 116, 126, 177, 244, 151, 129, 152, 153, 154, 155, 215, 289, 293, 167, 294, 219, 220, 19, 20, 23, 24, 26, 221, 222, 223, 323, 297, 207, 108, 232, 112, 254, 127, 128, 130, 274, 298, 299, 252, 178, 300, 180, 301, 137, 138, 120, 139, 302, 324, 286, 189]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {
+            get open() {
+              return R.dropletsDialogOpen
+            },
+            set open(e) {
+              R.dropletsDialogOpen = e
+            },
+            get paymentDialogOpen() {
+              return D(da)
+            },
+            set paymentDialogOpen(e) {
+              o(da, e, !0)
+            }
+          })
+        }), C(e, n)
+      }), C(e, t)
+    };
+  y(Uo, e => {
+    pa.current && e(Wo)
+  });
+  var Go = d(Uo, 2),
+    Ko = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/zYWseTbm.js`), __vite__mapDeps([325, 5, 9, 1, 2, 28, 3, 4, 6, 7, 8, 10, 11, 12, 13, 25, 21, 22, 32, 284, 285, 116, 126, 110, 111, 244, 151, 124, 129, 152, 153, 154, 155, 289, 293, 167, 294, 19, 20, 23, 24, 26, 323, 297, 207, 108, 232, 112, 254, 177, 127, 128, 130, 274, 298, 299, 252, 178, 300, 180, 301, 137, 138, 120, 139, 302, 324, 286, 189, 303, 222, 223]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {
+            get open() {
+              return R.prismDialogOpen
+            },
+            set open(e) {
+              R.prismDialogOpen = e
+            },
+            get paymentDialogOpen() {
+              return D(fa)
+            },
+            set paymentDialogOpen(e) {
+              o(fa, e, !0)
+            }
+          })
+        }), C(e, n)
+      }), C(e, t)
+    };
+  y(Go, e => {
+    ma.current && e(Ko)
+  });
+  var qo = d(Go, 2),
+    Jo = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/iISdDLos.js`), __vite__mapDeps([326, 5, 9, 2, 28, 20, 111, 110, 11, 3, 4, 6, 7, 8, 10, 12, 13, 23, 32, 201, 120, 121, 202, 203, 109, 252, 122, 123, 243, 124, 154, 205, 184, 253, 116, 173, 174, 175, 176, 126, 177, 208, 209, 15, 16, 125, 112, 210, 238, 254, 239, 314, 211, 212, 167, 230, 213, 138, 139, 185, 128, 186, 149, 127, 129, 130, 115, 107, 108, 168, 244, 169, 151, 152, 153, 155, 258, 319, 320, 327, 131, 170, 328, 171, 329, 330, 331, 1, 332, 22, 333, 334, 335, 105, 188, 336, 259, 114, 298, 134, 172, 178, 179, 180, 181, 182, 183, 187, 189, 190, 191, 192, 263, 264, 223, 214, 215, 290, 216, 265, 136, 337, 219, 220, 194, 338, 137, 279, 280, 339, 315, 340, 133, 341, 119, 342, 318, 242, 245, 246, 247, 248, 249, 225, 143, 316, 317, 262, 14, 255, 229, 260, 228, 227, 266, 267, 268, 231, 232, 233, 235, 198, 145, 343, 29, 30, 163, 272, 257, 288, 278, 344, 304, 345, 346, 347, 195, 348, 349, 350, 351, 146, 352, 353]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
             onhqchange: e => {
-              o(K, {
+              o(J, {
                 name: `selectHq`,
                 purpose: e
               }, !0), o(Q, !1)
             },
             onhqclick: e => {
               var t;
-              (t = E(U)) == null || t.flyTo({
+              (t = D(G)) == null || t.flyTo({
                 center: e,
-                zoom: Math.max(E(W), 15)
-              }), o(K, {
+                zoom: Math.max(D(K), 15)
+              }), o(J, {
                 name: `pixelSelected`,
                 latLon: [e.lat, e.lng]
               }, !0), o(Q, !1)
             },
             onlastpixelclick: e => {
               var t;
-              (t = E(U)) == null || t.flyTo({
+              (t = D(G)) == null || t.flyTo({
                 center: e,
-                zoom: Math.max(E(W), 15)
-              }), o(K, {
+                zoom: Math.max(D(K), 15)
+              }), o(J, {
                 name: `pixelSelected`,
                 latLon: [e.lat, e.lng]
               }, !0), o(Q, !1)
             },
             onexploregallery: () => {
-              o(Q, !1), o(Wi, void 0), o($, !0)
+              o(Q, !1), o(Xi, void 0), o($, !0)
             },
             onmainoverlayposition: e => {
-              o(K, {
+              o(J, {
                 name: `selectOverlayStart`,
                 request: e
               }, !0), o(Q, !1)
             },
             get initialTemplateEditId() {
-              return E(le)
+              return D(ce)
             },
-            oninitialtemplateeditconsumed: () => o(le, void 0),
+            oninitialtemplateeditconsumed: () => o(ce, void 0),
             get open() {
-              return E(Q)
+              return D(Q)
             },
             set open(e) {
               o(Q, e, !0)
             }
           })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
-  y(zo, e => {
-    E(U) && la.current && e(Bo)
+  y(qo, e => {
+    D(G) && ha.current && e(Jo)
   });
-  var Vo = d(zo, 2),
-    Ho = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/B7reltlc.js`), __vite__mapDeps([351, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 16, 25, 198, 103, 104, 114, 115, 199, 200, 249, 240, 202, 181, 170, 171, 172, 173, 122, 174, 121, 235, 210, 182, 124, 135, 183, 241, 147, 118, 125, 148, 149, 150, 151, 325, 184, 329, 15, 331, 332, 98, 185, 285, 107, 220, 186, 212, 276, 277, 337, 129, 188, 338, 113, 105, 164, 134, 123, 126, 165, 339, 109, 255, 316, 317, 167, 315, 239, 208, 108, 100, 101, 166, 213, 242, 243, 244, 245, 246, 222, 180, 187, 195, 340, 206, 22, 23, 159, 269, 209, 254, 260, 275, 314, 225, 226, 227, 264, 341, 301, 342, 352]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+  var Yo = d(qo, 2),
+    Xo = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/Db2PQapw.js`), __vite__mapDeps([354, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 23, 32, 201, 110, 111, 120, 121, 202, 203, 252, 243, 205, 184, 173, 174, 175, 176, 126, 177, 125, 238, 213, 185, 128, 139, 186, 244, 151, 124, 129, 152, 153, 154, 155, 328, 187, 332, 22, 334, 335, 105, 188, 288, 114, 223, 189, 215, 279, 280, 340, 133, 191, 341, 119, 112, 167, 138, 127, 130, 168, 342, 116, 258, 319, 320, 170, 318, 242, 211, 115, 107, 108, 169, 216, 245, 246, 247, 248, 249, 225, 183, 190, 198, 343, 209, 29, 30, 163, 272, 212, 257, 263, 278, 317, 228, 229, 230, 267, 344, 304, 345, 355]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
             get initialAllianceId() {
-              return E(Wi)
+              return D(Xi)
             },
             get initialHeadquarters() {
-              return E(Gi)
+              return D(Zi)
             },
             oncreated: () => {
               o($, !1), o(Q, !0)
@@ -3845,376 +3909,398 @@ function sr(r, h) {
             },
             onviewlocation: e => {
               var t;
-              o($, !1), (t = E(U)) == null || t.flyTo({
+              o($, !1), (t = D(G)) == null || t.flyTo({
                 center: e,
-                zoom: Math.max(E(W), 15)
-              }), o(K, {
+                zoom: Math.max(D(K), 15)
+              }), o(J, {
                 name: `pixelSelected`,
                 latLon: [e.lat, e.lng]
               }, !0)
             },
             get open() {
-              return E($)
+              return D($)
             },
             set open(e) {
               o($, e, !0)
             }
           })
-        }), S(e, n)
-      }), S(e, t)
-    };
-  y(Vo, e => {
-    ua.current && e(Ho)
-  });
-  var Uo = d(Vo, 2),
-    Wo = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/DGrKPXTe.js`), __vite__mapDeps([353, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 113, 160, 166, 103, 104, 147, 25, 118, 125, 148, 149, 150, 151, 168, 129, 190, 192]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {
-            get url() {
-              return E(Xr)
-            },
-            get map() {
-              return E(U)
-            },
-            hideHover: () => {
-              var e, t;
-              (e = E(U)) == null || e.setPaintProperty(J, `raster-opacity`, 0), (t = E(Y)) == null || t.setCanvasOpacity(0)
-            },
-            showHover: () => {
-              var e, t;
-              (e = E(U)) == null || e.setPaintProperty(J, `raster-opacity`, Mr), (t = E(Y)) == null || t.setCanvasOpacity(1)
-            },
-            get open() {
-              return E(Yr)
-            },
-            set open(e) {
-              o(Yr, e, !0)
-            }
-          })
-        }), S(e, n)
-      }), S(e, t)
-    };
-  y(Uo, e => {
-    E(U) && da.current && e(Wo)
-  });
-  var Go = d(Uo, 2),
-    Ko = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/C3ABgkDS.js`).then(e => e.n), __vite__mapDeps([338, 1, 8, 21, 4, 5, 6, 7, 9, 2, 10, 11, 12, 13, 113, 25, 118, 103, 104, 105, 164, 134, 114, 135, 123, 124, 125, 126, 165, 339, 109, 255, 147, 148, 149, 150, 151, 316, 317, 167, 315]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {
-            get image() {
-              return E(yi)
-            },
-            get targets() {
-              return E(bi)
-            },
-            get latLon() {
-              return E(xi)
-            },
-            get zoom() {
-              return E(Ci)
-            },
-            get viewport() {
-              return E(Si)
-            },
-            get action() {
-              return E(vi)
-            },
-            onsuccess: () => {
-              var e, t;
-              (e = E(wi)) == null || (t = e.onSuccess) == null || t.call(e)
-            },
-            get origin() {
-              return E(yn)
-            },
-            get open() {
-              return E(_i)
-            },
-            set open(e) {
-              o(_i, e, !0)
-            }
-          })
-        }), S(e, n)
-      }), S(e, t)
-    };
-  y(Go, e => {
-    E(bi) && E(bi).length > 0 && E(xi) && (E(vi) === `report-user` && E(Si) || E(yi)) && e(Ko)
-  });
-  var qo = d(Go, 2),
-    Jo = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/B7BAScFq.js`).then(e => e.n), __vite__mapDeps([354, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 118, 103, 104, 105, 147, 125, 148, 149, 150, 151, 316, 317]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {
-            get userData() {
-              return F.data
-            },
-            get punishment() {
-              return E(Oi)
-            },
-            onsubmitted: () => {
-              E(Oi) && (E(Oi).appealSubmitted = !0)
-            },
-            get open() {
-              return E(Di)
-            },
-            set open(e) {
-              o(Di, e, !0)
-            }
-          })
-        }), S(e, n)
-      }), S(e, t)
-    };
-  y(qo, e => {
-    F.data && fa.current && e(Jo)
-  });
-  var Yo = d(qo, 2),
-    Xo = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/kWj2KCWY.js`), __vite__mapDeps([355, 1, 2, 5, 111, 21, 3, 103, 104, 11, 4, 112, 6, 7, 8, 9, 10, 12, 13, 236, 147, 25, 118, 125, 148, 149, 150, 151, 324, 356, 127, 325, 168, 326, 184, 328, 329, 15, 327, 357, 295, 358, 189, 212, 291, 132, 359, 360, 14, 152, 153, 154, 155, 156, 23, 336, 307]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
-          t(e, {
-            get open() {
-              return E(Ai)
-            },
-            set open(e) {
-              o(Ai, e, !0)
-            }
-          })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
   y(Yo, e => {
-    pa.current && e(Xo)
+    ga.current && e(Xo)
   });
   var Zo = d(Yo, 2),
     Qo = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/DJMUro8C.js`), __vite__mapDeps([361, 1, 5, 111, 21, 4, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 101, 118, 103, 104, 362, 98, 145, 125, 147, 148, 149, 150, 151, 107]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/DMWVV08H.js`), __vite__mapDeps([356, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 119, 164, 169, 110, 111, 151, 32, 124, 129, 152, 153, 154, 155, 171, 133, 193, 195]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
+            get url() {
+              return D(ni)
+            },
+            get map() {
+              return D(G)
+            },
+            hideHover: () => {
+              var e, t;
+              (e = D(G)) == null || e.setPaintProperty(Fr, `raster-opacity`, 0), (t = D(Y)) == null || t.setCanvasOpacity(0)
+            },
+            showHover: () => {
+              var e, t;
+              (e = D(G)) == null || e.setPaintProperty(Fr, `raster-opacity`, Rr), (t = D(Y)) == null || t.setCanvasOpacity(1)
+            },
             get open() {
-              return E(fe)
+              return D(ti)
             },
-            get selectedEventId() {
-              return E(k)
-            },
-            get seenEventNotificationIds() {
-              return E(xn)
-            },
-            onEventSeen: ur,
-            onvisitlocation: dr,
-            onclose: () => {
-              o(fe, !1)
+            set open(e) {
+              o(ti, e, !0)
             }
           })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
   y(Zo, e => {
-    ma.current && e(Qo)
+    D(G) && _a.current && e(Qo)
   });
   var $o = d(Zo, 2),
     es = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/6ztdiwFv.js`), __vite__mapDeps([363, 1, 5, 8, 21, 103, 104, 2, 11, 4, 6, 7, 9, 10, 12, 13, 19, 16, 25, 249, 118, 161, 145, 241, 147, 125, 148, 149, 150, 151, 357, 349]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/BFOcT2Po.js`).then(e => e.n), __vite__mapDeps([341, 5, 7, 28, 3, 2, 4, 6, 8, 9, 10, 11, 12, 13, 119, 32, 124, 110, 111, 112, 167, 138, 120, 139, 127, 128, 129, 130, 168, 342, 116, 258, 151, 152, 153, 154, 155, 319, 320, 170, 318]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
-            get map() {
-              return E(U)
+            get image() {
+              return D(Ti)
             },
-            get tileSize() {
-              return et
+            get targets() {
+              return D(Ei)
             },
-            get season() {
-              return yt
+            get latLon() {
+              return D(Di)
             },
-            get tileZoom() {
-              return N
+            get zoom() {
+              return D(ki)
             },
-            onposition: e => o(Ur, e),
+            get viewport() {
+              return D(Oi)
+            },
+            get action() {
+              return D(wi)
+            },
+            onsuccess: () => {
+              var e, t;
+              (e = D(Ai)) == null || (t = e.onSuccess) == null || t.call(e)
+            },
+            get origin() {
+              return D(vn)
+            },
             get open() {
-              return E(ji)
+              return D(Ci)
             },
             set open(e) {
-              o(ji, e, !0)
+              o(Ci, e, !0)
             }
           })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
   y($o, e => {
-    E(U) && ha.current && e(es)
+    D(Ei) && D(Ei).length > 0 && D(Di) && (D(wi) === `report-user` && D(Oi) || D(Ti)) && e(es)
   });
   var ts = d($o, 2),
     ns = e => {
-      var t = O(),
-        n = w(t),
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/dDMQfA2a.js`).then(e => e.n), __vite__mapDeps([357, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 32, 124, 110, 111, 112, 151, 129, 152, 153, 154, 155, 319, 320]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {
+            get userData() {
+              return L.data
+            },
+            get punishment() {
+              return D(Pi)
+            },
+            onsubmitted: () => {
+              D(Pi) && (D(Pi).appealSubmitted = !0)
+            },
+            get open() {
+              return D(Ni)
+            },
+            set open(e) {
+              o(Ni, e, !0)
+            }
+          })
+        }), C(e, n)
+      }), C(e, t)
+    };
+  y(ts, e => {
+    L.data && va.current && e(ns)
+  });
+  var rs = d(ts, 2),
+    is = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/uB_sR2Jb.js`), __vite__mapDeps([358, 5, 9, 2, 1, 28, 20, 110, 111, 11, 3, 118, 4, 6, 7, 8, 10, 12, 13, 239, 151, 32, 124, 129, 152, 153, 154, 155, 327, 359, 131, 328, 171, 329, 187, 331, 332, 22, 330, 360, 298, 361, 192, 215, 294, 136, 362, 363, 21, 156, 157, 158, 159, 160, 30, 339, 310]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {
+            get open() {
+              return D(Ii)
+            },
+            set open(e) {
+              o(Ii, e, !0)
+            }
+          })
+        }), C(e, n)
+      }), C(e, t)
+    };
+  y(rs, e => {
+    ya.current && e(is)
+  });
+  var as = d(rs, 2),
+    os = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/BwCtXtMm.js`), __vite__mapDeps([364, 5, 2, 1, 28, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 32, 108, 124, 110, 111, 365, 105, 149, 129, 151, 152, 153, 154, 155, 114]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {
+            get open() {
+              return D(ue)
+            },
+            get selectedEventId() {
+              return D(j)
+            },
+            get seenEventNotificationIds() {
+              return D(yn)
+            },
+            onEventSeen: mr,
+            onvisitlocation: hr,
+            onclose: () => {
+              o(ue, !1)
+            }
+          })
+        }), C(e, n)
+      }), C(e, t)
+    };
+  y(as, e => {
+    ba.current && e(os)
+  });
+  var ss = d(as, 2),
+    cs = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/CY-6VJQ_.js`), __vite__mapDeps([366, 5, 2, 7, 28, 110, 111, 9, 11, 3, 4, 6, 8, 10, 12, 13, 26, 23, 32, 252, 124, 17, 149, 244, 151, 129, 152, 153, 154, 155, 360, 352]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
+          t(e, {
+            get map() {
+              return D(G)
+            },
+            get tileSize() {
+              return Qe
+            },
+            get season() {
+              return vt
+            },
+            get tileZoom() {
+              return F
+            },
+            onposition: e => o(Yr, e),
+            get open() {
+              return D(Li)
+            },
+            set open(e) {
+              o(Li, e, !0)
+            }
+          })
+        }), C(e, n)
+      }), C(e, t)
+    };
+  y(ss, e => {
+    D(G) && xa.current && e(cs)
+  });
+  var ls = d(ss, 2),
+    us = e => {
+      {
+        let t = n(() => D(J).name !== `mainMenu` || D(Dn)),
+          r = n(() => D(J).name === `paintingPixel`);
+        ne(Cn(e, {
+          get map() {
+            return D(G)
+          },
+          get busy() {
+            return D(t)
+          },
+          get painting() {
+            return D(r)
+          },
+          refreshPixelArt: () => D(G) && Nr(D(G))
+        }), e => o(En, e, !0), () => D(En))
+      }
+    };
+  y(ls, e => {
+    D(G) && wn && e(us)
+  });
+  var ds = d(ls, 2),
+    fs = e => {
+      var t = A(),
+        n = T(t),
         r = e => {
           Sn(e, {
             get map() {
-              return E(U)
+              return D(G)
             },
             get zoom() {
-              return E(W)
+              return D(K)
             },
             get tileZoomThreshold() {
-              return dt
+              return ut
             },
             get hotspots() {
-              return E(mn)
+              return D(pn)
             },
             onclick: (e, t) => {
               var n;
-              return (n = E(U)) == null ? void 0 : n.flyTo({
+              return (n = D(G)) == null ? void 0 : n.flyTo({
                 center: {
                   lat: e,
                   lng: t
                 },
-                zoom: Math.max(E(W), dt + .5)
+                zoom: Math.max(D(K), ut + .5)
               })
             }
           })
         };
       y(n, e => {
-        E(Vr) && e(r)
-      }), S(e, t)
+        D(qr) && e(r)
+      }), C(e, t)
     };
-  y(ts, e => {
-    E(U) && e(ns)
+  y(ds, e => {
+    D(G) && e(fs)
   });
-  var rs = d(ts, 2),
-    is = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/DnWMd3JM.js`), __vite__mapDeps([364, 1, 21, 11, 103, 104, 2, 4, 5, 6, 7, 8, 9, 10, 12, 13, 365, 25, 118, 150, 236, 147, 125, 148, 149, 151, 328, 111, 329, 15, 327, 237, 320, 366, 140, 367, 198, 114, 115, 199, 200, 102, 249, 105, 208, 261, 257, 220, 368]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+  var ps = d(ds, 2),
+    ms = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/BbxsfHa9.js`), __vite__mapDeps([367, 5, 28, 11, 110, 111, 9, 3, 2, 4, 6, 7, 8, 10, 12, 13, 368, 32, 124, 154, 239, 151, 129, 152, 153, 155, 331, 1, 332, 22, 330, 240, 323, 369, 144, 370, 201, 120, 121, 202, 203, 109, 252, 112, 211, 264, 260, 223, 371]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {})
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
-  y(rs, e => {
-    _a.current && e(is)
+  y(ps, e => {
+    Ca.current && e(ms)
   });
-  var as = d(rs, 2),
-    os = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/BL64iWJX.js`), __vite__mapDeps([369, 1, 21, 4, 5, 6, 7, 8, 9, 2, 10, 11, 12, 13, 25, 229, 103, 104, 249, 116, 118, 159, 251, 370, 241, 147, 125, 148, 149, 150, 151, 255, 127, 256, 177, 175, 371, 176, 178, 213, 258, 192, 372, 373]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+  var hs = d(ps, 2),
+    gs = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/B1tnh-P9.js`), __vite__mapDeps([372, 5, 28, 3, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 32, 232, 110, 111, 252, 122, 124, 163, 254, 373, 244, 151, 129, 152, 153, 154, 155, 258, 131, 259, 180, 178, 374, 179, 181, 216, 261, 195, 375, 376]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
-            onpositionchange: Fi,
+            onpositionchange: Vi,
             onshare: e => {
               var t;
-              (t = E(U)) == null || t.jumpTo({
+              (t = D(G)) == null || t.jumpTo({
                 center: [e.longitude, e.latitude],
                 zoom: e.zoom ?? 15
-              }), o(Xr, xt(new URL(M.url.pathname, M.url.origin), {
+              }), o(ni, bt(new URL(P.url.pathname, P.url.origin), {
                 pos: {
                   lat: e.latitude,
                   lng: e.longitude
                 },
                 zoom: e.zoom ?? 15
-              }), !0), o(Yr, !0)
+              }), !0), o(ti, !0)
             },
-            onselect: e => ni([e.latitude, e.longitude], e.zoom),
+            onselect: e => ci([e.latitude, e.longitude], e.zoom),
             onlogin: () => o(X, !0),
             get open() {
-              return E(Mi)
+              return D(Ri)
             },
             set open(e) {
-              o(Mi, e, !0)
+              o(Ri, e, !0)
             },
             get editId() {
-              return E(Ni)
+              return D(zi)
             },
             set editId(e) {
-              o(Ni, e, !0)
+              o(zi, e, !0)
             }
           })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
-  y(as, e => {
-    ga.current && e(os)
+  y(hs, e => {
+    Sa.current && e(gs)
   });
-  var ss = d(as, 2),
-    cs = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/CrkQLDhp.js`), __vite__mapDeps([374, 1, 8, 21, 4, 5, 6, 7, 9, 2, 10, 11, 12, 13, 147, 25, 118, 103, 104, 125, 148, 149, 150, 151, 130, 291]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+  var _s = d(hs, 2),
+    vs = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/Bcz0A7QT.js`), __vite__mapDeps([377, 5, 7, 28, 3, 2, 4, 6, 8, 9, 10, 11, 12, 13, 151, 32, 124, 110, 111, 129, 152, 153, 154, 155, 134, 294]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
             get open() {
-              return I.paymentHistoryDialogOpen
+              return R.paymentHistoryDialogOpen
             },
             set open(e) {
-              I.paymentHistoryDialogOpen = e
+              R.paymentHistoryDialogOpen = e
             }
           })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
-  y(ss, e => {
-    I.paymentHistoryDialogOpen && e(cs)
+  y(_s, e => {
+    R.paymentHistoryDialogOpen && e(vs)
   });
-  var ls = d(ss, 2),
-    us = e => {
-      var t = O(),
-        n = w(t);
-      v(n, () => j(() => import(`../chunks/B_4ElqtT.js`), __vite__mapDeps([375, 1, 2, 21, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 25, 118, 103, 104, 280, 150, 181, 105, 251, 208, 283, 135, 123, 124, 125, 126, 108, 100, 101, 109, 165, 114, 148, 149, 255, 147, 151, 168, 293, 133, 134, 139, 107, 106, 141, 301, 15]), import.meta.url), null, (e, t) => {
-        var n = O(),
-          r = w(n);
-        _(r, () => E(t).default, (e, t) => {
+  var ys = d(_s, 2),
+    bs = e => {
+      var t = A(),
+        n = T(t);
+      v(n, () => N(() => import(`../chunks/BwYDNP1M.js`), __vite__mapDeps([378, 5, 9, 28, 20, 3, 2, 4, 6, 7, 8, 10, 11, 12, 13, 32, 124, 110, 111, 283, 154, 184, 112, 254, 211, 286, 139, 127, 128, 129, 130, 115, 107, 108, 116, 168, 120, 152, 153, 258, 151, 155, 171, 296, 137, 138, 143, 114, 113, 145, 304, 22]), import.meta.url), null, (e, t) => {
+        var n = A(),
+          r = T(n);
+        _(r, () => D(t).default, (e, t) => {
           t(e, {
             get destination() {
-              return E(Ji)
+              return D(ea)
             },
             get userData() {
-              return F.data
+              return L.data
             },
             get open() {
-              return E(qi)
+              return D($i)
             },
             set open(e) {
-              o(qi, e, !0)
+              o($i, e, !0)
             }
           })
-        }), S(e, n)
-      }), S(e, t)
+        }), C(e, n)
+      }), C(e, t)
     };
-  y(ls, e => {
-    F.data && Yi.current && e(us)
-  }), me(`innerWidth`, e => o(Qt, e, !0)), S(r, xa), ne()
+  y(ys, e => {
+    L.data && ta.current && e(bs)
+  }), fe(`innerWidth`, e => o(Zt, e, !0)), C(r, Da), S()
 }
-le([`click`]);
+ce([`click`]);
 export {
-  sr as component
+  dr as component
 };
