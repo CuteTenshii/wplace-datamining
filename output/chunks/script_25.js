@@ -1,4 +1,4 @@
-const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./BceT5fYt.js", "./DXDHrD2o.js", "./CK-W6BZH.js", "./pKOrQQBa.js", "./Da6EIAhX.js", "./mIfbP_tg.js", "./BHMrc-Ur.js"]))) => i.map(i => d[i]);
+const __vite__mapDeps = (i, m = __vite__mapDeps, d = (m.f || (m.f = ["./CPGGnaca.js", "./DXDHrD2o.js", "./B3FQtMi8.js", "./pKOrQQBa.js", "./Cuh-Jax_.js", "./BirvYRug.js", "./B4lfDz0B.js"]))) => i.map(i => d[i]);
 import {
   Bt as e,
   Ft as t,
@@ -14,7 +14,7 @@ import {
 } from "./DXDHrD2o.js";
 import {
   o as d
-} from "./CK-W6BZH.js";
+} from "./B3FQtMi8.js";
 import {
   n as f,
   t as p
@@ -26,13 +26,13 @@ import {
 } from "./pKOrQQBa.js";
 import {
   r as ne
-} from "./BUGDLNk1.js";
+} from "./DWEMQ9wF.js";
 import {
   n as h
 } from "./CNLmQ5eR.js";
 import {
   t as g
-} from "./BHMrc-Ur.js";
+} from "./B4lfDz0B.js";
 import {
   i as re,
   r as ie
@@ -5607,7 +5607,7 @@ var fu = 6e3,
             headers: n
           }
         }, o = await this.guardedFetch(e, await a());
-      if (o.headers.get(`x-device-reattest`) && d(() => import(`./BceT5fYt.js`).then(e => e.n).then(e => e.IOSAppServices.reattest()), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6]), import.meta.url), o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `tor`) throw Error(g.tor_blocked());
+      if (o.headers.get(`x-device-reattest`) && d(() => import(`./CPGGnaca.js`).then(e => e.n).then(e => e.IOSAppServices.reattest()), __vite__mapDeps([0, 1, 2, 3, 4, 5, 6]), import.meta.url), o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `tor`) throw Error(g.tor_blocked());
       if (o.status === q.FORBIDDEN && o.headers.get(`x-block-reason`) === `integrity`) throw Error(g.request_integrity_blocked());
       let s = ((n = o.headers.get(`cf-mitigated`)) == null ? void 0 : n.toLowerCase()) === `challenge`;
       if (o.status === 403 && s) {
