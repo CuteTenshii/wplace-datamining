@@ -4,7 +4,7 @@ import {
 import {
   b as t,
   y as n
-} from "./BSomaoq0.js";
+} from "./C1y2YPGc.js";
 import {
   n as r
 } from "./pKOrQQBa.js";
@@ -344,7 +344,7 @@ function F() {
   let e = `${r}/frontend/errors`;
   return P = new O({
     appVersion: n,
-    playerBuild: `bd5da662fac0d6f195972c6`,
+    playerBuild: `42b447d413e6d885bc8abd8`,
     appOrigins: N,
     visitorId: M,
     path: () => location.pathname,
