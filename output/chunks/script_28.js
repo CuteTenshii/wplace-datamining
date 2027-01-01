@@ -10,7 +10,7 @@ import {
 } from "./CNLmQ5eR.js";
 import {
   t as o
-} from "./BiUMFjgk.js";
+} from "./BBX6suk6.js";
 var s, c, l = {
     update: `updates`,
     patch_notes: `patchNotes`
